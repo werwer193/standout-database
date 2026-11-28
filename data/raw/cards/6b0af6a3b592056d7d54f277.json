@@ -1,0 +1,47 @@
+{
+  "attachments": [
+    {
+      "bytes": 1194489,
+      "date": "2026-11-28T15:48:08.407Z",
+      "id": "6b0af7b8e6ecefd19e434a63",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image_2026-11-28_164807884.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b0af6a3b592056d7d54f277/attachments/6b0af7b8e6ecefd19e434a63/download/image_2026-11-28_164807884.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-11-28T15:48:10.942Z",
+    "desc": "",
+    "id": "6b0af6a3b592056d7d54f277",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd46",
+    "labels": [
+      {
+        "color": "sky_dark",
+        "id": "6af25326efcf475a0337d807",
+        "idBoard": "6af25325efcf475a0337cd60",
+        "idOrganization": "6af251bf1cc1611c25bfbeb4",
+        "name": "Part 5",
+        "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d807",
+        "uses": 12
+      }
+    ],
+    "name": "Six Pistols",
+    "pos": 140737488269504,
+    "shortLink": "Enz21Smp",
+    "shortUrl": "https://trello.com/c/Enz21Smp",
+    "url": "https://trello.com/c/Enz21Smp/301-six-pistols"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd46",
+    "name": "Unfinished / In Testing / Reworking",
+    "pos": 29696
+  }
+}
