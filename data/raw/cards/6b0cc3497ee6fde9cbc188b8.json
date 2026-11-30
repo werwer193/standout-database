@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 562539,
+      "date": "2026-11-30T00:29:02.273Z",
+      "id": "6b0cc34ea79b334416cebd5c",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b0cc3497ee6fde9cbc188b8/attachments/6b0cc34ea79b334416cebd5c/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-11-30T00:54:25.220Z",
+    "desc": "# **Quest from:** [https://trello.com/c/w5eNv0BI/325-lazy-landscaper](https://trello.com/c/w5eNv0BI/325-lazy-landscaper \"smartCard-inline\")\n\n# Quest:\n\n**Eliminate wild beach seals 0/3**\n\n**Speak with** [https://trello.com/c/sUfLDw23/327-sealsar-zeppeli](https://trello.com/c/sUfLDw23/327-sealsar-zeppeli \"smartCard-inline\") **and defeat him 0/1**\n\n**Hear** [https://trello.com/c/2I6yXUzS/328-josef-joseal](https://trello.com/c/2I6yXUzS/328-josef-joseal \"smartCard-inline\") **deal 0/1**\n**Follow the seals to the beachfront 0/1**\n**Climb onto** [https://trello.com/c/2I6yXUzS/328-josef-joseal](https://trello.com/c/2I6yXUzS/328-josef-joseal \"smartCard-inline\") **0/1**\n**Chase** [https://trello.com/c/cpiEUHdX/244-bizarre-shark](https://trello.com/c/cpiEUHdX/244-bizarre-shark \"smartCard-inline\") **offshore and defeat it with basic attacks 0/1**\n**Return to the marked beach 0/1**\n**Say farewell to** [https://trello.com/c/2I6yXUzS/328-josef-joseal](https://trello.com/c/2I6yXUzS/328-josef-joseal \"smartCard-inline\") **0/1**\n**Thanks! 0/1**\n\n# **Upon completion gives you:**\n\n**5000 Dalas**\n**1** [https://trello.com/c/IBKC7NaE/315-joseal-badge](https://trello.com/c/IBKC7NaE/315-joseal-badge \"smartCard-inline\")",
+    "id": "6b0cc3497ee6fde9cbc188b8",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd4d",
+    "labels": [],
+    "name": "Seal The Deal",
+    "pos": 140737488428928,
+    "shortLink": "DSZmJpHq",
+    "shortUrl": "https://trello.com/c/DSZmJpHq",
+    "url": "https://trello.com/c/DSZmJpHq/326-seal-the-deal"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd4d",
+    "name": "Quests",
+    "pos": 61440
+  }
+}

@@ -1,24 +1,164 @@
 {
   "attachments": [
     {
-      "bytes": 1194489,
-      "date": "2026-11-28T15:48:08.407Z",
-      "id": "6b0af7b8e6ecefd19e434a63",
+      "bytes": 150088,
+      "date": "2026-11-29T23:11:58.996Z",
+      "id": "6b0cb13e9c83b477bfe796d6",
       "isUpload": true,
       "mimeType": "image/png",
-      "name": "image_2026-11-28_164807884.png",
-      "pos": 140737488355328,
-      "url": "https://trello.com/1/cards/6b0af6a3b592056d7d54f277/attachments/6b0af7b8e6ecefd19e434a63/download/image_2026-11-28_164807884.png"
+      "name": "image_2026-11-30_001158628.png",
+      "pos": 140737488371712,
+      "url": "https://trello.com/1/cards/6b0af6a3b592056d7d54f277/attachments/6b0cb13e9c83b477bfe796d6/download/image_2026-11-30_001158628.png"
+    },
+    {
+      "bytes": 229215,
+      "date": "2026-11-29T23:12:56.061Z",
+      "id": "6b0cb1785e839b828f8dc5b6",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488388096,
+      "url": "https://trello.com/1/cards/6b0af6a3b592056d7d54f277/attachments/6b0cb1785e839b828f8dc5b6/download/image.png"
+    },
+    {
+      "bytes": 87869,
+      "date": "2026-11-29T23:13:02.767Z",
+      "id": "6b0cb17e7df50cee3bd09fc9",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488404480,
+      "url": "https://trello.com/1/cards/6b0af6a3b592056d7d54f277/attachments/6b0cb17e7df50cee3bd09fc9/download/image.png"
+    },
+    {
+      "bytes": 308271,
+      "date": "2026-11-29T23:19:03.813Z",
+      "id": "6b0cb2e795e5aa90a6947e74",
+      "isUpload": true,
+      "mimeType": "image/gif",
+      "name": "control.gif",
+      "pos": 140737488420864,
+      "url": "https://trello.com/1/cards/6b0af6a3b592056d7d54f277/attachments/6b0cb2e795e5aa90a6947e74/download/control.gif"
+    },
+    {
+      "bytes": 920190,
+      "date": "2026-11-29T23:20:36.864Z",
+      "id": "6b0cb344e926140725eeb9b2",
+      "isUpload": true,
+      "mimeType": "image/gif",
+      "name": "reload.gif",
+      "pos": 140737488437248,
+      "url": "https://trello.com/1/cards/6b0af6a3b592056d7d54f277/attachments/6b0cb344e926140725eeb9b2/download/reload.gif"
+    },
+    {
+      "bytes": 266112,
+      "date": "2026-11-29T23:21:12.726Z",
+      "id": "6b0cb368feeae122d43ef9d3",
+      "isUpload": true,
+      "mimeType": "image/gif",
+      "name": "recall.gif",
+      "pos": 140737488453632,
+      "url": "https://trello.com/1/cards/6b0af6a3b592056d7d54f277/attachments/6b0cb368feeae122d43ef9d3/download/recall.gif"
+    },
+    {
+      "bytes": 135837,
+      "date": "2026-11-29T23:24:37.092Z",
+      "id": "6b0cb4355648ee7a380e7caf",
+      "isUpload": true,
+      "mimeType": "image/gif",
+      "name": "formation.gif",
+      "pos": 140737488470016,
+      "url": "https://trello.com/1/cards/6b0af6a3b592056d7d54f277/attachments/6b0cb4355648ee7a380e7caf/download/formation.gif"
+    },
+    {
+      "bytes": 317758,
+      "date": "2026-11-29T23:24:59.757Z",
+      "id": "6b0cb44b907325ab33e18243",
+      "isUpload": true,
+      "mimeType": "image/gif",
+      "name": "ricocheeet.gif",
+      "pos": 140737488486400,
+      "url": "https://trello.com/1/cards/6b0af6a3b592056d7d54f277/attachments/6b0cb44b907325ab33e18243/download/ricocheeet.gif"
+    },
+    {
+      "bytes": 3602616,
+      "date": "2026-11-29T23:29:43.526Z",
+      "id": "6b0cb5677b38279f229c2e3e",
+      "isUpload": true,
+      "mimeType": "image/gif",
+      "name": "ride.gif",
+      "pos": 140737488502784,
+      "url": "https://trello.com/1/cards/6b0af6a3b592056d7d54f277/attachments/6b0cb5677b38279f229c2e3e/download/ride.gif"
+    },
+    {
+      "bytes": 2557063,
+      "date": "2026-11-29T23:31:59.615Z",
+      "id": "6b0cb5ef8f7ecdff434f875b",
+      "isUpload": true,
+      "mimeType": "image/gif",
+      "name": "direction.gif",
+      "pos": 140737488519168,
+      "url": "https://trello.com/1/cards/6b0af6a3b592056d7d54f277/attachments/6b0cb5ef8f7ecdff434f875b/download/direction.gif"
+    },
+    {
+      "bytes": 402302,
+      "date": "2026-11-29T23:33:32.339Z",
+      "id": "6b0cb64c8e4160213edfe507",
+      "isUpload": true,
+      "mimeType": "image/gif",
+      "name": "rapidfire.gif",
+      "pos": 140737488535552,
+      "url": "https://trello.com/1/cards/6b0af6a3b592056d7d54f277/attachments/6b0cb64c8e4160213edfe507/download/rapidfire.gif"
+    },
+    {
+      "bytes": 953729,
+      "date": "2026-11-29T23:37:08.426Z",
+      "id": "6b0cb724e747d1d6f905889e",
+      "isUpload": true,
+      "mimeType": "image/gif",
+      "name": "shoot.gif",
+      "pos": 140737488551936,
+      "url": "https://trello.com/1/cards/6b0af6a3b592056d7d54f277/attachments/6b0cb724e747d1d6f905889e/download/shoot.gif"
+    },
+    {
+      "bytes": 317342,
+      "date": "2026-11-29T23:37:59.364Z",
+      "id": "6b0cb757e65c4c3c7e982031",
+      "isUpload": true,
+      "mimeType": "image/gif",
+      "name": "whip.gif",
+      "pos": 140737488568320,
+      "url": "https://trello.com/1/cards/6b0af6a3b592056d7d54f277/attachments/6b0cb757e65c4c3c7e982031/download/whip.gif"
+    },
+    {
+      "bytes": 410868,
+      "date": "2026-11-29T23:40:34.296Z",
+      "id": "6b0cb7f2485f2ff7edf102d6",
+      "isUpload": true,
+      "mimeType": "image/gif",
+      "name": "salami.gif",
+      "pos": 140737488584704,
+      "url": "https://trello.com/1/cards/6b0af6a3b592056d7d54f277/attachments/6b0cb7f2485f2ff7edf102d6/download/salami.gif"
+    },
+    {
+      "bytes": 185126,
+      "date": "2026-11-29T23:41:24.495Z",
+      "id": "6b0cb82442f13f46e55adec3",
+      "isUpload": true,
+      "mimeType": "image/gif",
+      "name": "reloadfast.gif",
+      "pos": 140737488601088,
+      "url": "https://trello.com/1/cards/6b0af6a3b592056d7d54f277/attachments/6b0cb82442f13f46e55adec3/download/reloadfast.gif"
     }
   ],
   "card": {
     "closed": false,
-    "dateLastActivity": "2026-11-28T15:48:10.942Z",
-    "desc": "",
+    "dateLastActivity": "2026-11-29T23:41:29.934Z",
+    "desc": "# Lore:\n\n# **\"Assassination's the surer bet... as long as we're using my Six Pistols...\"**\n\n**Guido Mista’s six tiny Stands ride the bullets from his revolver. By kicking a round from one Pistol to the next, they can send it around cover and hit an enemy from another angle.**\n\n---\n\n## Pose:\n\n![image.webp](https://trello.com/1/cards/6b0af6a3b592056d7d54f277/attachments/6b0cb1785e839b828f8dc5b6/previews/6b0cb1785e839b828f8dc5ca/download/image.webp)\n\n![image.webp](https://trello.com/1/cards/6b0af6a3b592056d7d54f277/attachments/6b0cb17e7df50cee3bd09fc9/previews/6b0cb17f7df50cee3bd0a11b/download/image.webp)\n\n---\n\n## Ability Scaling\n\n**Bullet Control: Ricochets keep the damage scaling of the shot you fired.**\n\n**Crossfire Formation: Ricochets keep the damage scaling of the shot you fired.**\n\n**Bullet Ride: Damage scales 65% with Ability and 35% with Strength.**\n\n**Rapid Fire: Rounds scale 70% with Strength and 30% with Ability.**\n\n**Pistol Whip: Damage scales only with Strength.**\n\n**Revolver Shot: Shots scale 80% with Strength and 20% with Ability. A kicked round keeps that scaling.**\n\n**Ability includes equipped accessory bonuses.**\n\n---\n\n## Revolver Shot\n\n**Fire a round from your revolver. Shoot near a floating Pistol to start a ricochet. Headshots deal 50% more damage.**\n\n**ABILITY SCALING: Shots scale 80% with Strength and 20% with Ability. A kicked round keeps that scaling.**\n\n![shoot.gif](https://trello.com/1/cards/6b0af6a3b592056d7d54f277/attachments/6b0cb724e747d1d6f905889e/previews/6b0cb729e747d1d6f90598fb/download/shoot.gif)\n\n## Pistol Whip\n\n**With the revolver drawn, your heavy attack swings its grip into the enemy in front of you. It breaks guards and knocks them away to your left. A perfect block stops it.**\n\n**ABILITY SCALING: Damage scales only with Strength.**\n\n**Base cooldown: 3s**\n\n![whip.gif](https://trello.com/1/cards/6b0af6a3b592056d7d54f277/attachments/6b0cb757e65c4c3c7e982031/previews/6b0cb759e65c4c3c7e982195/download/whip.gif)\n\n## Reload\n\n**Tap to load the revolver one round at a time. Hold to call your floating Pistols back, even with a full cylinder.**\n\n## Tap:\n\n![reload.gif](https://trello.com/1/cards/6b0af6a3b592056d7d54f277/attachments/6b0cb344e926140725eeb9b2/previews/6b0cb348e926140725eebea9/download/reload.gif)\n\n## Hold:\n\n![recall.gif](https://trello.com/1/cards/6b0af6a3b592056d7d54f277/attachments/6b0cb368feeae122d43ef9d3/previews/6b0cb36afeeae122d43efb06/download/recall.gif)\n\n## Bullet Control\n\n**Send a Pistol 20 studs in the direction you aim. Press again to extend the line. If Crossfire is out, each use pulls one Pistol from the formation. Shoot the first one to pass the round down the line. Your revolver shots leave the Pistols in place. The last Pistol kicks it toward a visible enemy within 105 studs, even behind it. Each kick adds 17.5% damage, up to 105% with six kicks. If an enemy hits a floating Pistol, it flies back to you. You flinch and take a little damage. Ricochets keep the damage scaling of the shot you fired.**\n\n**Base cooldown: 0.16s**\n\n![control.gif](https://trello.com/1/cards/6b0af6a3b592056d7d54f277/attachments/6b0cb2e795e5aa90a6947e74/previews/6b0cb2eb95e5aa90a694847a/download/control.gif)\n\n## Crossfire Formation\n\n**Send your available Pistols to surround the spot you aim at, including any you already placed. Use it again to move the formation. Shoot a numbered Pistol to pass the round around the group. If Bullet Control is out too, the shot follows the group you hit first, then the other group, before the last Pistol aims at a nearby enemy. Ricochets keep the damage scaling of the shot you fired.**\n\n**Base cooldown: 8s**\n\n![formation.gif](https://trello.com/1/cards/6b0af6a3b592056d7d54f277/attachments/6b0cb4355648ee7a380e7caf/previews/6b0cb4365648ee7a380e7cf8/download/formation.gif)\n\n## Ricochet:\n\n![ricocheeet.gif](https://trello.com/1/cards/6b0af6a3b592056d7d54f277/attachments/6b0cb44b907325ab33e18243/previews/6b0cb44e907325ab33e183aa/download/ricocheeet.gif)\n\n## Bullet Ride\n\n**Hold to load another rider every 0.3 seconds, then release to fire. Look around and click to change direction. One Pistol hops off and stays where it kicked. Fly into a floating Pistol to start a ricochet, or press again with a rider aboard to kick toward an enemy ahead. Each turn buys a little flight time. After the last rider kicks, your view returns and the bullet keeps flying. Kick Off knocks the enemy down and launches them in the direction the bullet was traveling. More riders aboard make it faster. Damage scales 65% with Ability and 35% with Strength.**\n\n**Base cooldown: 13s**\n\n![ride.gif](https://trello.com/1/cards/6b0af6a3b592056d7d54f277/attachments/6b0cb5677b38279f229c2e3e/previews/6b0cb56e7b38279f229c3750/download/ride.gif)\n\n## Changing Direction:\n\n![direction.gif](https://trello.com/1/cards/6b0af6a3b592056d7d54f277/attachments/6b0cb5ef8f7ecdff434f875b/previews/6b0cb5f48f7ecdff434f8d8c/download/direction.gif)\n\n## Rapid Fire\n\n**Fire every round left in your cylinder toward your aim. Floating Pistols can kick each shot along the same route and stay in place. A kick adds less to these rounds than to a single shot. Rounds scale 70% with Strength and 30% with Ability.**\n\n![rapidfire.gif](https://trello.com/1/cards/6b0af6a3b592056d7d54f277/attachments/6b0cb64c8e4160213edfe507/previews/6b0cb64e8e4160213edfe693/download/rapidfire.gif)\n\n---\n\n# [Awakening Moves]\n\n## A Little Salami as a Treat (1 Bar)\n\n**Hold out slices of salami. Every Pistol beside you flies to your hand for a bite. For the next 30 seconds, the first hit on a fed Pistol while it's out knocks it away instead of sending it home, and you don't flinch. A fed Pistol's kick adds 1.5 times the damage bonus.**\n\n**Base cooldown: 18s**\n\n![salami.gif](https://trello.com/1/cards/6b0af6a3b592056d7d54f277/attachments/6b0cb7f2485f2ff7edf102d6/previews/6b0cb7f4485f2ff7edf10814/download/salami.gif)\n\n## RELOAD (1 Bar)\n**The Pistols flying beside you toss rounds into the cylinder. The more Pistols helping, the faster you reload.**\n\n![reloadfast.gif](https://trello.com/1/cards/6b0af6a3b592056d7d54f277/attachments/6b0cb82442f13f46e55adec3/previews/6b0cb82542f13f46e55ae646/download/reloadfast.gif)",
     "id": "6b0af6a3b592056d7d54f277",
     "idBoard": "6af25325efcf475a0337cd60",
     "idChecklists": [],
-    "idList": "6af25325efcf475a0337cd46",
+    "idList": "6af25325efcf475a0337cd3f",
     "labels": [
       {
         "color": "sky_dark",
@@ -27,11 +167,29 @@
         "idOrganization": "6af251bf1cc1611c25bfbeb4",
         "name": "Part 5",
         "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d807",
-        "uses": 12
+        "uses": 13
+      },
+      {
+        "color": "purple_light",
+        "id": "6af25326efcf475a0337d803",
+        "idBoard": "6af25325efcf475a0337cd60",
+        "idOrganization": "6af251bf1cc1611c25bfbeb4",
+        "name": "Epic",
+        "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d803",
+        "uses": 16
+      },
+      {
+        "color": "red",
+        "id": "6af25326efcf475a0337d7fc",
+        "idBoard": "6af25325efcf475a0337cd60",
+        "idOrganization": "6af251bf1cc1611c25bfbeb4",
+        "name": "PHYSICAL",
+        "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d7fc",
+        "uses": 42
       }
     ],
     "name": "Six Pistols",
-    "pos": 140737488269504,
+    "pos": 140737488347344,
     "shortLink": "Enz21Smp",
     "shortUrl": "https://trello.com/c/Enz21Smp",
     "url": "https://trello.com/c/Enz21Smp/301-six-pistols"
@@ -40,8 +198,8 @@
   "comments": [],
   "list": {
     "closed": false,
-    "id": "6af25325efcf475a0337cd46",
-    "name": "Unfinished / In Testing / Reworking",
-    "pos": 29696
+    "id": "6af25325efcf475a0337cd3f",
+    "name": "Stands (Arrow)",
+    "pos": 16384
   }
 }

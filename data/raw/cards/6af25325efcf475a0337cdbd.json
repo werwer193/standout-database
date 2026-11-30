@@ -137,7 +137,7 @@
         "idOrganization": "6af251bf1cc1611c25bfbeb4",
         "name": "Epic",
         "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d803",
-        "uses": 15
+        "uses": 16
       },
       {
         "color": "red",
@@ -146,7 +146,7 @@
         "idOrganization": "6af251bf1cc1611c25bfbeb4",
         "name": "PHYSICAL",
         "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d7fc",
-        "uses": 40
+        "uses": 42
       },
       {
         "color": "green_dark",

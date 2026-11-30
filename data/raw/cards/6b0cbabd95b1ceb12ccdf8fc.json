@@ -1,0 +1,26 @@
+{
+  "attachments": [],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-11-29T23:52:29.050Z",
+    "desc": "",
+    "id": "6b0cbabd95b1ceb12ccdf8fc",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "Merchant Hat",
+    "pos": 140737489420288,
+    "shortLink": "kfqGvSBo",
+    "shortUrl": "https://trello.com/c/kfqGvSBo",
+    "url": "https://trello.com/c/kfqGvSBo/316-merchant-hat"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "attachments": [],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-11-29T23:52:31.720Z",
+    "desc": "",
+    "id": "6b0cbabf2cc1491241422cdd",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "Merchant Pants",
+    "pos": 140737489436672,
+    "shortLink": "AnodMmnt",
+    "shortUrl": "https://trello.com/c/AnodMmnt",
+    "url": "https://trello.com/c/AnodMmnt/317-merchant-pants"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

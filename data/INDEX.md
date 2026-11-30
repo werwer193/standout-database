@@ -35,9 +35,13 @@ Read original cards and later patch notes; archived cards may be obsolete.
 ## Codes
 
 - Active Codes | data/cards/6af25326efcf475a0337d6ae.md | https://trello.com/c/eAsaM8Jm
-- THANKFULFORSTANDOUT (3 Mysterious Arrows, 500 Dalas, 1 Hour of 2x EXP) | data/cards/6b089f600c9afe05180ef887.md | https://trello.com/c/pFfUSC6g
-- REAL200KLIKES (2 Bizarre Arrows, 4000 Dalas) | data/cards/6b089f50927f5595fbcb26ae.md | https://trello.com/c/NUTCxpEz
+- IMSORRYBANDITS (1 Bizarre Arrow) | data/cards/6b0cab5bea889bc8106f90f3.md | https://trello.com/c/ugZwmDTH
+- 300KMEMBERS! (1 Bizarre Arrow, 1 Lucky Arrow, 3000 Dalas, 30 minutes of 2x Dalas, 30 minutes of 2x EXP) | data/cards/6b0cab420819e2b0e4f74170.md | https://trello.com/c/1anub6qS
+- COOLPATCHBRO (10 Mysterious Arrows) | data/cards/6b0cab0b22320d71bc572782.md | https://trello.com/c/OZGcSJzi
 - Expired Codes | data/cards/6af741a4f333c5f0035a3386.md | https://trello.com/c/vh0pUe3m
+- SORRYFORSHUTDOWN (50 Mysterious Arrows, 3 Bizarre Arrows, 3 Lucky Arrows, 1 Part 3 Arrow, 1 Part 4 Arrow, 1 Part 5 Arrow, C Rank Opal Roka) | data/cards/6b0caae87436693e93b4f4a8.md | https://trello.com/c/B2bx4V0M
+- REAL200KLIKES (2 Bizarre Arrows, 4000 Dalas) | data/cards/6b089f50927f5595fbcb26ae.md | https://trello.com/c/NUTCxpEz
+- THANKFULFORSTANDOUT (3 Mysterious Arrows, 500 Dalas, 1 Hour of 2x EXP) | data/cards/6b089f600c9afe05180ef887.md | https://trello.com/c/pFfUSC6g
 - 200KLIKESMASSIVE (1 Mysterious Arrow, 1 Lucky Arrow, 1 Bizarre Arrow, 1 Arrow Part) | data/cards/6b033ed6f84fd4ac24712230.md | https://trello.com/c/nCo1dAHS
 - CRAZYDIAMOND (1 D Opal Roka, 20 Steel, 2000 Dalas) | data/cards/6b033eda758fd78a4cd7c58a.md | https://trello.com/c/wALbPGZ8
 - STANDOUTAGAIN (1 Lucky Arrow) | data/cards/6aface7a51055c3a351c242b.md | https://trello.com/c/qxDzjNPd
@@ -65,7 +69,7 @@ Read original cards and later patch notes; archived cards may be obsolete.
 
 ## Main Menu
 
-- Private Server | data/cards/6afca9d411dfebea917c8c6c.md | https://trello.com/c/cgEMTg0p
+- Private Server (archived) | data/cards/6afca9d411dfebea917c8c6c.md | https://trello.com/c/cgEMTg0p
 - Ranked | data/cards/6b0366adee87cf55a0f08fa7.md | https://trello.com/c/eu6oOebZ
 - Character Slots | data/cards/6af25326efcf475a0337d339.md | https://trello.com/c/UYScW7Qp
 - Catalog | data/cards/6afca9d6670904f2431a8cfe.md | https://trello.com/c/av7EpcDk
@@ -204,6 +208,7 @@ Read original cards and later patch notes; archived cards may be obsolete.
 
 ## Updates/Changelogs
 
+- 29/11/2026 (UPDATE 1.5) | data/cards/6b0c9f39431eb0189277882b.md | https://trello.com/c/daEPHDwW
 - 26/11/2026 (Thanksgiving Update) | data/cards/6b089f891d5ff03928e4a3f0.md | https://trello.com/c/Blv2uX9N
 - 24/11/2026 (Bad Company Rework) | data/cards/6b059e5ef526b5fa704e176b.md | https://trello.com/c/IaoNuyOZ
 - 22/11/2026 (UPDATE 1) | data/cards/6b03556b82ad0d64f95892d5.md | https://trello.com/c/pOSEURWv
@@ -254,6 +259,7 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - How do i remove my Stand? | data/cards/6af25325efcf475a0337d144.md | https://trello.com/c/CHVmiCPC
 - --- | data/cards/6af25325efcf475a0337cf94.md | https://trello.com/c/a8jglARD
 - Rare | data/cards/6af25325efcf475a0337cde4.md | https://trello.com/c/ZaH3e84a
+- Tower Of Gray | data/cards/6af25325efcf475a0337cd9c.md | https://trello.com/c/OSN9JWUZ
 - Yellow Temperance | data/cards/6af25325efcf475a0337d093.md | https://trello.com/c/n6S8b3FH
 - Yo-Yo Ma | data/cards/6af25326efcf475a0337d36f.md | https://trello.com/c/ujcfNa1y
 - Cinderella | data/cards/6af25325efcf475a0337cdf6.md | https://trello.com/c/98hBb8Qb
@@ -266,6 +272,7 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - The MATTEKUDASAI | data/cards/6af25326efcf475a0337d5d0.md | https://trello.com/c/StpHLbyc
 - Hermit Purple | data/cards/6af25325efcf475a0337cdd2.md | https://trello.com/c/tBcHYdKL
 - Epic | data/cards/6af25325efcf475a0337cde7.md | https://trello.com/c/YvSKFeF8
+- Six Pistols | data/cards/6b0af6a3b592056d7d54f277.md | https://trello.com/c/Enz21Smp
 - Mr. President | data/cards/6af25325efcf475a0337cdba.md | https://trello.com/c/cr0tMeyH
 - Cheap Trick | data/cards/6b02f4f746773929d351c88d.md | https://trello.com/c/rsfJCMQr
 - The Hustle | data/cards/6af25326efcf475a0337d5ca.md | https://trello.com/c/znmOw5cj
@@ -292,6 +299,7 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - Silver Chariot | data/cards/6af25325efcf475a0337cd99.md | https://trello.com/c/agJX3yGY
 - Strength | data/cards/6af25325efcf475a0337cdcc.md | https://trello.com/c/BU3CoI2S
 - Mythical | data/cards/6af25325efcf475a0337cded.md | https://trello.com/c/OPvp7tBE
+- White Album | data/cards/6b0ca12e22841e0e812a4e6f.md | https://trello.com/c/89pPIbQl
 - The Hand | data/cards/6af77ccc6ab12a7a58a10c9a.md | https://trello.com/c/tHowaNlV
 - Mandom | data/cards/6af25325efcf475a0337cdc9.md | https://trello.com/c/55WCbJyU
 - Bad Company | data/cards/6af8b2c29ba5f50e86a52b13.md | https://trello.com/c/TuC44KyC
@@ -322,7 +330,6 @@ Read original cards and later patch notes; archived cards may be obsolete.
 ## Exclusive Stands
 
 - Heaven's Door Prime | data/cards/6af98dcb66915699831d66e8.md | https://trello.com/c/b4OfpUtd
-- Dolly Dagger | data/cards/6b0354dad1841cedb2f6fd9a.md | https://trello.com/c/0xCE61PA
 
 ## Alternative Color Schemes
 
@@ -521,15 +528,13 @@ Read original cards and later patch notes; archived cards may be obsolete.
 
 ## Unfinished / In Testing / Reworking
 
-- Six Pistols | data/cards/6b0af6a3b592056d7d54f277.md | https://trello.com/c/Enz21Smp
-- Nijimura House | data/cards/6b084ec18fc81f2f93f28e4c.md | https://trello.com/c/qnb2bW2T
+- Dolly Dagger | data/cards/6b0354dad1841cedb2f6fd9a.md | https://trello.com/c/0xCE61PA
 - Cyborg (archived) | data/cards/6b05c5b1b5b5b88d43a1f561.md | https://trello.com/c/xKGt7WBK
 - Rock Human | data/cards/6b05c8f2d1edf7233a1a0aa5.md | https://trello.com/c/zW2GGMyk
 - Metallica | data/cards/6af77ccbba0f54b61330555c.md | https://trello.com/c/116ZRId8
 - Zeppeli Hamon (archived) | data/cards/6af25326efcf475a0337d58e.md | https://trello.com/c/GhrRflye
 - Sticky Fingers | data/cards/6af25325efcf475a0337ce92.md | https://trello.com/c/8bBAdbzK
 - Cat Size | data/cards/6af25325efcf475a0337cdb7.md | https://trello.com/c/mHJgTCme
-- Tower Of Gray | data/cards/6af25325efcf475a0337cd9c.md | https://trello.com/c/OSN9JWUZ
 - West End Girl | data/cards/6af25325efcf475a0337d0fc.md | https://trello.com/c/XIOKXhMm
 - Pearl Jam | data/cards/6af25326efcf475a0337d1a4.md | https://trello.com/c/cr3fyjCg
 - Dark Blue Moon | data/cards/6af25325efcf475a0337cdfc.md | https://trello.com/c/gkqducJQ
@@ -538,7 +543,7 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - In a Silent Way | data/cards/6af25325efcf475a0337ce02.md | https://trello.com/c/fRNkK8lf
 - Eclipse Eight | data/cards/6af25325efcf475a0337d0c0.md | https://trello.com/c/QljP233q
 - Anubis | data/cards/6af25325efcf475a0337cddb.md | https://trello.com/c/hZCxjDLM
-- Made in Heaven | data/cards/6af25325efcf475a0337cdf3.md | https://trello.com/c/9EdEBsv3
+- Made in Heaven (NOT GETTING ADDED ANYTIME SOON) | data/cards/6af25325efcf475a0337cdf3.md | https://trello.com/c/9EdEBsv3
 - C-Moon | data/cards/6af25325efcf475a0337cdff.md | https://trello.com/c/kusQFeoq
 - Whitesnake | data/cards/6af25325efcf475a0337cdf9.md | https://trello.com/c/KrixExTB
 
@@ -614,6 +619,7 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - Mysterious Arrow [Part 5] | data/cards/6af25326efcf475a0337d534.md | https://trello.com/c/kGVg0R8p
 - Mysterious Rock | data/cards/6af478c8d6769b007afae75a.md | https://trello.com/c/HuX4PNuE
 - Mysterious Arrow [Part 3] | data/cards/6af25326efcf475a0337d561.md | https://trello.com/c/6xAnGp5K
+- Mysterious Arrow [Part 4] | data/cards/6b0cc209af0caa50a110473b.md | https://trello.com/c/6Y0Z8vOj
 - Wood | data/cards/6af25325efcf475a0337d000.md | https://trello.com/c/6HecTqnz
 - Steel Ingot | data/cards/6af25325efcf475a0337d003.md | https://trello.com/c/6a3soH3e
 - Black Umbrella | data/cards/6af25325efcf475a0337d150.md | https://trello.com/c/XCOQHyoA
@@ -626,8 +632,8 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - Glass | data/cards/6af25326efcf475a0337d324.md | https://trello.com/c/XTkXkbbI
 - Metal Detector | data/cards/6af25326efcf475a0337d384.md | https://trello.com/c/A0sDnolh
 - Scrap | data/cards/6af25326efcf475a0337d6a2.md | https://trello.com/c/I2U4X9xN
-- 2x Exp Booster | data/cards/6af74650a664ea90a84544df.md | https://trello.com/c/UNKtr9DK
-- 2x Coins Booster | data/cards/6af7453a80b7a74500eeb89a.md | https://trello.com/c/aF12mHKi
+- 2x Exp Booster (archived) | data/cards/6af74650a664ea90a84544df.md | https://trello.com/c/UNKtr9DK
+- 2x Coins Booster (archived) | data/cards/6af7453a80b7a74500eeb89a.md | https://trello.com/c/aF12mHKi
 - Guitar | data/cards/6af786c807e755638e08dd7b.md | https://trello.com/c/hdDnuoqb
 - Pogo Stick | data/cards/6af786cbecdcb7070fcd0541.md | https://trello.com/c/jO7sXDap
 - Pluck | data/cards/6afdfa94ba0ab93312ab19fc.md | https://trello.com/c/D9n9FxBX
@@ -699,6 +705,16 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - Tarkus's Helmet | data/cards/6af88ef6045c7181f1587262.md | https://trello.com/c/5xm9to9D
 - FSA Hat | data/cards/6afdf896725b67b6faf47d1a.md | https://trello.com/c/CRASl6Hm
 - STAND OUT Badge | data/cards/6afdf975c90f751d3410e137.md | https://trello.com/c/96bF1yid
+- Keicho’s Bow | data/cards/6b0cb9f1798898ddef21a4a1.md | https://trello.com/c/AUjprLsL
+- Keicho’s Earrings | data/cards/6b0cb9f844b7b0c0a3ffa7a4.md | https://trello.com/c/VjyJ9rg4
+- Crumpled Tinfoil Hat | data/cards/6b0cba9f09d535ff295ff67a.md | https://trello.com/c/yzSsmLsh
+- Doom Repeller | data/cards/6b0cbaae9fce993d2edbe816.md | https://trello.com/c/KYrLG0jm
+- Angelo’s Eye | data/cards/6b0cbaa427b2efd3fcff1a6c.md | https://trello.com/c/bXeogDEo
+- Joseal Badge | data/cards/6b0cbab7740d66373100a578.md | https://trello.com/c/IBKC7NaE
+- Merchant Hat | data/cards/6b0cbabd95b1ceb12ccdf8fc.md | https://trello.com/c/kfqGvSBo
+- Merchant Pants | data/cards/6b0cbabf2cc1491241422cdd.md | https://trello.com/c/AnodMmnt
+- Merchant Jacket | data/cards/6b0cbac235c724baa52e7c64.md | https://trello.com/c/jOy0YjlZ
+- Six Eyes | data/cards/6b0cbacd91c32a819c40ab38.md | https://trello.com/c/dC3yaz55
 
 ## Gardening / Gardening Items
 
@@ -864,8 +880,11 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - Bandit Problem | data/cards/6af25326efcf475a0337d55b.md | https://trello.com/c/N0G5G6hp
 - The Statue of Sorrow | data/cards/6af25326efcf475a0337d5df.md | https://trello.com/c/5GhlPI4P
 - Museum Errands | data/cards/6af389fef4a37243ff77ef85.md | https://trello.com/c/BA8EVHpC
+- Seal The Deal | data/cards/6b0cc3497ee6fde9cbc188b8.md | https://trello.com/c/DSZmJpHq
 - Bubble Practice | data/cards/6af25326efcf475a0337d300.md | https://trello.com/c/mejlmxRj
-- Daily Quests | data/cards/6af25326efcf475a0337d2eb.md | https://trello.com/c/iErRdhYz
+- Number One | data/cards/6b0cbe736f3674bced65f73f.md | https://trello.com/c/vi4jLe1s
+- Repeatable Quests | data/cards/6af25326efcf475a0337d2eb.md | https://trello.com/c/iErRdhYz
+- Affordable Bamboozle | data/cards/6b0cc08f06f42b283e36a039.md | https://trello.com/c/hq2bFrOL
 - Yo-Yo, What the hell, Ma?! | data/cards/6af25326efcf475a0337d591.md | https://trello.com/c/jVbTedrR
 - Catalytic Converter | data/cards/6af9df164bdfe1c142464cb1.md | https://trello.com/c/lf1QDNF7
 - Clean Business | data/cards/6af389766aaef067baca06a4.md | https://trello.com/c/tTy3xVvl
@@ -879,6 +898,7 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - World Events | data/cards/6af25325efcf475a0337d16e.md | https://trello.com/c/b64kA7kD
 - Jotaro | data/cards/6af25325efcf475a0337d10e.md | https://trello.com/c/lNynrdxm
 - DIO | data/cards/6af25325efcf475a0337d11a.md | https://trello.com/c/b7QeyyHE
+- Wandering Trader | data/cards/6b0cc64a682ed1ee22e11fb9.md | https://trello.com/c/845Sq5Vw
 - Money Transport | data/cards/6af25326efcf475a0337d37e.md | https://trello.com/c/m99X5Ahs
 - Weather Events | data/cards/6af25325efcf475a0337d16b.md | https://trello.com/c/OgfALEc6
 - Meteor | data/cards/6af25325efcf475a0337ce1d.md | https://trello.com/c/M7WJ3AXL
@@ -914,15 +934,18 @@ Read original cards and later patch notes; archived cards may be obsolete.
 
 - How do i start a raid? | data/cards/6af25326efcf475a0337d34e.md | https://trello.com/c/DcG7BpSr
 - ----- | data/cards/6af25326efcf475a0337d351.md | https://trello.com/c/u8AJ9KLv
-- Train Raid | data/cards/6af25326efcf475a0337d345.md | https://trello.com/c/I38LveAq
+- Train Raid (40+) | data/cards/6af25326efcf475a0337d345.md | https://trello.com/c/I38LveAq
 - Train Shop | data/cards/6af25326efcf475a0337d3cf.md | https://trello.com/c/UeLLY8B7
 - ----- | data/cards/6af25326efcf475a0337d3d2.md | https://trello.com/c/Xsl74zea
-- Highway Star Raid | data/cards/6af25326efcf475a0337d564.md | https://trello.com/c/YUCEPo9g
+- Highway Star Raid (35+) | data/cards/6af25326efcf475a0337d564.md | https://trello.com/c/YUCEPo9g
 - Highway Star Shop | data/cards/6af25326efcf475a0337d5d9.md | https://trello.com/c/wZpQYjoA
 - ---- | data/cards/6af25326efcf475a0337d5dc.md | https://trello.com/c/jLoMSlC0
-- 77 Rings Raid | data/cards/6af7415f686318b25a052974.md | https://trello.com/c/DJVrV4fk
+- 77 Rings Raid (45+) | data/cards/6af7415f686318b25a052974.md | https://trello.com/c/DJVrV4fk
 - 77 Rings Shop | data/cards/6af74161be0d24c125ecc187.md | https://trello.com/c/K8qZDu5o
 - ---- | data/cards/6af7416310bc01b7d9bb52d1.md | https://trello.com/c/zmR3HVlb
+- Nijimura House (25+) | data/cards/6b084ec18fc81f2f93f28e4c.md | https://trello.com/c/qnb2bW2T
+- Nijimura House Shop | data/cards/6b0cb9950480564f0d7d34f6.md | https://trello.com/c/RFgTNMxy
+- --- | data/cards/6b0cb878c1164e624dc06cce.md | https://trello.com/c/uhCCHVZ6
 
 ## NPCs
 
@@ -953,6 +976,12 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - Sketchy Man | data/cards/6af43846cda3a9f638c60a73.md | https://trello.com/c/F8kWEMOc
 - Major Tom | data/cards/6af872c92e3e5f7d89734f46.md | https://trello.com/c/KdXmrobo
 - Lenny | data/cards/6af9dee40e5807ce00e8d427.md | https://trello.com/c/ZwRHKAC9
+- Bricky | data/cards/6b0cbfc6b3736eaec7ce9a4e.md | https://trello.com/c/ENx9Mrux
+- Distressed Designer | data/cards/6b0cc06250a7ee62f546f6e0.md | https://trello.com/c/qNUyYx1j
+- Lazy Landscaper | data/cards/6b0cc2e31124bf11c51c2876.md | https://trello.com/c/w5eNv0BI
+- Sealsar Zeppeli | data/cards/6b0cc416e2a9e9fff8d7e5fe.md | https://trello.com/c/sUfLDw23
+- Josef Joseal | data/cards/6b0cc419262fbfadbd3a2dd3.md | https://trello.com/c/2I6yXUzS
+- Wandering Trader | data/cards/6b0cc6abfd8de4b027c13597.md | https://trello.com/c/VzyXaFTb
 
 ## Enemies/Bosses
 
@@ -979,11 +1008,13 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - SWAT | data/cards/6af25326efcf475a0337d5c4.md | https://trello.com/c/xsO8UASY
 - CEO of Fighting | data/cards/6af25326efcf475a0337d5e5.md | https://trello.com/c/NlRXSbtt
 - Stand User | data/cards/6af43fd71d541310e07b6fa0.md | https://trello.com/c/REOZ64tV
-- Bizarre Shark | data/cards/6afcac096bdb0a19b7341fb7.md | https://trello.com/c/cpiEUHdX
+- Clash | data/cards/6afcac096bdb0a19b7341fb7.md | https://trello.com/c/cpiEUHdX
 - Risen Dead | data/cards/6afcac0b18d0ec7b96c8909b.md | https://trello.com/c/1wnerNWH
 - Tarkus | data/cards/6afcad12c4ac9fd8cbc38cc6.md | https://trello.com/c/vl5pyveJ
 - Dio Brando | data/cards/6afcad0c69d671051552b601.md | https://trello.com/c/dAhMtFQd
 - Highway Star | data/cards/6afcad1c89009886eba2fb2d.md | https://trello.com/c/BlkJ1pef
+- Josef Joseal (archived) | data/cards/6b0cc45bcc25aee6c727cdcd.md | https://trello.com/c/NjGl7uNg
+- Sealsar Zeppeli | data/cards/6b0cc466ad2eff20a9718b15.md | https://trello.com/c/P4RnTdhg
 
 ## Gang System
 
@@ -1204,7 +1235,7 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - --- | data/cards/6af5de5000625dce8431b04f.md | https://trello.com/c/o19IIG3w
 - Products | data/cards/6af5de31807347342eabe9d0.md | https://trello.com/c/yvQxCEUc
 - Stand Arrows | data/cards/6af25325efcf475a0337cfa3.md | https://trello.com/c/WdOOpDqR
-- 2x Boosters | data/cards/6af25325efcf475a0337cfa6.md | https://trello.com/c/6NXBgkmF
+- 2x Boosters (archived) | data/cards/6af25325efcf475a0337cfa6.md | https://trello.com/c/6NXBgkmF
 - Community Rewards | data/cards/6af25325efcf475a0337cfa9.md | https://trello.com/c/woFR1Irm
 - Starter Pack | data/cards/6af25326efcf475a0337d3c3.md | https://trello.com/c/gkjRiLjQ
 - Emotes/Emojis | data/cards/6af25326efcf475a0337d3c6.md | https://trello.com/c/cdrpFfQv

@@ -147,7 +147,7 @@
         "idOrganization": "6af251bf1cc1611c25bfbeb4",
         "name": "ELEMENT",
         "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d804",
-        "uses": 12
+        "uses": 13
       },
       {
         "color": "purple_light",
@@ -165,7 +165,7 @@
         "idOrganization": "6af251bf1cc1611c25bfbeb4",
         "name": "Rare",
         "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d80c",
-        "uses": 15
+        "uses": 17
       }
     ],
     "name": "The Sun",

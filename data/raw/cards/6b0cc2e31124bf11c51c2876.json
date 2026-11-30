@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 447793,
+      "date": "2026-11-30T00:27:28.638Z",
+      "id": "6b0cc2f0a0f045d84afbad9a",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image_2026-11-30_012728233.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b0cc2e31124bf11c51c2876/attachments/6b0cc2f0a0f045d84afbad9a/download/image_2026-11-30_012728233.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-11-30T00:30:18.549Z",
+    "desc": "# Gives [https://trello.com/c/DSZmJpHq/326-seal-the-deal](https://trello.com/c/DSZmJpHq/326-seal-the-deal \"smartCard-inline\")\n\n# Located at [https://trello.com/c/eZMlQSyN/53-the-shore](https://trello.com/c/eZMlQSyN/53-the-shore \"smartCard-inline\")",
+    "id": "6b0cc2e31124bf11c51c2876",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd4a",
+    "labels": [],
+    "name": "Lazy Landscaper",
+    "pos": 140737488650240,
+    "shortLink": "w5eNv0BI",
+    "shortUrl": "https://trello.com/c/w5eNv0BI",
+    "url": "https://trello.com/c/w5eNv0BI/325-lazy-landscaper"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd4a",
+    "name": "NPCs",
+    "pos": 98304
+  }
+}

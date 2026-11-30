@@ -1,0 +1,47 @@
+{
+  "attachments": [
+    {
+      "bytes": 172385,
+      "date": "2026-11-30T00:41:58.309Z",
+      "id": "6b0cc65691c32a819c4fae57",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b0cc64a682ed1ee22e11fb9/attachments/6b0cc65691c32a819c4fae57/download/image.png"
+    },
+    {
+      "bytes": 611776,
+      "date": "2026-11-30T00:43:09.169Z",
+      "id": "6b0cc69da4a89750902f4081",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488371712,
+      "url": "https://trello.com/1/cards/6b0cc64a682ed1ee22e11fb9/attachments/6b0cc69da4a89750902f4081/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-11-30T00:44:33.741Z",
+    "desc": "# The [https://trello.com/c/845Sq5Vw/331-wandering-trader](https://trello.com/c/845Sq5Vw/331-wandering-trader \"smartCard-inline\") spawns around the map with a randomly generated pool of tradeable items.\n\n# You can trade arrows to get a random item in this pool.\n\n# For example:\n\n![image.webp](https://trello.com/1/cards/6b0cc64a682ed1ee22e11fb9/attachments/6b0cc69da4a89750902f4081/previews/6b0cc69da4a89750902f4094/download/image.webp)",
+    "id": "6b0cc64a682ed1ee22e11fb9",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd43",
+    "labels": [],
+    "name": "Wandering Trader",
+    "pos": 140737488335872,
+    "shortLink": "845Sq5Vw",
+    "shortUrl": "https://trello.com/c/845Sq5Vw",
+    "url": "https://trello.com/c/845Sq5Vw/331-wandering-trader"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd43",
+    "name": "Weather Events/World Events",
+    "pos": 65536
+  }
+}

@@ -12,8 +12,8 @@
     }
   ],
   "card": {
-    "closed": false,
-    "dateLastActivity": "2026-11-18T19:40:29.713Z",
+    "closed": true,
+    "dateLastActivity": "2026-11-29T23:42:19.686Z",
     "desc": "# [https://trello.com/c/ypo3iITT/521-private-server](https://trello.com/c/ypo3iITT/521-private-server \"smartCard-inline\")",
     "id": "6afca9d411dfebea917c8c6c",
     "idBoard": "6af25325efcf475a0337cd60",

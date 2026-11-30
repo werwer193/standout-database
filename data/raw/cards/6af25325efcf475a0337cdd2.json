@@ -157,7 +157,7 @@
         "idOrganization": "6af251bf1cc1611c25bfbeb4",
         "name": "PHYSICAL",
         "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d7fc",
-        "uses": 40
+        "uses": 42
       },
       {
         "color": "purple_light",
@@ -184,7 +184,7 @@
         "idOrganization": "6af251bf1cc1611c25bfbeb4",
         "name": "Rare",
         "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d80c",
-        "uses": 15
+        "uses": 17
       }
     ],
     "name": "Hermit Purple",

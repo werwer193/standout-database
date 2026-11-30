@@ -1,0 +1,47 @@
+{
+  "attachments": [
+    {
+      "bytes": 15440,
+      "date": "2026-11-29T23:49:42.274Z",
+      "id": "6b0cba16a46e3c2aeff51d26",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image_2026-11-30_004941847.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b0cb9f1798898ddef21a4a1/attachments/6b0cba16a46e3c2aeff51d26/download/image_2026-11-30_004941847.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-11-29T23:50:43.164Z",
+    "desc": "# Obtainable from: [https://trello.com/c/qnb2bW2T/286-nijimura-house-25](https://trello.com/c/qnb2bW2T/286-nijimura-house-25 \"smartCard-inline\")\n\n# **When equipped gives you:**\n\n**+4 Ability**\n\n**+10% Projectile Speed**\n\n**+15% Grounded pilot speed**",
+    "id": "6b0cb9f1798898ddef21a4a1",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [
+      {
+        "color": "purple_light",
+        "id": "6af25326efcf475a0337d7fb",
+        "idBoard": "6af25325efcf475a0337cd60",
+        "idOrganization": "6af251bf1cc1611c25bfbeb4",
+        "name": "Accessory",
+        "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d7fb",
+        "uses": 67
+      }
+    ],
+    "name": "Keicho’s Bow",
+    "pos": 140737489321984,
+    "shortLink": "AUjprLsL",
+    "shortUrl": "https://trello.com/c/AUjprLsL",
+    "url": "https://trello.com/c/AUjprLsL/310-keichos-bow"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

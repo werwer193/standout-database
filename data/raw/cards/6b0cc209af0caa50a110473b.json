@@ -1,0 +1,47 @@
+{
+  "attachments": [
+    {
+      "bytes": 150603,
+      "date": "2026-11-30T00:24:09.018Z",
+      "id": "6b0cc229fe20d030f6e77fe3",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image_2026-11-30_012408641.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b0cc209af0caa50a110473b/attachments/6b0cc229fe20d030f6e77fe3/download/image_2026-11-30_012408641.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-11-30T00:24:39.634Z",
+    "desc": "# **It only awakens Part 4 Stands, each at the same chance, except Crazy Diamond at 5%.**\n\n# Can be obtained from [https://trello.com/c/GlFJq85p/140-crafting-station](https://trello.com/c/GlFJq85p/140-crafting-station \"smartCard-inline\")",
+    "id": "6b0cc209af0caa50a110473b",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd47",
+    "labels": [
+      {
+        "color": "purple_dark",
+        "id": "6af25326efcf475a0337d7f8",
+        "idBoard": "6af25325efcf475a0337cd60",
+        "idOrganization": "6af251bf1cc1611c25bfbeb4",
+        "name": "Item",
+        "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d7f8",
+        "uses": 133
+      }
+    ],
+    "name": "Mysterious Arrow [Part 4]",
+    "pos": 140737488427008,
+    "shortLink": "6Y0Z8vOj",
+    "shortUrl": "https://trello.com/c/6Y0Z8vOj",
+    "url": "https://trello.com/c/6Y0Z8vOj/324-mysterious-arrow-part-4"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd47",
+    "name": "Items",
+    "pos": 40960
+  }
+}

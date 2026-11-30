@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 172385,
+      "date": "2026-11-30T00:43:54.066Z",
+      "id": "6b0cc6ca49cdb3fc81d1852d",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b0cc6abfd8de4b027c13597/attachments/6b0cc6ca49cdb3fc81d1852d/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-11-30T00:44:15.446Z",
+    "desc": "# The [https://trello.com/c/845Sq5Vw/331-wandering-trader](https://trello.com/c/845Sq5Vw/331-wandering-trader \"smartCard-inline\") spawns around the map with a randomly generated pool of tradeable items.\n\n# You can trade arrows to get a random item in this pool.\n\n# For example:\n\n![image.webp](https://trello.com/1/cards/6b0cc64a682ed1ee22e11fb9/attachments/6b0cc69da4a89750902f4081/previews/6b0cc69da4a89750902f4094/download/image.webp)",
+    "id": "6b0cc6abfd8de4b027c13597",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd4a",
+    "labels": [],
+    "name": "Wandering Trader",
+    "pos": 140737488699392,
+    "shortLink": "VzyXaFTb",
+    "shortUrl": "https://trello.com/c/VzyXaFTb",
+    "url": "https://trello.com/c/VzyXaFTb/332-wandering-trader"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd4a",
+    "name": "NPCs",
+    "pos": 98304
+  }
+}

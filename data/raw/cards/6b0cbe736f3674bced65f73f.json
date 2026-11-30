@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 312896,
+      "date": "2026-11-30T00:13:49.876Z",
+      "id": "6b0cbfbd2bff91cb58714b39",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image_2026-11-30_011349520.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b0cbe736f3674bced65f73f/attachments/6b0cbfbd2bff91cb58714b39/download/image_2026-11-30_011349520.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-11-30T00:15:41.916Z",
+    "desc": "# **Quest from:** [https://trello.com/c/ENx9Mrux/321-bricky](https://trello.com/c/ENx9Mrux/321-bricky \"smartCard-inline\")\n\n# Quest:\n\n**Bring** [https://trello.com/c/ENx9Mrux/321-bricky](https://trello.com/c/ENx9Mrux/321-bricky \"smartCard-inline\") **15** [https://trello.com/c/hBwooWyX/226-rokaka](https://trello.com/c/hBwooWyX/226-rokaka \"smartCard-inline\") **0/1**\n**Talk to** [https://trello.com/c/ENx9Mrux/321-bricky](https://trello.com/c/ENx9Mrux/321-bricky \"smartCard-inline\") **0/1**\n**Find The Rock 0/1 (**[https://trello.com/c/IDYO96K8/519-angelo](https://trello.com/c/IDYO96K8/519-angelo \"smartCard-inline\")**)**\n**Return to** [https://trello.com/c/ENx9Mrux/321-bricky](https://trello.com/c/ENx9Mrux/321-bricky \"smartCard-inline\") **0/1**\n**Interact with the pile of rocks 0/1**\n\n## **Upon completion gives you:**\n\n**+2500 Dalas**\n**+1** [https://trello.com/c/gaHg9B1b/495-lucky-arrow](https://trello.com/c/gaHg9B1b/495-lucky-arrow \"smartCard-inline\")\n**+1** [https://trello.com/c/4NrBMWKk/494-bizarre-arrow](https://trello.com/c/4NrBMWKk/494-bizarre-arrow \"smartCard-inline\")\n**+1** [https://trello.com/c/bXeogDEo/313-angelos-eye](https://trello.com/c/bXeogDEo/313-angelos-eye \"smartCard-inline\")",
+    "id": "6b0cbe736f3674bced65f73f",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd4d",
+    "labels": [],
+    "name": "Number One",
+    "pos": 140737488433152,
+    "shortLink": "vi4jLe1s",
+    "shortUrl": "https://trello.com/c/vi4jLe1s",
+    "url": "https://trello.com/c/vi4jLe1s/320-number-one"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd4d",
+    "name": "Quests",
+    "pos": 61440
+  }
+}

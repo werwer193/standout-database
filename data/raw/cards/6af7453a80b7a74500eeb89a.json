@@ -12,8 +12,8 @@
     }
   ],
   "card": {
-    "closed": false,
-    "dateLastActivity": "2026-11-13T17:22:58.151Z",
+    "closed": true,
+    "dateLastActivity": "2026-11-30T00:47:23.602Z",
     "desc": "# Provides you [https://trello.com/c/NVkPX5Uv/282-coin-boost](https://trello.com/c/NVkPX5Uv/282-coin-boost \"smartCard-inline\")\n\n# Obtainable from [https://trello.com/c/GlFJq85p/140-crafting-station](https://trello.com/c/GlFJq85p/140-crafting-station \"smartCard-inline\") (The better the grade of the [https://trello.com/c/hBwooWyX/226-rokaka](https://trello.com/c/hBwooWyX/226-rokaka \"smartCard-inline\")the longer the duration.)",
     "id": "6af7453a80b7a74500eeb89a",
     "idBoard": "6af25325efcf475a0337cd60",
@@ -27,7 +27,7 @@
         "idOrganization": "6af251bf1cc1611c25bfbeb4",
         "name": "Item",
         "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d7f8",
-        "uses": 132
+        "uses": 133
       }
     ],
     "name": "2x Coins Booster",

@@ -13,8 +13,8 @@
   ],
   "card": {
     "closed": false,
-    "dateLastActivity": "2026-11-18T19:18:06.118Z",
-    "desc": "# Obtainable from: [https://trello.com/c/DJVrV4fk/199-77-rings-raid](https://trello.com/c/DJVrV4fk/199-77-rings-raid \"smartCard-inline\")\n\n# **When equipped gives you:**\n\n**+1 Strength**\n\n**+3 Health**\n\n**-10% Walk Speed**\n\n**+20% Damage Resistance**",
+    "dateLastActivity": "2026-11-29T23:48:42.922Z",
+    "desc": "# Obtainable from: [https://trello.com/c/DJVrV4fk/199-77-rings-raid](https://trello.com/c/DJVrV4fk/199-77-rings-raid \"smartCard-inline\")\n\n# **When equipped gives you:**\n\n**+1 Strength**\n\n**+3 Health**\n\n**-10% Walk Speed**\n\n**+12% Damage Resistance**",
     "id": "6af88ef6045c7181f1587262",
     "idBoard": "6af25325efcf475a0337cd60",
     "idChecklists": [],
@@ -27,7 +27,7 @@
         "idOrganization": "6af251bf1cc1611c25bfbeb4",
         "name": "Accessory",
         "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d7fb",
-        "uses": 61
+        "uses": 67
       }
     ],
     "name": "Tarkus's Helmet",

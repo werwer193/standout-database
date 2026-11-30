@@ -13,8 +13,8 @@
   ],
   "card": {
     "closed": false,
-    "dateLastActivity": "2026-11-17T19:37:38.080Z",
-    "desc": "# Sharks will show up if you try to escape into the sea whilst in combat.",
+    "dateLastActivity": "2026-11-30T00:37:01.907Z",
+    "desc": "# Clash will show up if you try to escape into the sea whilst in combat.",
     "id": "6afcac096bdb0a19b7341fb7",
     "idBoard": "6af25325efcf475a0337cd60",
     "idChecklists": [],
@@ -27,14 +27,14 @@
         "idOrganization": "6af251bf1cc1611c25bfbeb4",
         "name": "Enemy",
         "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d7ff",
-        "uses": 30
+        "uses": 32
       }
     ],
-    "name": "Bizarre Shark",
+    "name": "Clash",
     "pos": 140737488748544,
     "shortLink": "cpiEUHdX",
     "shortUrl": "https://trello.com/c/cpiEUHdX",
-    "url": "https://trello.com/c/cpiEUHdX/244-bizarre-shark"
+    "url": "https://trello.com/c/cpiEUHdX/244-clash"
   },
   "checklists": [],
   "comments": [],

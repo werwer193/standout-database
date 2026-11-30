@@ -9,29 +9,89 @@
       "name": "image_2026-11-26_162246900.png",
       "pos": 140737488355328,
       "url": "https://trello.com/1/cards/6b084ec18fc81f2f93f28e4c/attachments/6b084ec60b0b700521de7468/download/image_2026-11-26_162246900.png"
+    },
+    {
+      "bytes": 62012,
+      "date": "2026-11-30T01:14:22.082Z",
+      "id": "6b0ccdeed7af975b90f6166f",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488371712,
+      "url": "https://trello.com/1/cards/6b084ec18fc81f2f93f28e4c/attachments/6b0ccdeed7af975b90f6166f/download/image.png"
+    },
+    {
+      "bytes": 62012,
+      "date": "2026-11-30T01:14:32.069Z",
+      "id": "6b0ccdf89f119df943cad84b",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488388096,
+      "url": "https://trello.com/1/cards/6b084ec18fc81f2f93f28e4c/attachments/6b0ccdf89f119df943cad84b/download/image.png"
+    },
+    {
+      "bytes": 28602,
+      "date": "2026-11-30T01:17:43.036Z",
+      "id": "6b0cceb71ecd23123ea37338",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488404480,
+      "url": "https://trello.com/1/cards/6b084ec18fc81f2f93f28e4c/attachments/6b0cceb71ecd23123ea37338/download/image.png"
+    },
+    {
+      "bytes": 193036,
+      "date": "2026-11-30T01:20:58.430Z",
+      "id": "6b0ccf7af2fbbe366db396cc",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488420864,
+      "url": "https://trello.com/1/cards/6b084ec18fc81f2f93f28e4c/attachments/6b0ccf7af2fbbe366db396cc/download/image.png"
+    },
+    {
+      "bytes": 48157,
+      "date": "2026-11-30T01:27:22.241Z",
+      "id": "6b0cd0fa8db38df83a3b4de0",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488437248,
+      "url": "https://trello.com/1/cards/6b084ec18fc81f2f93f28e4c/attachments/6b0cd0fa8db38df83a3b4de0/download/image.png"
+    },
+    {
+      "bytes": 71673,
+      "date": "2026-11-30T01:30:07.627Z",
+      "id": "6b0cd19f1242d1287d320a65",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488453632,
+      "url": "https://trello.com/1/cards/6b084ec18fc81f2f93f28e4c/attachments/6b0cd19f1242d1287d320a65/download/image.png"
     }
   ],
   "card": {
     "closed": false,
-    "dateLastActivity": "2026-11-26T15:22:54.634Z",
-    "desc": "",
+    "dateLastActivity": "2026-11-30T01:30:20.019Z",
+    "desc": "## OVERVIEW\n\n\n---\n\n## Look in the street for a gasoline can.\n\n#### [ONCE YOU GRAB THE GAS CAN BRING IT BACK TO THE FRONT ENTRANCE OF THE NIJIMURA HOUSE.]\n\n![image.webp](https://trello.com/1/cards/6b084ec18fc81f2f93f28e4c/attachments/6b0ccdf89f119df943cad84b/previews/6b0ccdf89f119df943cad9ab/download/image.webp)\n\n---\n\n# Search the ground floor for the house key.\n\n#### The key can spawn anywhere inside of the house.\n\n![image.webp](https://trello.com/1/cards/6b084ec18fc81f2f93f28e4c/attachments/6b0cceb71ecd23123ea37338/previews/6b0cceb71ecd23123ea37399/download/image.webp)\n\n---\n\n# Defeat Okuyasu and The Hand.\n\n### [YOU MUST FIGHT OUTSIDE AS HE WILL NOT FIGHT INSIDE]\n\n![image.webp](https://trello.com/1/cards/6b084ec18fc81f2f93f28e4c/attachments/6b0ccf7af2fbbe366db396cc/previews/6b0ccf7bf2fbbe366db397a3/download/image.webp)\n\n---\n\n# Crouch to see patrol sight lines and collect the attic key, handcuff key and bow. Keep everyone out of patrol sight for bonus EXP on clear.\n\n---\n\n# Go up to the attic and defeat Keicho and Bad Company.\n\n![image.webp](https://trello.com/1/cards/6b084ec18fc81f2f93f28e4c/attachments/6b0cd0fa8db38df83a3b4de0/previews/6b0cd0fa8db38df83a3b4e1d/download/image.webp)\n\n---\n\n# Use the handcuff key to free the Nijimura Father.\n\n![image.webp](https://trello.com/1/cards/6b084ec18fc81f2f93f28e4c/attachments/6b0cd19f1242d1287d320a65/previews/6b0cd1a11242d1287d320c9c/download/image.webp)",
     "id": "6b084ec18fc81f2f93f28e4c",
     "idBoard": "6af25325efcf475a0337cd60",
     "idChecklists": [],
-    "idList": "6af25325efcf475a0337cd46",
+    "idList": "6af25325efcf475a0337cd5b",
     "labels": [],
-    "name": "Nijimura House",
-    "pos": 140737488285888,
+    "name": "Nijimura House (25+)",
+    "pos": 140737488637952,
     "shortLink": "qnb2bW2T",
     "shortUrl": "https://trello.com/c/qnb2bW2T",
-    "url": "https://trello.com/c/qnb2bW2T/286-nijimura-house"
+    "url": "https://trello.com/c/qnb2bW2T/286-nijimura-house-25"
   },
   "checklists": [],
   "comments": [],
   "list": {
     "closed": false,
-    "id": "6af25325efcf475a0337cd46",
-    "name": "Unfinished / In Testing / Reworking",
-    "pos": 29696
+    "id": "6af25325efcf475a0337cd5b",
+    "name": "Raids/Bizarre Adventures",
+    "pos": 90112
   }
 }
