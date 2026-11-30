@@ -217,7 +217,7 @@
         "idOrganization": "6af251bf1cc1611c25bfbeb4",
         "name": "Part 6",
         "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d80b",
-        "uses": 8
+        "uses": 9
       },
       {
         "color": "orange_dark",
@@ -226,7 +226,7 @@
         "idOrganization": "6af251bf1cc1611c25bfbeb4",
         "name": "ELEMENT",
         "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d804",
-        "uses": 13
+        "uses": 14
       },
       {
         "color": "purple_light",

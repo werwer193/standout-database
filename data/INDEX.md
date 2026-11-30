@@ -528,6 +528,7 @@ Read original cards and later patch notes; archived cards may be obsolete.
 
 ## Unfinished / In Testing / Reworking
 
+- Weather Report | data/cards/6b0df7ac94b3a8e59a401510.md | https://trello.com/c/or7on8Hf
 - Dolly Dagger | data/cards/6b0354dad1841cedb2f6fd9a.md | https://trello.com/c/0xCE61PA
 - Cyborg (archived) | data/cards/6b05c5b1b5b5b88d43a1f561.md | https://trello.com/c/xKGt7WBK
 - Rock Human | data/cards/6b05c8f2d1edf7233a1a0aa5.md | https://trello.com/c/zW2GGMyk

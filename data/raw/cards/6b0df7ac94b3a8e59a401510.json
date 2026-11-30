@@ -1,0 +1,65 @@
+{
+  "attachments": [
+    {
+      "bytes": 1930735,
+      "date": "2026-11-30T22:24:56.590Z",
+      "id": "6b0df7b85d768a3d3b80a07f",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image_2026-11-30_232455933.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b0df7ac94b3a8e59a401510/attachments/6b0df7b85d768a3d3b80a07f/download/image_2026-11-30_232455933.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-11-30T22:25:09.413Z",
+    "desc": "",
+    "id": "6b0df7ac94b3a8e59a401510",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd46",
+    "labels": [
+      {
+        "color": "black_light",
+        "id": "6af25326efcf475a0337d80b",
+        "idBoard": "6af25325efcf475a0337cd60",
+        "idOrganization": "6af251bf1cc1611c25bfbeb4",
+        "name": "Part 6",
+        "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d80b",
+        "uses": 9
+      },
+      {
+        "color": "orange_dark",
+        "id": "6af25326efcf475a0337d804",
+        "idBoard": "6af25325efcf475a0337cd60",
+        "idOrganization": "6af251bf1cc1611c25bfbeb4",
+        "name": "ELEMENT",
+        "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d804",
+        "uses": 14
+      },
+      {
+        "color": "red",
+        "id": "6af25326efcf475a0337d7fc",
+        "idBoard": "6af25325efcf475a0337cd60",
+        "idOrganization": "6af251bf1cc1611c25bfbeb4",
+        "name": "PHYSICAL",
+        "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d7fc",
+        "uses": 43
+      }
+    ],
+    "name": "Weather Report",
+    "pos": 140737488269504,
+    "shortLink": "or7on8Hf",
+    "shortUrl": "https://trello.com/c/or7on8Hf",
+    "url": "https://trello.com/c/or7on8Hf/333-weather-report"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd46",
+    "name": "Unfinished / In Testing / Reworking",
+    "pos": 29696
+  }
+}

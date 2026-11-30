@@ -215,7 +215,7 @@
         "idOrganization": "6af251bf1cc1611c25bfbeb4",
         "name": "PHYSICAL",
         "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d7fc",
-        "uses": 42
+        "uses": 43
       },
       {
         "color": "orange_dark",
@@ -224,7 +224,7 @@
         "idOrganization": "6af251bf1cc1611c25bfbeb4",
         "name": "ELEMENT",
         "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d804",
-        "uses": 13
+        "uses": 14
       }
     ],
     "name": "White Album",
