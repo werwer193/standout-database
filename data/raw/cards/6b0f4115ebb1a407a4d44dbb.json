@@ -1,0 +1,56 @@
+{
+  "attachments": [
+    {
+      "bytes": 172385,
+      "date": "2026-12-01T21:50:36.898Z",
+      "id": "6b0f412c62195efc9e25fccb",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "trader.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b0f4115ebb1a407a4d44dbb/attachments/6b0f412c62195efc9e25fccb/download/trader.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-01T21:53:04.094Z",
+    "desc": "# After a few minutes of the trader walking around, you will get the option “I WANNA TALK TO THE MANAGER”. If you do this the trader will try and fight you.\n\n# The trader can drop:\n[https://trello.com/c/jOy0YjlZ/318-merchant-jacket](https://trello.com/c/jOy0YjlZ/318-merchant-jacket \"smartCard-inline\")\n[https://trello.com/c/AnodMmnt/317-merchant-pants](https://trello.com/c/AnodMmnt/317-merchant-pants \"smartCard-inline\")\n[https://trello.com/c/kfqGvSBo/316-merchant-hat](https://trello.com/c/kfqGvSBo/316-merchant-hat \"smartCard-inline\")\n\n---\n\n# The [https://trello.com/c/845Sq5Vw/331-wandering-trader](https://trello.com/c/845Sq5Vw/331-wandering-trader \"smartCard-inline\") spawns around the map with a randomly generated pool of tradeable items.\n\n# You can trade arrows to get a random item in this pool.\n\n# For example:\n\n![image.webp](https://trello.com/1/cards/6b0cc64a682ed1ee22e11fb9/attachments/6b0cc69da4a89750902f4081/previews/6b0cc69da4a89750902f4094/download/image.webp)",
+    "id": "6b0f4115ebb1a407a4d44dbb",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd4b",
+    "labels": [
+      {
+        "color": "red_light",
+        "id": "6af25326efcf475a0337d7ff",
+        "idBoard": "6af25325efcf475a0337cd60",
+        "idOrganization": "6af251bf1cc1611c25bfbeb4",
+        "name": "Enemy",
+        "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d7ff",
+        "uses": 33
+      },
+      {
+        "color": "blue_dark",
+        "id": "6af25326efcf475a0337d802",
+        "idBoard": "6af25325efcf475a0337cd60",
+        "idOrganization": "6af251bf1cc1611c25bfbeb4",
+        "name": "Stand User",
+        "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d802",
+        "uses": 15
+      }
+    ],
+    "name": "Wandering Trader",
+    "pos": 140737488863232,
+    "shortLink": "m3MeDhQX",
+    "shortUrl": "https://trello.com/c/m3MeDhQX",
+    "url": "https://trello.com/c/m3MeDhQX/335-wandering-trader"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd4b",
+    "name": "Enemies/Bosses",
+    "pos": 114688
+  }
+}

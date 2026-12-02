@@ -528,6 +528,7 @@ Read original cards and later patch notes; archived cards may be obsolete.
 
 ## Unfinished / In Testing / Reworking
 
+- Hierophant Green (archived) | data/cards/6b0f23e76b8ec96db7116a70.md | https://trello.com/c/b2BUtJSE
 - Weather Report | data/cards/6b0df7ac94b3a8e59a401510.md | https://trello.com/c/or7on8Hf
 - Dolly Dagger | data/cards/6b0354dad1841cedb2f6fd9a.md | https://trello.com/c/0xCE61PA
 - Cyborg (archived) | data/cards/6b05c5b1b5b5b88d43a1f561.md | https://trello.com/c/xKGt7WBK
@@ -1016,6 +1017,7 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - Highway Star | data/cards/6afcad1c89009886eba2fb2d.md | https://trello.com/c/BlkJ1pef
 - Josef Joseal (archived) | data/cards/6b0cc45bcc25aee6c727cdcd.md | https://trello.com/c/NjGl7uNg
 - Sealsar Zeppeli | data/cards/6b0cc466ad2eff20a9718b15.md | https://trello.com/c/P4RnTdhg
+- Wandering Trader | data/cards/6b0f4115ebb1a407a4d44dbb.md | https://trello.com/c/m3MeDhQX
 
 ## Gang System
 

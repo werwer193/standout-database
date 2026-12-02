@@ -1,14 +1,35 @@
 {
-  "attachments": [],
+  "attachments": [
+    {
+      "bytes": 17369,
+      "date": "2026-12-01T22:01:55.950Z",
+      "id": "6b0f43d31b24b4f5881e7c15",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image_2026-12-01_230155468.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b0cbabf2cc1491241422cdd/attachments/6b0f43d31b24b4f5881e7c15/download/image_2026-12-01_230155468.png"
+    }
+  ],
   "card": {
     "closed": false,
-    "dateLastActivity": "2026-11-29T23:52:31.720Z",
-    "desc": "",
+    "dateLastActivity": "2026-12-01T22:01:59.843Z",
+    "desc": "# Obtained from: [https://trello.com/c/m3MeDhQX/335-wandering-trader](https://trello.com/c/m3MeDhQX/335-wandering-trader \"smartCard-inline\")\n\n# **When equipped gives you:**\n\n**+2 Ability**\n**+3 Strength**\n**+4 Health**\n**Trader’s Eye (Trader’s Eye 80 studs: Spot dropped items by their rarity color. Each Merchant piece adds 80 studs of range.)**",
     "id": "6b0cbabf2cc1491241422cdd",
     "idBoard": "6af25325efcf475a0337cd60",
     "idChecklists": [],
     "idList": "6af25325efcf475a0337cd58",
-    "labels": [],
+    "labels": [
+      {
+        "color": "purple_light",
+        "id": "6af25326efcf475a0337d7fb",
+        "idBoard": "6af25325efcf475a0337cd60",
+        "idOrganization": "6af251bf1cc1611c25bfbeb4",
+        "name": "Accessory",
+        "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d7fb",
+        "uses": 70
+      }
+    ],
     "name": "Merchant Pants",
     "pos": 140737489436672,
     "shortLink": "AnodMmnt",
