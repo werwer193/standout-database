@@ -5215,6 +5215,17 @@
   },
   {
     "archived": false,
+    "id": "6b109ae72a6fc3d2d9b75d42",
+    "json": "data/raw/cards/6b109ae72a6fc3d2d9b75d42.json",
+    "last_activity": "2026-12-02T22:26:01.763Z",
+    "list": "Unfinished / In Testing / Reworking",
+    "list_id": "6af25325efcf475a0337cd46",
+    "markdown": "data/cards/6b109ae72a6fc3d2d9b75d42.md",
+    "name": "Manhattan Transfer",
+    "url": "https://trello.com/c/t2xzNGEr"
+  },
+  {
+    "archived": false,
     "id": "6b0df7ac94b3a8e59a401510",
     "json": "data/raw/cards/6b0df7ac94b3a8e59a401510.json",
     "last_activity": "2026-11-30T22:25:09.413Z",
@@ -7098,7 +7109,7 @@
     "archived": false,
     "id": "6b0cba9f09d535ff295ff67a",
     "json": "data/raw/cards/6b0cba9f09d535ff295ff67a.json",
-    "last_activity": "2026-11-29T23:54:47.964Z",
+    "last_activity": "2026-12-03T15:12:09.496Z",
     "list": "Accessories",
     "list_id": "6af25325efcf475a0337cd58",
     "markdown": "data/cards/6b0cba9f09d535ff295ff67a.md",
@@ -7175,7 +7186,7 @@
     "archived": false,
     "id": "6b0cbacd91c32a819c40ab38",
     "json": "data/raw/cards/6b0cbacd91c32a819c40ab38.json",
-    "last_activity": "2026-11-29T23:52:45.047Z",
+    "last_activity": "2026-12-03T15:20:09.770Z",
     "list": "Accessories",
     "list_id": "6af25325efcf475a0337cd58",
     "markdown": "data/cards/6b0cbacd91c32a819c40ab38.md",
@@ -8867,6 +8878,17 @@
   },
   {
     "archived": false,
+    "id": "6b11819565ce428ee8acfdfc",
+    "json": "data/raw/cards/6b11819565ce428ee8acfdfc.json",
+    "last_activity": "2026-12-03T15:17:39.782Z",
+    "list": "Quests",
+    "list_id": "6af25325efcf475a0337cd4d",
+    "markdown": "data/cards/6b11819565ce428ee8acfdfc.md",
+    "name": "The Honored One",
+    "url": "https://trello.com/c/QMf3UZcC"
+  },
+  {
+    "archived": false,
     "id": "6af25326efcf475a0337d2eb",
     "json": "data/raw/cards/6af25326efcf475a0337d2eb.json",
     "last_activity": "2026-11-30T00:28:45.205Z",
@@ -9824,6 +9846,28 @@
   },
   {
     "archived": false,
+    "id": "6b11812fec6ac0b110a4c342",
+    "json": "data/raw/cards/6b11812fec6ac0b110a4c342.json",
+    "last_activity": "2026-12-03T14:50:14.460Z",
+    "list": "NPCs",
+    "list_id": "6af25325efcf475a0337cd4a",
+    "markdown": "data/cards/6b11812fec6ac0b110a4c342.md",
+    "name": "Homeless Magician",
+    "url": "https://trello.com/c/D1yOwnTS"
+  },
+  {
+    "archived": false,
+    "id": "6b1182d012e6235cb427bfad",
+    "json": "data/raw/cards/6b1182d012e6235cb427bfad.json",
+    "last_activity": "2026-12-03T15:11:35.962Z",
+    "list": "NPCs",
+    "list_id": "6af25325efcf475a0337cd4a",
+    "markdown": "data/cards/6b1182d012e6235cb427bfad.md",
+    "name": "Crazy Theorist",
+    "url": "https://trello.com/c/rdbIMcoF"
+  },
+  {
+    "archived": false,
     "id": "6af25325efcf475a0337ce7d",
     "json": "data/raw/cards/6af25325efcf475a0337ce7d.json",
     "last_activity": "2026-11-09T23:11:52.486Z",
@@ -10162,6 +10206,17 @@
     "markdown": "data/cards/6b0f4115ebb1a407a4d44dbb.md",
     "name": "Wandering Trader",
     "url": "https://trello.com/c/m3MeDhQX"
+  },
+  {
+    "archived": false,
+    "id": "6b1183353f35acc936672492",
+    "json": "data/raw/cards/6b1183353f35acc936672492.json",
+    "last_activity": "2026-12-03T15:11:49.278Z",
+    "list": "Enemies/Bosses",
+    "list_id": "6af25325efcf475a0337cd4b",
+    "markdown": "data/cards/6b1183353f35acc936672492.md",
+    "name": "Crazy Theorist",
+    "url": "https://trello.com/c/wpp1fbxI"
   },
   {
     "archived": false,

@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 189442,
+      "date": "2026-12-03T14:48:22.217Z",
+      "id": "6b11813614b167bd3b440be3",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image_2026-12-03_154821730.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b11812fec6ac0b110a4c342/attachments/6b11813614b167bd3b440be3/download/image_2026-12-03_154821730.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-03T14:50:14.460Z",
+    "desc": "# Only spawns during a [https://trello.com/c/oxZPgRZ0/51-thunderstorm](https://trello.com/c/oxZPgRZ0/51-thunderstorm \"smartCard-inline\")\n\n# Located at the second construction zone near [https://trello.com/c/nRG9RDsj/463-bobby](https://trello.com/c/nRG9RDsj/463-bobby \"smartCard-inline\").\n\n# Gives [https://trello.com/c/QMf3UZcC/338-the-honored-one](https://trello.com/c/QMf3UZcC/338-the-honored-one \"smartCard-inline\")",
+    "id": "6b11812fec6ac0b110a4c342",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd4a",
+    "labels": [],
+    "name": "Homeless Magician",
+    "pos": 140737488715776,
+    "shortLink": "D1yOwnTS",
+    "shortUrl": "https://trello.com/c/D1yOwnTS",
+    "url": "https://trello.com/c/D1yOwnTS/337-homeless-magician"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd4a",
+    "name": "NPCs",
+    "pos": 98304
+  }
+}

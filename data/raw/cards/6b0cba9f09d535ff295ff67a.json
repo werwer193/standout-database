@@ -13,8 +13,8 @@
   ],
   "card": {
     "closed": false,
-    "dateLastActivity": "2026-11-29T23:54:47.964Z",
-    "desc": "# Obtainable from:\n\n# **When equipped gives you:**\n\n**+1 Ability**\n\n**+1 Strength**\n\n**+1 Health**",
+    "dateLastActivity": "2026-12-03T15:12:09.496Z",
+    "desc": "# Obtainable from: [https://trello.com/c/QMf3UZcC/338-the-honored-one](https://trello.com/c/QMf3UZcC/338-the-honored-one \"smartCard-inline\")\n\n# **When equipped gives you:**\n\n**+1 Ability**\n\n**+1 Strength**\n\n**+1 Health**",
     "id": "6b0cba9f09d535ff295ff67a",
     "idBoard": "6af25325efcf475a0337cd60",
     "idChecklists": [],
@@ -27,7 +27,7 @@
         "idOrganization": "6af251bf1cc1611c25bfbeb4",
         "name": "Accessory",
         "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d7fb",
-        "uses": 70
+        "uses": 71
       }
     ],
     "name": "Crumpled Tinfoil Hat",

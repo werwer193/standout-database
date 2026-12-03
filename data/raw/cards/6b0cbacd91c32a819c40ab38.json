@@ -1,14 +1,35 @@
 {
-  "attachments": [],
+  "attachments": [
+    {
+      "bytes": 15874,
+      "date": "2026-12-03T15:20:07.983Z",
+      "id": "6b1188a72973c31a5c6aae9c",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image_2026-12-03_162007607.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b0cbacd91c32a819c40ab38/attachments/6b1188a72973c31a5c6aae9c/download/image_2026-12-03_162007607.png"
+    }
+  ],
   "card": {
     "closed": false,
-    "dateLastActivity": "2026-11-29T23:52:45.047Z",
-    "desc": "",
+    "dateLastActivity": "2026-12-03T15:20:09.770Z",
+    "desc": "# Obtainable from: [https://trello.com/c/QMf3UZcC/338-the-honored-one](https://trello.com/c/QMf3UZcC/338-the-honored-one \"smartCard-inline\")\n\n# **When equipped gives you:**\n\n**+6 Ability**\n**+6 Health**\n**Limitless Style (Pose in combat above your opponent to gain damage. A grounded pose at their level extends dashes for 10 seconds. Cooldown: 30 seconds.)**\n**+6 Cursed Energy (The Honored One insists this stat exists.)**",
     "id": "6b0cbacd91c32a819c40ab38",
     "idBoard": "6af25325efcf475a0337cd60",
     "idChecklists": [],
     "idList": "6af25325efcf475a0337cd58",
-    "labels": [],
+    "labels": [
+      {
+        "color": "purple_light",
+        "id": "6af25326efcf475a0337d7fb",
+        "idBoard": "6af25325efcf475a0337cd60",
+        "idOrganization": "6af251bf1cc1611c25bfbeb4",
+        "name": "Accessory",
+        "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d7fb",
+        "uses": 71
+      }
+    ],
     "name": "Six Eyes",
     "pos": 140737489469440,
     "shortLink": "dC3yaz55",

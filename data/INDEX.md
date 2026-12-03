@@ -529,6 +529,7 @@ Read original cards and later patch notes; archived cards may be obsolete.
 ## Unfinished / In Testing / Reworking
 
 - Hierophant Green (archived) | data/cards/6b0f23e76b8ec96db7116a70.md | https://trello.com/c/b2BUtJSE
+- Manhattan Transfer | data/cards/6b109ae72a6fc3d2d9b75d42.md | https://trello.com/c/t2xzNGEr
 - Weather Report | data/cards/6b0df7ac94b3a8e59a401510.md | https://trello.com/c/or7on8Hf
 - Dolly Dagger | data/cards/6b0354dad1841cedb2f6fd9a.md | https://trello.com/c/0xCE61PA
 - Cyborg (archived) | data/cards/6b05c5b1b5b5b88d43a1f561.md | https://trello.com/c/xKGt7WBK
@@ -885,6 +886,7 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - Seal The Deal | data/cards/6b0cc3497ee6fde9cbc188b8.md | https://trello.com/c/DSZmJpHq
 - Bubble Practice | data/cards/6af25326efcf475a0337d300.md | https://trello.com/c/mejlmxRj
 - Number One | data/cards/6b0cbe736f3674bced65f73f.md | https://trello.com/c/vi4jLe1s
+- The Honored One | data/cards/6b11819565ce428ee8acfdfc.md | https://trello.com/c/QMf3UZcC
 - Repeatable Quests | data/cards/6af25326efcf475a0337d2eb.md | https://trello.com/c/iErRdhYz
 - Affordable Bamboozle | data/cards/6b0cc08f06f42b283e36a039.md | https://trello.com/c/hq2bFrOL
 - Yo-Yo, What the hell, Ma?! | data/cards/6af25326efcf475a0337d591.md | https://trello.com/c/jVbTedrR
@@ -984,6 +986,8 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - Sealsar Zeppeli | data/cards/6b0cc416e2a9e9fff8d7e5fe.md | https://trello.com/c/sUfLDw23
 - Josef Joseal | data/cards/6b0cc419262fbfadbd3a2dd3.md | https://trello.com/c/2I6yXUzS
 - Wandering Trader | data/cards/6b0cc6abfd8de4b027c13597.md | https://trello.com/c/VzyXaFTb
+- Homeless Magician | data/cards/6b11812fec6ac0b110a4c342.md | https://trello.com/c/D1yOwnTS
+- Crazy Theorist | data/cards/6b1182d012e6235cb427bfad.md | https://trello.com/c/rdbIMcoF
 
 ## Enemies/Bosses
 
@@ -1018,6 +1022,7 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - Josef Joseal (archived) | data/cards/6b0cc45bcc25aee6c727cdcd.md | https://trello.com/c/NjGl7uNg
 - Sealsar Zeppeli | data/cards/6b0cc466ad2eff20a9718b15.md | https://trello.com/c/P4RnTdhg
 - Wandering Trader | data/cards/6b0f4115ebb1a407a4d44dbb.md | https://trello.com/c/m3MeDhQX
+- Crazy Theorist | data/cards/6b1183353f35acc936672492.md | https://trello.com/c/wpp1fbxI
 
 ## Gang System
 
