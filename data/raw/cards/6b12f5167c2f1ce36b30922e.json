@@ -1,0 +1,26 @@
+{
+  "attachments": [],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-04T17:15:09.106Z",
+    "desc": "",
+    "id": "6b12f5167c2f1ce36b30922e",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd46",
+    "labels": [],
+    "name": "Steel Ball Run",
+    "pos": 140737488187584,
+    "shortLink": "TUlNSyZg",
+    "shortUrl": "https://trello.com/c/TUlNSyZg",
+    "url": "https://trello.com/c/TUlNSyZg/345-steel-ball-run"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd46",
+    "name": "Unfinished / In Testing / Reworking",
+    "pos": 29696
+  }
+}

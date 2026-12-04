@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 707845,
+      "date": "2026-12-04T10:33:22.473Z",
+      "id": "6b1296f2029a8310eaf9325c",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image_2026-12-04_113322782.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b1296eddbb6ee7edf8129b0/attachments/6b1296f2029a8310eaf9325c/download/image_2026-12-04_113322782.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-04T10:33:37.042Z",
+    "desc": "",
+    "id": "6b1296eddbb6ee7edf8129b0",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd46",
+    "labels": [],
+    "name": "Stand Homes",
+    "pos": 140737488244928,
+    "shortLink": "37CrIECL",
+    "shortUrl": "https://trello.com/c/37CrIECL",
+    "url": "https://trello.com/c/37CrIECL/342-stand-homes"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd46",
+    "name": "Unfinished / In Testing / Reworking",
+    "pos": 29696
+  }
+}

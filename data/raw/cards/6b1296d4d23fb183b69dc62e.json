@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 772565,
+      "date": "2026-12-04T10:32:57.126Z",
+      "id": "6b1296d939baedd1bafd2a3a",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image_2026-12-04_113257361.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b1296d4d23fb183b69dc62e/attachments/6b1296d939baedd1bafd2a3a/download/image_2026-12-04_113257361.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-04T10:33:05.422Z",
+    "desc": "",
+    "id": "6b1296d4d23fb183b69dc62e",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd46",
+    "labels": [],
+    "name": "Volcano Thing",
+    "pos": 140737488236736,
+    "shortLink": "w85rbGzi",
+    "shortUrl": "https://trello.com/c/w85rbGzi",
+    "url": "https://trello.com/c/w85rbGzi/341-volcano-thing"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd46",
+    "name": "Unfinished / In Testing / Reworking",
+    "pos": 29696
+  }
+}

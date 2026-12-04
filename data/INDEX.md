@@ -528,6 +528,11 @@ Read original cards and later patch notes; archived cards may be obsolete.
 
 ## Unfinished / In Testing / Reworking
 
+- Steel Ball Run | data/cards/6b12f5167c2f1ce36b30922e.md | https://trello.com/c/TUlNSyZg
+- Hierophant Green | data/cards/6b12ee5ac416a089fde29874.md | https://trello.com/c/jhqMntvU
+- Wooden Thing | data/cards/6b129714b48fff422dd13c81.md | https://trello.com/c/Hcpu1uVY
+- Volcano Thing | data/cards/6b1296d4d23fb183b69dc62e.md | https://trello.com/c/w85rbGzi
+- Stand Homes | data/cards/6b1296eddbb6ee7edf8129b0.md | https://trello.com/c/37CrIECL
 - Hierophant Green (archived) | data/cards/6b0f23e76b8ec96db7116a70.md | https://trello.com/c/b2BUtJSE
 - Manhattan Transfer | data/cards/6b109ae72a6fc3d2d9b75d42.md | https://trello.com/c/t2xzNGEr
 - Weather Report | data/cards/6b0df7ac94b3a8e59a401510.md | https://trello.com/c/or7on8Hf

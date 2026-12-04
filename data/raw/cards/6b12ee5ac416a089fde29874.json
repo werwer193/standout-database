@@ -1,0 +1,47 @@
+{
+  "attachments": [
+    {
+      "bytes": 6619,
+      "date": "2026-12-04T16:46:32.127Z",
+      "id": "6b12ee6866cea30078ee2ecc",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "hierophant green.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b12ee5ac416a089fde29874/attachments/6b12ee6866cea30078ee2ecc/download/hierophant_green.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-04T16:46:37.791Z",
+    "desc": "",
+    "id": "6b12ee5ac416a089fde29874",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd46",
+    "labels": [
+      {
+        "color": "purple_light",
+        "id": "6af25326efcf475a0337d800",
+        "idBoard": "6af25325efcf475a0337cd60",
+        "idOrganization": "6af251bf1cc1611c25bfbeb4",
+        "name": "Part 3",
+        "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d800",
+        "uses": 19
+      }
+    ],
+    "name": "Hierophant Green",
+    "pos": 140737488203968,
+    "shortLink": "jhqMntvU",
+    "shortUrl": "https://trello.com/c/jhqMntvU",
+    "url": "https://trello.com/c/jhqMntvU/344-hierophant-green"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd46",
+    "name": "Unfinished / In Testing / Reworking",
+    "pos": 29696
+  }
+}
