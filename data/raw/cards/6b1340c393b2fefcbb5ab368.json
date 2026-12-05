@@ -1,0 +1,26 @@
+{
+  "attachments": [],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-04T22:38:03.282Z",
+    "desc": "",
+    "id": "6b1340c393b2fefcbb5ab368",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd46",
+    "labels": [],
+    "name": "Mr. President Bankey Moves",
+    "pos": 140737488154816,
+    "shortLink": "1oD3T3kf",
+    "shortUrl": "https://trello.com/c/1oD3T3kf",
+    "url": "https://trello.com/c/1oD3T3kf/347-mr-president-bankey-moves"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd46",
+    "name": "Unfinished / In Testing / Reworking",
+    "pos": 29696
+  }
+}
