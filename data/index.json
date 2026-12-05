@@ -3125,6 +3125,17 @@
   },
   {
     "archived": false,
+    "id": "6b0354dad1841cedb2f6fd9a",
+    "json": "data/raw/cards/6b0354dad1841cedb2f6fd9a.json",
+    "last_activity": "2026-12-05T11:12:39.047Z",
+    "list": "Exclusive Stands",
+    "list_id": "6af98d9b39e63a20bc798320",
+    "markdown": "data/cards/6b0354dad1841cedb2f6fd9a.md",
+    "name": "Dolly Dagger",
+    "url": "https://trello.com/c/0xCE61PA"
+  },
+  {
+    "archived": false,
     "id": "6af4f1fce0ee9777cc29ec38",
     "json": "data/raw/cards/6af4f1fce0ee9777cc29ec38.json",
     "last_activity": "2026-11-11T22:54:23.135Z",
@@ -5261,11 +5272,11 @@
     "archived": false,
     "id": "6b1296d4d23fb183b69dc62e",
     "json": "data/raw/cards/6b1296d4d23fb183b69dc62e.json",
-    "last_activity": "2026-12-04T10:33:05.422Z",
+    "last_activity": "2026-12-05T14:07:21.211Z",
     "list": "Unfinished / In Testing / Reworking",
     "list_id": "6af25325efcf475a0337cd46",
     "markdown": "data/cards/6b1296d4d23fb183b69dc62e.md",
-    "name": "Volcano Thing",
+    "name": "Tropical Underworld",
     "url": "https://trello.com/c/w85rbGzi"
   },
   {
@@ -5311,17 +5322,6 @@
     "markdown": "data/cards/6b0df7ac94b3a8e59a401510.md",
     "name": "Weather Report",
     "url": "https://trello.com/c/or7on8Hf"
-  },
-  {
-    "archived": false,
-    "id": "6b0354dad1841cedb2f6fd9a",
-    "json": "data/raw/cards/6b0354dad1841cedb2f6fd9a.json",
-    "last_activity": "2026-12-01T19:46:50.551Z",
-    "list": "Unfinished / In Testing / Reworking",
-    "list_id": "6af25325efcf475a0337cd46",
-    "markdown": "data/cards/6b0354dad1841cedb2f6fd9a.md",
-    "name": "Dolly Dagger",
-    "url": "https://trello.com/c/0xCE61PA"
   },
   {
     "archived": true,
