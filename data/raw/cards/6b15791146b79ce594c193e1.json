@@ -1,0 +1,47 @@
+{
+  "attachments": [
+    {
+      "bytes": 25424,
+      "date": "2026-12-06T15:02:55.708Z",
+      "id": "6b15791fec6a495ec2fe0b78",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image_2026-12-06_160254969.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b15791146b79ce594c193e1/attachments/6b15791fec6a495ec2fe0b78/download/image_2026-12-06_160254969.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-06T15:03:24.103Z",
+    "desc": "# Obtainable from:\n\n# **When equipped gives you:**\n**+5 Ability**\n**+3 Health**\n\n**Full Sailor set (Sailor Hat + Sailor Scarf): Water attack damage +7%, Soaked duration +15%.**",
+    "id": "6b15791146b79ce594c193e1",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [
+      {
+        "color": "purple_light",
+        "id": "6af25326efcf475a0337d7fb",
+        "idBoard": "6af25325efcf475a0337cd60",
+        "idOrganization": "6af251bf1cc1611c25bfbeb4",
+        "name": "Accessory",
+        "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d7fb",
+        "uses": 103
+      }
+    ],
+    "name": "Sailor Hat",
+    "pos": 140737489895424,
+    "shortLink": "yZrv4kJp",
+    "shortUrl": "https://trello.com/c/yZrv4kJp",
+    "url": "https://trello.com/c/yZrv4kJp/382-sailor-hat"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

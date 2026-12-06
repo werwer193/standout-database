@@ -738,6 +738,29 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - Doobie's Hat | data/cards/6b14b255eb728d7e468e64ad.md | https://trello.com/c/HoiJNF5x
 - Doobie's Jacket | data/cards/6b14b25979ae96595d4124c7.md | https://trello.com/c/EGj8i8ea
 - Doobie's Pants | data/cards/6b14b26013e119d59480e12e.md | https://trello.com/c/Wt7yjxT5
+- Eijkman's Armor | data/cards/6b15737453768c81528affd9.md | https://trello.com/c/Pl0eGtKe
+- Eijkman's Leggings | data/cards/6b157379aa6b7c919e936195.md | https://trello.com/c/yGLlU9x4
+- Flashlight | data/cards/6b157408c6125002dc950969.md | https://trello.com/c/0Kb22DHf
+- Ghiaccio's Glasses | data/cards/6b157446fe3ecbcde7bae233.md | https://trello.com/c/fUH7gEd3
+- Johngalli A Pants | data/cards/6b1574940a29cff22535f067.md | https://trello.com/c/aB2kxJm2
+- Johngalli A Shirt | data/cards/6b15749a81a9e3b2ec9c71b7.md | https://trello.com/c/uHwLYKHK
+- Joseph's Hat | data/cards/6b1575ad5e481082d5767da0.md | https://trello.com/c/eel3jFva
+- Magnus Lighter | data/cards/6b15761d8647f62b2a7bfb12.md | https://trello.com/c/4YDleXzZ
+- Metallica Hat | data/cards/6b1576872ab935b06ffe4c68.md | https://trello.com/c/6KbuMQu6
+- Metallica Jacket | data/cards/6b15768b7718aa064e303a5a.md | https://trello.com/c/ByScaZtW
+- Metallica Pants | data/cards/6b15768f1d0493544c7c9a47.md | https://trello.com/c/gktzmMjP
+- Mysterious Doctor Gear | data/cards/6b1577a3d0166286521c7727.md | https://trello.com/c/wmGtJHUR
+- Okuyasu's Money Sign | data/cards/6b15780b1d475c48ebf31317.md | https://trello.com/c/dg8TWxEG
+- Pet Treats | data/cards/6b15785d331dd703c7ab5b57.md | https://trello.com/c/uTN2BKRc
+- Prosciutto's Necklace | data/cards/6b1578bd2ac2bf6d9acaf71d.md | https://trello.com/c/Ugd9pNu9
+- Sailor Hat | data/cards/6b15791146b79ce594c193e1.md | https://trello.com/c/yZrv4kJp
+- Sailor Scarf | data/cards/6b1579147823803df8989716.md | https://trello.com/c/qYy8y4ug
+- Sinful Hat | data/cards/6b15797129d38c999cc1eac4.md | https://trello.com/c/BqLpX0Vx
+- Ungalo Hat | data/cards/6b1579ac42d377ccdbee396f.md | https://trello.com/c/8FflO4Qh
+- Ungalo Shirt | data/cards/6b1579af81a9e3b2eca64345.md | https://trello.com/c/P8vMCsD3
+- Ungalo Pants | data/cards/6b1579b2428320673837b476.md | https://trello.com/c/X5hG62YF
+- Weather Report's Jacket | data/cards/6b157a608e148b79ab925ac2.md | https://trello.com/c/TROeIXta
+- Weather Report's Pants | data/cards/6b157a63c180dc708a3fc450.md | https://trello.com/c/QxyFzRjU
 
 ## Gardening / Gardening Items
 
@@ -920,6 +943,7 @@ Read original cards and later patch notes; archived cards may be obsolete.
 ## Weather Events/World Events
 
 - World Events | data/cards/6af25325efcf475a0337d16e.md | https://trello.com/c/b64kA7kD
+- Weather Report | data/cards/6b157aee359e127e52d5b7f2.md | https://trello.com/c/HfLWbiXk
 - Jotaro | data/cards/6af25325efcf475a0337d10e.md | https://trello.com/c/lNynrdxm
 - DIO | data/cards/6af25325efcf475a0337d11a.md | https://trello.com/c/b7QeyyHE
 - Wandering Trader | data/cards/6b0cc64a682ed1ee22e11fb9.md | https://trello.com/c/845Sq5Vw
@@ -1049,6 +1073,10 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - Sealsar Zeppeli | data/cards/6b0cc466ad2eff20a9718b15.md | https://trello.com/c/P4RnTdhg
 - Wandering Trader | data/cards/6b0f4115ebb1a407a4d44dbb.md | https://trello.com/c/m3MeDhQX
 - Crazy Theorist | data/cards/6b1183353f35acc936672492.md | https://trello.com/c/wpp1fbxI
+- Bruford | data/cards/6b157e33c11050b1e54908f4.md | https://trello.com/c/xMxn5Y0V
+- Eijkman | data/cards/6b157e4c321e42444c10e8cf.md | https://trello.com/c/TW1lAflf
+- Donatello | data/cards/6b157e630e81d084e9212523.md | https://trello.com/c/8g7xpp48
+- Hawaii Warrior | data/cards/6b157e669c44fcc3cadd6a1a.md | https://trello.com/c/3TmoGtad
 
 ## Gang System
 

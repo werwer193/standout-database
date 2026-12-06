@@ -13,8 +13,8 @@
   ],
   "card": {
     "closed": false,
-    "dateLastActivity": "2026-12-06T00:50:52.176Z",
-    "desc": "# Obtainable from:\n\n# **When equipped gives you:**\n**+10 Ability**\n**+3 Strength**\n**-2 Health**\n\n**Champion Swimmer +25%: Swim faster.**",
+    "dateLastActivity": "2026-12-06T15:17:14.793Z",
+    "desc": "# Obtainable from: [https://trello.com/c/rFmRxRNX/346-dios-castle-65](https://trello.com/c/rFmRxRNX/346-dios-castle-65 \"smartCard-inline\")\n\n# **When equipped gives you:**\n\n**+10 Ability**\n**+3 Strength**\n**-2 Health**\n\n**Champion Swimmer +25%: Swim faster.**",
     "id": "6b14b0bdb78f865181981153",
     "idBoard": "6af25325efcf475a0337cd60",
     "idChecklists": [],
@@ -27,7 +27,7 @@
         "idOrganization": "6af251bf1cc1611c25bfbeb4",
         "name": "Accessory",
         "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d7fb",
-        "uses": 81
+        "uses": 103
       }
     ],
     "name": "Bruford's Diadem",

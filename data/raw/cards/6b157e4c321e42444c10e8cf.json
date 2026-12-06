@@ -1,0 +1,47 @@
+{
+  "attachments": [
+    {
+      "bytes": 227168,
+      "date": "2026-12-06T15:27:14.870Z",
+      "id": "6b157ed219bfad9b93e93b51",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image_2026-12-06_162714349.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b157e4c321e42444c10e8cf/attachments/6b157ed219bfad9b93e93b51/download/image_2026-12-06_162714349.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-06T15:28:37.035Z",
+    "desc": "# Weapon: Spear\n\n# Ability: [https://trello.com/c/q7DhGek7/1-vampire](https://trello.com/c/q7DhGek7/1-vampire \"smartCard-inline\")",
+    "id": "6b157e4c321e42444c10e8cf",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd4b",
+    "labels": [
+      {
+        "color": "red_light",
+        "id": "6af25326efcf475a0337d7ff",
+        "idBoard": "6af25325efcf475a0337cd60",
+        "idOrganization": "6af251bf1cc1611c25bfbeb4",
+        "name": "Enemy",
+        "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d7ff",
+        "uses": 39
+      }
+    ],
+    "name": "Eijkman",
+    "pos": 140737488912384,
+    "shortLink": "TW1lAflf",
+    "shortUrl": "https://trello.com/c/TW1lAflf",
+    "url": "https://trello.com/c/TW1lAflf/392-eijkman"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd4b",
+    "name": "Enemies/Bosses",
+    "pos": 114688
+  }
+}

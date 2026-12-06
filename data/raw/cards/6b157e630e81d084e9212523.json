@@ -1,0 +1,56 @@
+{
+  "attachments": [
+    {
+      "bytes": 299536,
+      "date": "2026-12-06T15:30:35.781Z",
+      "id": "6b157f9b681d0d2640b1878e",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image_2026-12-06_163034831.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b157e630e81d084e9212523/attachments/6b157f9b681d0d2640b1878e/download/image_2026-12-06_163034831.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-06T15:31:16.926Z",
+    "desc": "# Stand: [https://trello.com/c/yTasOeQa/24-under-world](https://trello.com/c/yTasOeQa/24-under-world \"smartCard-inline\")",
+    "id": "6b157e630e81d084e9212523",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd4b",
+    "labels": [
+      {
+        "color": "red_light",
+        "id": "6af25326efcf475a0337d7ff",
+        "idBoard": "6af25325efcf475a0337cd60",
+        "idOrganization": "6af251bf1cc1611c25bfbeb4",
+        "name": "Enemy",
+        "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d7ff",
+        "uses": 39
+      },
+      {
+        "color": "blue_dark",
+        "id": "6af25326efcf475a0337d802",
+        "idBoard": "6af25325efcf475a0337cd60",
+        "idOrganization": "6af251bf1cc1611c25bfbeb4",
+        "name": "Stand User",
+        "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d802",
+        "uses": 18
+      }
+    ],
+    "name": "Donatello",
+    "pos": 140737488928768,
+    "shortLink": "8g7xpp48",
+    "shortUrl": "https://trello.com/c/8g7xpp48",
+    "url": "https://trello.com/c/8g7xpp48/393-donatello"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd4b",
+    "name": "Enemies/Bosses",
+    "pos": 114688
+  }
+}

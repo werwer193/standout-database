@@ -1,0 +1,47 @@
+{
+  "attachments": [
+    {
+      "bytes": 11470,
+      "date": "2026-12-06T15:09:30.834Z",
+      "id": "6b157aaa28071b18e0585a13",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image_2026-12-06_160930341.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b157a608e148b79ab925ac2/attachments/6b157aaa28071b18e0585a13/download/image_2026-12-06_160930341.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-06T15:11:48.611Z",
+    "desc": "# Obtainable from: [https://trello.com/c/HfLWbiXk/390-weather-report](https://trello.com/c/HfLWbiXk/390-weather-report \"smartCard-inline\")\n\n# **When equipped gives you:**\n\n**+15 Ability**\n**+5 Strength**\n**+10 Health**\n\n**Elemental damage +5%: Deal more fire, ice, water, thunder, acid and poison damage with any Stand.**\n\n**Full Weather Report set (jacket + pants): Heavy Weather cost -1 EX bar.**",
+    "id": "6b157a608e148b79ab925ac2",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [
+      {
+        "color": "purple_light",
+        "id": "6af25326efcf475a0337d7fb",
+        "idBoard": "6af25325efcf475a0337cd60",
+        "idOrganization": "6af251bf1cc1611c25bfbeb4",
+        "name": "Accessory",
+        "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d7fb",
+        "uses": 103
+      }
+    ],
+    "name": "Weather Report's Jacket",
+    "pos": 140737489993728,
+    "shortLink": "TROeIXta",
+    "shortUrl": "https://trello.com/c/TROeIXta",
+    "url": "https://trello.com/c/TROeIXta/388-weather-reports-jacket"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

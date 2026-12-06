@@ -1,0 +1,47 @@
+{
+  "attachments": [
+    {
+      "bytes": 25339,
+      "date": "2026-12-06T14:39:58.678Z",
+      "id": "6b1573beda1c17e192328dc7",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image_2026-12-06_153958279.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b15737453768c81528affd9/attachments/6b1573beda1c17e192328dc7/download/image_2026-12-06_153958279.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-06T15:18:44.088Z",
+    "desc": "# Obtainable from: [https://trello.com/c/rFmRxRNX/346-dios-castle-65](https://trello.com/c/rFmRxRNX/346-dios-castle-65 \"smartCard-inline\")\n\n# **When equipped gives you:**\n\n**+8 Ability**\n**+3 Strength**\n**+12 Health**\n\n**Blade damage +3%: Deal more damage with slashing hits from swords, spears and other blades.**\n\n**Thunder-Borne Forge +23%: Reduces thunder and lightning damage taken.**",
+    "id": "6b15737453768c81528affd9",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [
+      {
+        "color": "purple_light",
+        "id": "6af25326efcf475a0337d7fb",
+        "idBoard": "6af25325efcf475a0337cd60",
+        "idOrganization": "6af251bf1cc1611c25bfbeb4",
+        "name": "Accessory",
+        "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d7fb",
+        "uses": 103
+      }
+    ],
+    "name": "Eijkman's Armor",
+    "pos": 140737489649664,
+    "shortLink": "Pl0eGtKe",
+    "shortUrl": "https://trello.com/c/Pl0eGtKe",
+    "url": "https://trello.com/c/Pl0eGtKe/367-eijkmans-armor"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

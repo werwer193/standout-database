@@ -1,0 +1,717 @@
+[
+  {
+    "id": "6af25326efcf475a0337d5d0",
+    "name": "The MATTEKUDASAI",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d252",
+    "name": "Blackmore's Jacket",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d255",
+    "name": "Blackmore's Pants",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d258",
+    "name": "Blackmore's Mask",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d25b",
+    "name": "Bobby Jean's Hat",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d25e",
+    "name": "Charming Man's Jacket",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d261",
+    "name": "Charming Man's Pants",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d264",
+    "name": "DIO's Jacket",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d267",
+    "name": "DIO's Pants",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d26a",
+    "name": "Dragona's Jacket",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d26d",
+    "name": "Dragona's Pants",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d270",
+    "name": "Enrico's Jacket",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d273",
+    "name": "Enrico's Pants",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d276",
+    "name": "Hawaii Warrior's Jacket",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d279",
+    "name": "Howler's Jacket",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d27c",
+    "name": "Howler's Pants",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d27f",
+    "name": "Jodio's Earrings",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d282",
+    "name": "Jodio's Jacket",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d285",
+    "name": "Jodio's Pants",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d288",
+    "name": "Jotaro's Jacket",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d28b",
+    "name": "Jotaro's Pants",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d28e",
+    "name": "Key West's Jacket",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d291",
+    "name": "Key West's Pants",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d294",
+    "name": "Laem Chabang's Holster",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d297",
+    "name": "Laem Chabang's Jacket",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d29a",
+    "name": "Laem Chabang's Pants",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d29d",
+    "name": "Meryl Mei Qi's Jacket",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d2a0",
+    "name": "Meryl Mei Qi's Necklace",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d2a3",
+    "name": "Meryl Mei Qi's Pants",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d2a6",
+    "name": "Meryl Mei Qi's Shoulder Bows",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d2a9",
+    "name": "Ningbo's Hat",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d2ac",
+    "name": "Ningbo's Jacket",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d2af",
+    "name": "Ningbo's Pants",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d2b2",
+    "name": "Paco's Hat",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d2b5",
+    "name": "Paco's Jacket",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d2b8",
+    "name": "Paco's Pants",
+    "type": "updated"
+  },
+  {
+    "id": "6afdfde1dc9220adb87f506b",
+    "name": "Rohan's Earrings",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d2bb",
+    "name": "Rohan's Jacket",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d2be",
+    "name": "Rohan's Pants",
+    "type": "updated"
+  },
+  {
+    "id": "6afdfda7437deac83ccee6a9",
+    "name": "Rohan's G-Pen",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d2c1",
+    "name": "Shigechi's Jacket",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d2c4",
+    "name": "Shigechi's Pants",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d2c7",
+    "name": "SWAT Backpack",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d2ca",
+    "name": "SWAT Jacket",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d2cd",
+    "name": "SWAT Pants",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d2d0",
+    "name": "Usagi's Backpack",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d2d3",
+    "name": "Usagi's Pants",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d30f",
+    "name": "Ripple Training Mask",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d396",
+    "name": "D'Arby's Jacket",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d399",
+    "name": "D'Arby's Pants",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d39c",
+    "name": "Pesci's Jacket",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d597",
+    "name": "Trader's Sticky Hat",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d59d",
+    "name": "Cloak",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d5a0",
+    "name": "Coat of a Dedicated Bodyguard",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d5a3",
+    "name": "Treasure of the Lettuce Dealer",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d5e8",
+    "name": "Hand Of Fate",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d5eb",
+    "name": "Slave Of Fate",
+    "type": "updated"
+  },
+  {
+    "id": "6af43b41176d91c1951d0987",
+    "name": "Record Keeper's Monocle",
+    "type": "updated"
+  },
+  {
+    "id": "6af4458049743d59c1d4a78a",
+    "name": "This Coat is on Fire",
+    "type": "updated"
+  },
+  {
+    "id": "6af88ef6045c7181f1587262",
+    "name": "Tarkus's Helmet",
+    "type": "updated"
+  },
+  {
+    "id": "6afdf896725b67b6faf47d1a",
+    "name": "FSA Hat",
+    "type": "updated"
+  },
+  {
+    "id": "6afdf975c90f751d3410e137",
+    "name": "STAND OUT Badge",
+    "type": "updated"
+  },
+  {
+    "id": "6b0cb9f1798898ddef21a4a1",
+    "name": "Keicho’s Bow",
+    "type": "updated"
+  },
+  {
+    "id": "6b0cb9f844b7b0c0a3ffa7a4",
+    "name": "Keicho’s Earrings",
+    "type": "updated"
+  },
+  {
+    "id": "6b0cba9f09d535ff295ff67a",
+    "name": "Crumpled Tinfoil Hat",
+    "type": "updated"
+  },
+  {
+    "id": "6b0cbaae9fce993d2edbe816",
+    "name": "Doom Repeller",
+    "type": "updated"
+  },
+  {
+    "id": "6b0cbaa427b2efd3fcff1a6c",
+    "name": "Angelo’s Eye",
+    "type": "updated"
+  },
+  {
+    "id": "6b0cbab7740d66373100a578",
+    "name": "Joseal Badge",
+    "type": "updated"
+  },
+  {
+    "id": "6b0cbabd95b1ceb12ccdf8fc",
+    "name": "Merchant Hat",
+    "type": "updated"
+  },
+  {
+    "id": "6b0cbabf2cc1491241422cdd",
+    "name": "Merchant Pants",
+    "type": "updated"
+  },
+  {
+    "id": "6b0cbac235c724baa52e7c64",
+    "name": "Merchant Jacket",
+    "type": "updated"
+  },
+  {
+    "id": "6b0cbacd91c32a819c40ab38",
+    "name": "Six Eyes",
+    "type": "updated"
+  },
+  {
+    "id": "6b14b0b643de765cac26caf7",
+    "name": "Bruford's Armor",
+    "type": "updated"
+  },
+  {
+    "id": "6b14b0bdb78f865181981153",
+    "name": "Bruford's Diadem",
+    "type": "updated"
+  },
+  {
+    "id": "6b14b0c234eb1144a725b2d5",
+    "name": "Bruford's Leggings",
+    "type": "updated"
+  },
+  {
+    "id": "6b14b18bd9df11eb17d2a9ed",
+    "name": "Dio Brando's Jacket (Part 1)",
+    "type": "updated"
+  },
+  {
+    "id": "6b14b1929ffe6a796b131574",
+    "name": "Dio Brando's Pants (Part 1)",
+    "type": "updated"
+  },
+  {
+    "id": "6b14b199359e127e52b8aa70",
+    "name": "DIO's Diary",
+    "type": "updated"
+  },
+  {
+    "id": "6b14b2459c44fcc3caab2a58",
+    "name": "Doobie Scarf",
+    "type": "updated"
+  },
+  {
+    "id": "6b14b255eb728d7e468e64ad",
+    "name": "Doobie's Hat",
+    "type": "updated"
+  },
+  {
+    "id": "6b14b25979ae96595d4124c7",
+    "name": "Doobie's Jacket",
+    "type": "updated"
+  },
+  {
+    "id": "6b14b26013e119d59480e12e",
+    "name": "Doobie's Pants",
+    "type": "updated"
+  },
+  {
+    "id": "6b15737453768c81528affd9",
+    "name": "Eijkman's Armor",
+    "type": "added"
+  },
+  {
+    "id": "6b157379aa6b7c919e936195",
+    "name": "Eijkman's Leggings",
+    "type": "added"
+  },
+  {
+    "id": "6b157408c6125002dc950969",
+    "name": "Flashlight",
+    "type": "added"
+  },
+  {
+    "id": "6b157446fe3ecbcde7bae233",
+    "name": "Ghiaccio's Glasses",
+    "type": "added"
+  },
+  {
+    "id": "6b1574940a29cff22535f067",
+    "name": "Johngalli A Pants",
+    "type": "added"
+  },
+  {
+    "id": "6b15749a81a9e3b2ec9c71b7",
+    "name": "Johngalli A Shirt",
+    "type": "added"
+  },
+  {
+    "id": "6b1575ad5e481082d5767da0",
+    "name": "Joseph's Hat",
+    "type": "added"
+  },
+  {
+    "id": "6b15761d8647f62b2a7bfb12",
+    "name": "Magnus Lighter",
+    "type": "added"
+  },
+  {
+    "id": "6b1576872ab935b06ffe4c68",
+    "name": "Metallica Hat",
+    "type": "added"
+  },
+  {
+    "id": "6b15768b7718aa064e303a5a",
+    "name": "Metallica Jacket",
+    "type": "added"
+  },
+  {
+    "id": "6b15768f1d0493544c7c9a47",
+    "name": "Metallica Pants",
+    "type": "added"
+  },
+  {
+    "id": "6b1577a3d0166286521c7727",
+    "name": "Mysterious Doctor Gear",
+    "type": "added"
+  },
+  {
+    "id": "6b15780b1d475c48ebf31317",
+    "name": "Okuyasu's Money Sign",
+    "type": "added"
+  },
+  {
+    "id": "6b15785d331dd703c7ab5b57",
+    "name": "Pet Treats",
+    "type": "added"
+  },
+  {
+    "id": "6b1578bd2ac2bf6d9acaf71d",
+    "name": "Prosciutto's Necklace",
+    "type": "added"
+  },
+  {
+    "id": "6b15791146b79ce594c193e1",
+    "name": "Sailor Hat",
+    "type": "added"
+  },
+  {
+    "id": "6b1579147823803df8989716",
+    "name": "Sailor Scarf",
+    "type": "added"
+  },
+  {
+    "id": "6b15797129d38c999cc1eac4",
+    "name": "Sinful Hat",
+    "type": "added"
+  },
+  {
+    "id": "6b1579ac42d377ccdbee396f",
+    "name": "Ungalo Hat",
+    "type": "added"
+  },
+  {
+    "id": "6b1579af81a9e3b2eca64345",
+    "name": "Ungalo Shirt",
+    "type": "added"
+  },
+  {
+    "id": "6b1579b2428320673837b476",
+    "name": "Ungalo Pants",
+    "type": "added"
+  },
+  {
+    "id": "6b157a608e148b79ab925ac2",
+    "name": "Weather Report's Jacket",
+    "type": "added"
+  },
+  {
+    "id": "6b157a63c180dc708a3fc450",
+    "name": "Weather Report's Pants",
+    "type": "added"
+  },
+  {
+    "id": "6b157aee359e127e52d5b7f2",
+    "name": "Weather Report",
+    "type": "added"
+  },
+  {
+    "id": "6af25325efcf475a0337d10e",
+    "name": "Jotaro",
+    "type": "updated"
+  },
+  {
+    "id": "6af25325efcf475a0337d11a",
+    "name": "DIO",
+    "type": "updated"
+  },
+  {
+    "id": "6af25325efcf475a0337ce7d",
+    "name": "Cop",
+    "type": "updated"
+  },
+  {
+    "id": "6af25325efcf475a0337ce89",
+    "name": "Hubert",
+    "type": "updated"
+  },
+  {
+    "id": "6af25325efcf475a0337ce95",
+    "name": "Charming Man",
+    "type": "updated"
+  },
+  {
+    "id": "6af25325efcf475a0337ce98",
+    "name": "Wild Cat Size",
+    "type": "updated"
+  },
+  {
+    "id": "6af25325efcf475a0337ce9b",
+    "name": "Rohan Kishibe",
+    "type": "updated"
+  },
+  {
+    "id": "6af25325efcf475a0337cebf",
+    "name": "Diamotch Guard",
+    "type": "updated"
+  },
+  {
+    "id": "6af25325efcf475a0337cf85",
+    "name": "Bobby Jean",
+    "type": "updated"
+  },
+  {
+    "id": "6af25325efcf475a0337cf8b",
+    "name": "Land Registry Security",
+    "type": "updated"
+  },
+  {
+    "id": "6af25325efcf475a0337d129",
+    "name": "Key West",
+    "type": "updated"
+  },
+  {
+    "id": "6af25325efcf475a0337d12c",
+    "name": "Ningbo",
+    "type": "updated"
+  },
+  {
+    "id": "6af25325efcf475a0337d12f",
+    "name": "Laem Chabang",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d17d",
+    "name": "Vampire",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d2dc",
+    "name": "Leprechaun",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d34b",
+    "name": "Seal",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d50a",
+    "name": "Pesci",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d50d",
+    "name": "Prosciutto",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d59a",
+    "name": "Yo-Yo Ma",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d5af",
+    "name": "Thug",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d5bb",
+    "name": "Food Safety Agency Inspector",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d5c4",
+    "name": "SWAT",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d5e5",
+    "name": "CEO of Fighting",
+    "type": "updated"
+  },
+  {
+    "id": "6af43fd71d541310e07b6fa0",
+    "name": "Stand User",
+    "type": "updated"
+  },
+  {
+    "id": "6afcac096bdb0a19b7341fb7",
+    "name": "Clash",
+    "type": "updated"
+  },
+  {
+    "id": "6afcac0b18d0ec7b96c8909b",
+    "name": "Risen Dead",
+    "type": "updated"
+  },
+  {
+    "id": "6afcad12c4ac9fd8cbc38cc6",
+    "name": "Tarkus",
+    "type": "updated"
+  },
+  {
+    "id": "6afcad0c69d671051552b601",
+    "name": "Dio Brando",
+    "type": "updated"
+  },
+  {
+    "id": "6afcad1c89009886eba2fb2d",
+    "name": "Highway Star",
+    "type": "updated"
+  },
+  {
+    "id": "6b0cc45bcc25aee6c727cdcd",
+    "name": "Josef Joseal",
+    "type": "updated"
+  },
+  {
+    "id": "6b0cc466ad2eff20a9718b15",
+    "name": "Sealsar Zeppeli",
+    "type": "updated"
+  },
+  {
+    "id": "6b0f4115ebb1a407a4d44dbb",
+    "name": "Wandering Trader",
+    "type": "updated"
+  },
+  {
+    "id": "6b1183353f35acc936672492",
+    "name": "Crazy Theorist",
+    "type": "updated"
+  },
+  {
+    "id": "6b157e33c11050b1e54908f4",
+    "name": "Bruford",
+    "type": "added"
+  },
+  {
+    "id": "6b157e4c321e42444c10e8cf",
+    "name": "Eijkman",
+    "type": "added"
+  },
+  {
+    "id": "6b157e630e81d084e9212523",
+    "name": "Donatello",
+    "type": "added"
+  },
+  {
+    "id": "6b157e669c44fcc3cadd6a1a",
+    "name": "Hawaii Warrior",
+    "type": "added"
+  }
+]

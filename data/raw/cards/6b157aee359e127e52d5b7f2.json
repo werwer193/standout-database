@@ -1,0 +1,56 @@
+{
+  "attachments": [
+    {
+      "bytes": 225471,
+      "date": "2026-12-06T15:12:59.855Z",
+      "id": "6b157b7b39101cf01a4955d5",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image_2026-12-06_161259435.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b157aee359e127e52d5b7f2/attachments/6b157b7b39101cf01a4955d5/download/image_2026-12-06_161259435.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-06T15:14:38.478Z",
+    "desc": "**Stand:** [https://trello.com/c/or7on8Hf/333-weather-report](https://trello.com/c/or7on8Hf/333-weather-report \"smartCard-inline\")\n\n**Drops scale with damage dealt.**\n\n**Can drop:**\n[https://trello.com/c/QxyFzRjU/389-weather-reports-pants](https://trello.com/c/QxyFzRjU/389-weather-reports-pants \"smartCard-inline\"), [https://trello.com/c/TROeIXta/388-weather-reports-jacket](https://trello.com/c/TROeIXta/388-weather-reports-jacket \"smartCard-inline\"), [https://trello.com/c/or7on8Hf/333-weather-report](https://trello.com/c/or7on8Hf/333-weather-report \"smartCard-inline\") Stand Chip",
+    "id": "6b157aee359e127e52d5b7f2",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd43",
+    "labels": [
+      {
+        "color": "red_light",
+        "id": "6af25326efcf475a0337d7ff",
+        "idBoard": "6af25325efcf475a0337cd60",
+        "idOrganization": "6af251bf1cc1611c25bfbeb4",
+        "name": "Enemy",
+        "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d7ff",
+        "uses": 39
+      },
+      {
+        "color": "blue_dark",
+        "id": "6af25326efcf475a0337d802",
+        "idBoard": "6af25325efcf475a0337cd60",
+        "idOrganization": "6af251bf1cc1611c25bfbeb4",
+        "name": "Stand User",
+        "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d802",
+        "uses": 18
+      }
+    ],
+    "name": "Weather Report",
+    "pos": 140737488326656,
+    "shortLink": "HfLWbiXk",
+    "shortUrl": "https://trello.com/c/HfLWbiXk",
+    "url": "https://trello.com/c/HfLWbiXk/390-weather-report"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd43",
+    "name": "Weather Events/World Events",
+    "pos": 65536
+  }
+}

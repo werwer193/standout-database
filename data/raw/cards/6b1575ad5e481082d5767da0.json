@@ -1,0 +1,47 @@
+{
+  "attachments": [
+    {
+      "bytes": 9314,
+      "date": "2026-12-06T14:48:59.282Z",
+      "id": "6b1575db0f4fd1b500f36b94",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b1575ad5e481082d5767da0/attachments/6b1575db0f4fd1b500f36b94/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-06T14:49:04.989Z",
+    "desc": "# Obtainable from:\n\n# **When equipped gives you:**\n**+5 Ability**\n\n**Hamon charge rate +8%: Charge Hamon faster while holding your breath skill.**\n\n**Sling reach +20%: Hermit's Sling reaches farther outside combat.**",
+    "id": "6b1575ad5e481082d5767da0",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [
+      {
+        "color": "purple_light",
+        "id": "6af25326efcf475a0337d7fb",
+        "idBoard": "6af25325efcf475a0337cd60",
+        "idOrganization": "6af251bf1cc1611c25bfbeb4",
+        "name": "Accessory",
+        "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d7fb",
+        "uses": 103
+      }
+    ],
+    "name": "Joseph's Hat",
+    "pos": 140737489747968,
+    "shortLink": "eel3jFva",
+    "shortUrl": "https://trello.com/c/eel3jFva",
+    "url": "https://trello.com/c/eel3jFva/373-josephs-hat"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

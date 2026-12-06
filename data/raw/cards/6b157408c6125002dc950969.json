@@ -1,0 +1,47 @@
+{
+  "attachments": [
+    {
+      "bytes": 5535,
+      "date": "2026-12-06T14:41:51.289Z",
+      "id": "6b15742f91b3490ef9559e0a",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image_2026-12-06_154150848.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b157408c6125002dc950969/attachments/6b15742f91b3490ef9559e0a/download/image_2026-12-06_154150848.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-06T14:41:54.386Z",
+    "desc": "# Obtainable from:\n\n# **When equipped gives you:**\n**A clip-on flashlight that lights the path ahead and comes loose when enemies deal a quarter of your max health.**",
+    "id": "6b157408c6125002dc950969",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [
+      {
+        "color": "purple_light",
+        "id": "6af25326efcf475a0337d7fb",
+        "idBoard": "6af25325efcf475a0337cd60",
+        "idOrganization": "6af251bf1cc1611c25bfbeb4",
+        "name": "Accessory",
+        "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d7fb",
+        "uses": 103
+      }
+    ],
+    "name": "Flashlight",
+    "pos": 140737489682432,
+    "shortLink": "0Kb22DHf",
+    "shortUrl": "https://trello.com/c/0Kb22DHf",
+    "url": "https://trello.com/c/0Kb22DHf/369-flashlight"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

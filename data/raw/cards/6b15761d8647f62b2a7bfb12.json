@@ -1,0 +1,47 @@
+{
+  "attachments": [
+    {
+      "bytes": 18659,
+      "date": "2026-12-06T14:51:12.336Z",
+      "id": "6b157660ea8e7405f351f111",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image_2026-12-06_155111890.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b15761d8647f62b2a7bfb12/attachments/6b157660ea8e7405f351f111/download/image_2026-12-06_155111890.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-06T14:51:14.359Z",
+    "desc": "# Obtainable from:\n\n# **When equipped gives you:**\n**+6 Ability**\n**-4 Strength**\n\n**Burn damage +6%: Deal more fire and burn damage.**\n\n**Drowsiness buildup +10%: Apply more Drowsiness on hit.**\n\n**Withered buildup +10%: Apply more Withered stacks on hit.**",
+    "id": "6b15761d8647f62b2a7bfb12",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [
+      {
+        "color": "purple_light",
+        "id": "6af25326efcf475a0337d7fb",
+        "idBoard": "6af25325efcf475a0337cd60",
+        "idOrganization": "6af251bf1cc1611c25bfbeb4",
+        "name": "Accessory",
+        "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d7fb",
+        "uses": 103
+      }
+    ],
+    "name": "Magnus Lighter",
+    "pos": 140737489764352,
+    "shortLink": "4YDleXzZ",
+    "shortUrl": "https://trello.com/c/4YDleXzZ",
+    "url": "https://trello.com/c/4YDleXzZ/374-magnus-lighter"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

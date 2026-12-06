@@ -1,0 +1,47 @@
+{
+  "attachments": [
+    {
+      "bytes": 274021,
+      "date": "2026-12-06T15:26:19.178Z",
+      "id": "6b157e9bba78c854d6137163",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image_2026-12-06_162618673.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b157e33c11050b1e54908f4/attachments/6b157e9bba78c854d6137163/download/image_2026-12-06_162618673.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-06T15:28:49.053Z",
+    "desc": "# Weapon: [https://trello.com/c/D9n9FxBX/253-pluck](https://trello.com/c/D9n9FxBX/253-pluck \"smartCard-inline\")\n\n# Ability: [https://trello.com/c/q7DhGek7/1-vampire](https://trello.com/c/q7DhGek7/1-vampire \"smartCard-inline\")",
+    "id": "6b157e33c11050b1e54908f4",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd4b",
+    "labels": [
+      {
+        "color": "red_light",
+        "id": "6af25326efcf475a0337d7ff",
+        "idBoard": "6af25325efcf475a0337cd60",
+        "idOrganization": "6af251bf1cc1611c25bfbeb4",
+        "name": "Enemy",
+        "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d7ff",
+        "uses": 39
+      }
+    ],
+    "name": "Bruford",
+    "pos": 140737488896000,
+    "shortLink": "xMxn5Y0V",
+    "shortUrl": "https://trello.com/c/xMxn5Y0V",
+    "url": "https://trello.com/c/xMxn5Y0V/391-bruford"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd4b",
+    "name": "Enemies/Bosses",
+    "pos": 114688
+  }
+}

@@ -13,8 +13,8 @@
   ],
   "card": {
     "closed": false,
-    "dateLastActivity": "2026-12-06T00:57:57.838Z",
-    "desc": "# Obtainable from:\n\n# **When equipped gives you:**\n**+4 Ability**\n**+5 Strength**\n**+6 Health**\n\n**Status effect duration reduction +5%: Status effects on you wear off sooner.**\n\n**Full Doobie set (jacket + pants): Snake Bite.**",
+    "dateLastActivity": "2026-12-06T15:18:38.530Z",
+    "desc": "# Obtainable from: [https://trello.com/c/rFmRxRNX/346-dios-castle-65](https://trello.com/c/rFmRxRNX/346-dios-castle-65 \"smartCard-inline\")\n\n# **When equipped gives you:**\n\n**+4 Ability**\n**+5 Strength**\n**+6 Health**\n\n**Status effect duration reduction +5%: Status effects on you wear off sooner.**\n\n**Full Doobie set (jacket + pants): Snake Bite.**",
     "id": "6b14b26013e119d59480e12e",
     "idBoard": "6af25325efcf475a0337cd60",
     "idChecklists": [],
@@ -27,7 +27,7 @@
         "idOrganization": "6af251bf1cc1611c25bfbeb4",
         "name": "Accessory",
         "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d7fb",
-        "uses": 81
+        "uses": 103
       }
     ],
     "name": "Doobie's Pants",

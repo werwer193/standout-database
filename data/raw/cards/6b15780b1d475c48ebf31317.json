@@ -1,0 +1,47 @@
+{
+  "attachments": [
+    {
+      "bytes": 9998,
+      "date": "2026-12-06T14:58:29.396Z",
+      "id": "6b157815d525b6abfb42b7a7",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b15780b1d475c48ebf31317/attachments/6b157815d525b6abfb42b7a7/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-06T15:24:23.762Z",
+    "desc": "# Obtainable from: [https://trello.com/c/qnb2bW2T/286-nijimura-house-25](https://trello.com/c/qnb2bW2T/286-nijimura-house-25 \"smartCard-inline\")\n\n# **When equipped gives you:**\n\n**+3 Ability**\n**+2 Health**\n\n**Money earned +2%: Increase Dalas earned from rewards and beach find sales without multiplying crop sales, purchases, refunds or transfers.**",
+    "id": "6b15780b1d475c48ebf31317",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [
+      {
+        "color": "purple_light",
+        "id": "6af25326efcf475a0337d7fb",
+        "idBoard": "6af25325efcf475a0337cd60",
+        "idOrganization": "6af251bf1cc1611c25bfbeb4",
+        "name": "Accessory",
+        "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d7fb",
+        "uses": 103
+      }
+    ],
+    "name": "Okuyasu's Money Sign",
+    "pos": 140737489846272,
+    "shortLink": "dg8TWxEG",
+    "shortUrl": "https://trello.com/c/dg8TWxEG",
+    "url": "https://trello.com/c/dg8TWxEG/379-okuyasus-money-sign"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

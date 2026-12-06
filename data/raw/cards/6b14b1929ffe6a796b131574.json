@@ -13,8 +13,8 @@
   ],
   "card": {
     "closed": false,
-    "dateLastActivity": "2026-12-06T00:53:03.531Z",
-    "desc": "# Obtainable from:\n\n# **When equipped gives you:**\n**+10 Ability**\n**+3 Strength**\n**+3 Health**\n\n**Blood gain +5%: Gain more blood from eligible hits and Blood Drain.**\n\n**Full Dio Brando (Part 1) set (jacket + pants): +13 Ability, Blood Bank +15.**",
+    "dateLastActivity": "2026-12-06T15:22:18.171Z",
+    "desc": "# Obtainable from:\n\n## [https://trello.com/c/DJVrV4fk/199-77-rings-raid-45](https://trello.com/c/DJVrV4fk/199-77-rings-raid-45 \"smartCard-inline\")\n\n## [https://trello.com/c/rFmRxRNX/346-dios-castle-65](https://trello.com/c/rFmRxRNX/346-dios-castle-65 \"smartCard-inline\")\n\n# **When equipped gives you:**\n\n**+10 Ability**\n**+3 Strength**\n**+3 Health**\n\n**Blood gain +5%: Gain more blood from eligible hits and Blood Drain.**\n\n**Full Dio Brando (Part 1) set (jacket + pants): +13 Ability, Blood Bank +15.**",
     "id": "6b14b1929ffe6a796b131574",
     "idBoard": "6af25325efcf475a0337cd60",
     "idChecklists": [],
@@ -27,7 +27,7 @@
         "idOrganization": "6af251bf1cc1611c25bfbeb4",
         "name": "Accessory",
         "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d7fb",
-        "uses": 81
+        "uses": 103
       }
     ],
     "name": "Dio Brando's Pants (Part 1)",

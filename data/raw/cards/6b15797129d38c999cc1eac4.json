@@ -1,0 +1,47 @@
+{
+  "attachments": [
+    {
+      "bytes": 3309,
+      "date": "2026-12-06T15:04:24.400Z",
+      "id": "6b157978c67e1e6fe8e118d0",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image_2026-12-06_160423931.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b15797129d38c999cc1eac4/attachments/6b157978c67e1e6fe8e118d0/download/image_2026-12-06_160423931.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-06T15:19:06.056Z",
+    "desc": "# Obtainable from: [https://trello.com/c/rFmRxRNX/346-dios-castle-65](https://trello.com/c/rFmRxRNX/346-dios-castle-65 \"smartCard-inline\")\n\n# **When equipped gives you:**\n\n**+5 Ability**\n**+5 Strength**\n**+3 Health**",
+    "id": "6b15797129d38c999cc1eac4",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [
+      {
+        "color": "purple_light",
+        "id": "6af25326efcf475a0337d7fb",
+        "idBoard": "6af25325efcf475a0337cd60",
+        "idOrganization": "6af251bf1cc1611c25bfbeb4",
+        "name": "Accessory",
+        "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d7fb",
+        "uses": 103
+      }
+    ],
+    "name": "Sinful Hat",
+    "pos": 140737489928192,
+    "shortLink": "BqLpX0Vx",
+    "shortUrl": "https://trello.com/c/BqLpX0Vx",
+    "url": "https://trello.com/c/BqLpX0Vx/384-sinful-hat"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

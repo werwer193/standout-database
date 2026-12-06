@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 22320,
+      "date": "2026-12-06T15:06:21.553Z",
+      "id": "6b1579ed1a5a6aa5f21c9829",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image_2026-12-06_160621061.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b1579af81a9e3b2eca64345/attachments/6b1579ed1a5a6aa5f21c9829/download/image_2026-12-06_160621061.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-06T15:06:55.113Z",
+    "desc": "# Obtainable from:\n\n# **When equipped gives you:**\n**+5 Strength**\n\n**Knockback resistance +5%: Hits knock you back a shorter distance.**\n\n**Status effect duration reduction +3%: Status effects on you wear off sooner.**\n\n**Full Ungalo set (jacket + pants): Status effect avoid chance +3%.**",
+    "id": "6b1579af81a9e3b2eca64345",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "Ungalo Shirt",
+    "pos": 140737489960960,
+    "shortLink": "P8vMCsD3",
+    "shortUrl": "https://trello.com/c/P8vMCsD3",
+    "url": "https://trello.com/c/P8vMCsD3/386-ungalo-shirt"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "attachments": [
+    {
+      "bytes": 22767,
+      "date": "2026-12-06T14:40:22.215Z",
+      "id": "6b1573d6b10951ac501a4ebe",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image_2026-12-06_154021748.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b157379aa6b7c919e936195/attachments/6b1573d6b10951ac501a4ebe/download/image_2026-12-06_154021748.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-06T15:18:49.661Z",
+    "desc": "# Obtainable from: [https://trello.com/c/rFmRxRNX/346-dios-castle-65](https://trello.com/c/rFmRxRNX/346-dios-castle-65 \"smartCard-inline\")\n\n# **When equipped gives you:**\n\n**+3 Ability**\n**+4 Strength**\n**+6 Health**\n\n**Blade damage +3%: Deal more damage with slashing hits from swords, spears and other blades.**\n\n**Absorbing Leggings +37%: Thunder and lightning hits have this chance to sink into your boots, dealing 68% of their damage and leaving you 40% slower with 20% less damage taken for 5 seconds.**",
+    "id": "6b157379aa6b7c919e936195",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [
+      {
+        "color": "purple_light",
+        "id": "6af25326efcf475a0337d7fb",
+        "idBoard": "6af25325efcf475a0337cd60",
+        "idOrganization": "6af251bf1cc1611c25bfbeb4",
+        "name": "Accessory",
+        "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d7fb",
+        "uses": 103
+      }
+    ],
+    "name": "Eijkman's Leggings",
+    "pos": 140737489666048,
+    "shortLink": "yGLlU9x4",
+    "shortUrl": "https://trello.com/c/yGLlU9x4",
+    "url": "https://trello.com/c/yGLlU9x4/368-eijkmans-leggings"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

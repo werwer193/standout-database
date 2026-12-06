@@ -27,7 +27,7 @@
         "idOrganization": "6af251bf1cc1611c25bfbeb4",
         "name": "Enemy",
         "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d7ff",
-        "uses": 34
+        "uses": 39
       },
       {
         "color": "blue_dark",
@@ -36,7 +36,7 @@
         "idOrganization": "6af251bf1cc1611c25bfbeb4",
         "name": "Stand User",
         "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d802",
-        "uses": 16
+        "uses": 18
       }
     ],
     "name": "Crazy Theorist",

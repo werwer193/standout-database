@@ -1,0 +1,47 @@
+{
+  "attachments": [
+    {
+      "bytes": 16529,
+      "date": "2026-12-06T14:52:35.296Z",
+      "id": "6b1576b32e6095247fc62cfc",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image_2026-12-06_155234743.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b15768b7718aa064e303a5a/attachments/6b1576b32e6095247fc62cfc/download/image_2026-12-06_155234743.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-06T14:55:10.633Z",
+    "desc": "# Obtainable from: [https://trello.com/c/La2NZMWQ/329-eliminations](https://trello.com/c/La2NZMWQ/329-eliminations \"smartCard-inline\")\n\n# **When equipped gives you:**\n**+5 Ability**\n**+8 Strength**\n**+4 Health**\n\n**Full Risotto set (jacket + pants): Bleed damage +15%, Hunter's pay +10%, Invader's token +1 token.**",
+    "id": "6b15768b7718aa064e303a5a",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [
+      {
+        "color": "purple_light",
+        "id": "6af25326efcf475a0337d7fb",
+        "idBoard": "6af25325efcf475a0337cd60",
+        "idOrganization": "6af251bf1cc1611c25bfbeb4",
+        "name": "Accessory",
+        "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d7fb",
+        "uses": 103
+      }
+    ],
+    "name": "Metallica Jacket",
+    "pos": 140737489797120,
+    "shortLink": "ByScaZtW",
+    "shortUrl": "https://trello.com/c/ByScaZtW",
+    "url": "https://trello.com/c/ByScaZtW/376-metallica-jacket"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

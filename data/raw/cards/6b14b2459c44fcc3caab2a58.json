@@ -13,8 +13,8 @@
   ],
   "card": {
     "closed": false,
-    "dateLastActivity": "2026-12-06T00:55:47.160Z",
-    "desc": "# Obtainable from:\n\n# **When equipped gives you:**\n**+6 Ability**\n**+1 Strength**\n**+8 Health**\n**Cold resistance +10%**",
+    "dateLastActivity": "2026-12-06T15:18:17.543Z",
+    "desc": "# Obtainable from: [https://trello.com/c/rFmRxRNX/346-dios-castle-65](https://trello.com/c/rFmRxRNX/346-dios-castle-65 \"smartCard-inline\")\n\n# **When equipped gives you:**\n\n**+6 Ability**\n**+1 Strength**\n**+8 Health**\n**Cold resistance +10%**",
     "id": "6b14b2459c44fcc3caab2a58",
     "idBoard": "6af25325efcf475a0337cd60",
     "idChecklists": [],
@@ -27,7 +27,7 @@
         "idOrganization": "6af251bf1cc1611c25bfbeb4",
         "name": "Accessory",
         "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d7fb",
-        "uses": 81
+        "uses": 103
       }
     ],
     "name": "Doobie Scarf",

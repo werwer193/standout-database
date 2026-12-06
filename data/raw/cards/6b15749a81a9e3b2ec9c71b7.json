@@ -1,0 +1,47 @@
+{
+  "attachments": [
+    {
+      "bytes": 19532,
+      "date": "2026-12-06T14:47:12.461Z",
+      "id": "6b157570c12cdd8b8ebd66d4",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image_2026-12-06_154711742.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b15749a81a9e3b2ec9c71b7/attachments/6b157570c12cdd8b8ebd66d4/download/image_2026-12-06_154711742.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-06T14:47:15.405Z",
+    "desc": "# Obtainable from: [https://trello.com/c/La2NZMWQ/329-eliminations](https://trello.com/c/La2NZMWQ/329-eliminations \"smartCard-inline\")\n\n# **When equipped gives you:**\n**+5 Ability**\n\n**Bullet damage +5%: Increase bullet attack damage without affecting knives, other projectiles or melee attacks.**\n\n**Full Johngalli A set (jacket + pants): Stand pilot range +20%.**",
+    "id": "6b15749a81a9e3b2ec9c71b7",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [
+      {
+        "color": "purple_light",
+        "id": "6af25326efcf475a0337d7fb",
+        "idBoard": "6af25325efcf475a0337cd60",
+        "idOrganization": "6af251bf1cc1611c25bfbeb4",
+        "name": "Accessory",
+        "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d7fb",
+        "uses": 103
+      }
+    ],
+    "name": "Johngalli A Shirt",
+    "pos": 140737489731584,
+    "shortLink": "uHwLYKHK",
+    "shortUrl": "https://trello.com/c/uHwLYKHK",
+    "url": "https://trello.com/c/uHwLYKHK/372-johngalli-a-shirt"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

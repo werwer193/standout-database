@@ -1,0 +1,47 @@
+{
+  "attachments": [
+    {
+      "bytes": 21091,
+      "date": "2026-12-06T15:01:35.497Z",
+      "id": "6b1578cf97dcb57f13014d7d",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image_2026-12-06_160134796.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b1578bd2ac2bf6d9acaf71d/attachments/6b1578cf97dcb57f13014d7d/download/image_2026-12-06_160134796.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-06T15:23:13.878Z",
+    "desc": "# Obtainable from: [https://trello.com/c/I38LveAq/488-train-raid-40](https://trello.com/c/I38LveAq/488-train-raid-40 \"smartCard-inline\")\n\n# **When equipped gives you:**\n\n**+8 Ability**\n**+5 Strength**\n\n**EX gain +5%: Build EX faster from attacks, damage taken, posing and skill rewards without changing refunds.**\n\n**Aging mist radius +10%: Extend the reach of The Grateful Dead's mist.**",
+    "id": "6b1578bd2ac2bf6d9acaf71d",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [
+      {
+        "color": "purple_light",
+        "id": "6af25326efcf475a0337d7fb",
+        "idBoard": "6af25325efcf475a0337cd60",
+        "idOrganization": "6af251bf1cc1611c25bfbeb4",
+        "name": "Accessory",
+        "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d7fb",
+        "uses": 103
+      }
+    ],
+    "name": "Prosciutto's Necklace",
+    "pos": 140737489879040,
+    "shortLink": "Ugd9pNu9",
+    "shortUrl": "https://trello.com/c/Ugd9pNu9",
+    "url": "https://trello.com/c/Ugd9pNu9/381-prosciuttos-necklace"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

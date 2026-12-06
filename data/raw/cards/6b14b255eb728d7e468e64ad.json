@@ -13,8 +13,8 @@
   ],
   "card": {
     "closed": false,
-    "dateLastActivity": "2026-12-06T00:56:31.423Z",
-    "desc": "# Obtainable from:\n\n# **When equipped gives you:**\n**+6 Ability**\n**+2 Strength**\n**+4 Health**\n\n**Blood gain +5%: Gain more blood from eligible hits and Blood Drain.**",
+    "dateLastActivity": "2026-12-06T15:18:25.085Z",
+    "desc": "# Obtainable from: [https://trello.com/c/rFmRxRNX/346-dios-castle-65](https://trello.com/c/rFmRxRNX/346-dios-castle-65 \"smartCard-inline\")\n\n# **When equipped gives you:**\n\n**+6 Ability**\n**+2 Strength**\n**+4 Health**\n\n**Blood gain +5%: Gain more blood from eligible hits and Blood Drain.**",
     "id": "6b14b255eb728d7e468e64ad",
     "idBoard": "6af25325efcf475a0337cd60",
     "idChecklists": [],
@@ -27,7 +27,7 @@
         "idOrganization": "6af251bf1cc1611c25bfbeb4",
         "name": "Accessory",
         "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d7fb",
-        "uses": 81
+        "uses": 103
       }
     ],
     "name": "Doobie's Hat",

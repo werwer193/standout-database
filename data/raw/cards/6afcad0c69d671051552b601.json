@@ -1,9 +1,20 @@
 {
-  "attachments": [],
+  "attachments": [
+    {
+      "bytes": 172778,
+      "date": "2026-12-06T15:31:58.943Z",
+      "id": "6b157fee7aaa74c2556d5b73",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image_2026-12-06_163158497.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6afcad0c69d671051552b601/attachments/6b157fee7aaa74c2556d5b73/download/image_2026-12-06_163158497.png"
+    }
+  ],
   "card": {
     "closed": false,
-    "dateLastActivity": "2026-11-17T19:38:17.509Z",
-    "desc": "",
+    "dateLastActivity": "2026-12-06T15:32:09.411Z",
+    "desc": "# Ability: [https://trello.com/c/q7DhGek7/1-vampire](https://trello.com/c/q7DhGek7/1-vampire \"smartCard-inline\")",
     "id": "6afcad0c69d671051552b601",
     "idBoard": "6af25325efcf475a0337cd60",
     "idChecklists": [],
@@ -16,7 +27,7 @@
         "idOrganization": "6af251bf1cc1611c25bfbeb4",
         "name": "Enemy",
         "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d7ff",
-        "uses": 34
+        "uses": 39
       }
     ],
     "name": "Dio Brando",

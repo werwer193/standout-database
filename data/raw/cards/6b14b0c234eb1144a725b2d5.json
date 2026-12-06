@@ -13,8 +13,8 @@
   ],
   "card": {
     "closed": false,
-    "dateLastActivity": "2026-12-06T00:50:48.872Z",
-    "desc": "# Obtainable from:\n\n# **When equipped gives you:**\n**+3 Ability**\n**+7 Strength**\n**+7 Health**\n\n**Blade damage +5%: Deal more damage with slashing hits from swords, spears and other blades.**\n\n**Full Bruford set (jacket + pants): Pluck M1 speed +15%**",
+    "dateLastActivity": "2026-12-06T15:17:21.778Z",
+    "desc": "# Obtainable from: [https://trello.com/c/rFmRxRNX/346-dios-castle-65](https://trello.com/c/rFmRxRNX/346-dios-castle-65 \"smartCard-inline\")\n\n# **When equipped gives you:**\n\n**+3 Ability**\n**+7 Strength**\n**+7 Health**\n\n**Blade damage +5%: Deal more damage with slashing hits from swords, spears and other blades.**\n\n**Full Bruford set (jacket + pants): Pluck M1 speed +15%**",
     "id": "6b14b0c234eb1144a725b2d5",
     "idBoard": "6af25325efcf475a0337cd60",
     "idChecklists": [],
@@ -27,7 +27,7 @@
         "idOrganization": "6af251bf1cc1611c25bfbeb4",
         "name": "Accessory",
         "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d7fb",
-        "uses": 81
+        "uses": 103
       }
     ],
     "name": "Bruford's Leggings",

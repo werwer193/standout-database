@@ -1,0 +1,47 @@
+{
+  "attachments": [
+    {
+      "bytes": 8246,
+      "date": "2026-12-06T14:56:48.065Z",
+      "id": "6b1577b09358fb30dbefdbf6",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image_2026-12-06_155647649.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b1577a3d0166286521c7727/attachments/6b1577b09358fb30dbefdbf6/download/image_2026-12-06_155647649.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-06T15:19:44.020Z",
+    "desc": "# Obtainable from: [https://trello.com/c/w85rbGzi/341-tropical-underworld-50](https://trello.com/c/w85rbGzi/341-tropical-underworld-50 \"smartCard-inline\")\n\n# **When equipped gives you:**\n\n**+4 Ability**\n**-3 Strength**\n**+14 Health**\n\n**Bond to Save The Others (incoming healing penalty) +50%: Receive less healing.**\n\n**Bond to Save The Others (outgoing healing) +20%: Heal other characters for more.**",
+    "id": "6b1577a3d0166286521c7727",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [
+      {
+        "color": "purple_light",
+        "id": "6af25326efcf475a0337d7fb",
+        "idBoard": "6af25325efcf475a0337cd60",
+        "idOrganization": "6af251bf1cc1611c25bfbeb4",
+        "name": "Accessory",
+        "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d7fb",
+        "uses": 103
+      }
+    ],
+    "name": "Mysterious Doctor Gear",
+    "pos": 140737489829888,
+    "shortLink": "wmGtJHUR",
+    "shortUrl": "https://trello.com/c/wmGtJHUR",
+    "url": "https://trello.com/c/wmGtJHUR/378-mysterious-doctor-gear"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}
