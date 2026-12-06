@@ -1,0 +1,47 @@
+{
+  "attachments": [
+    {
+      "bytes": 7757,
+      "date": "2026-12-06T00:55:45.003Z",
+      "id": "6b14b29100ecbfd48b29730e",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image_2026-12-06_015544109.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b14b2459c44fcc3caab2a58/attachments/6b14b29100ecbfd48b29730e/download/image_2026-12-06_015544109.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-06T00:55:47.160Z",
+    "desc": "# Obtainable from:\n\n# **When equipped gives you:**\n**+6 Ability**\n**+1 Strength**\n**+8 Health**\n**Cold resistance +10%**",
+    "id": "6b14b2459c44fcc3caab2a58",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [
+      {
+        "color": "purple_light",
+        "id": "6af25326efcf475a0337d7fb",
+        "idBoard": "6af25325efcf475a0337cd60",
+        "idOrganization": "6af251bf1cc1611c25bfbeb4",
+        "name": "Accessory",
+        "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d7fb",
+        "uses": 81
+      }
+    ],
+    "name": "Doobie Scarf",
+    "pos": 140737489584128,
+    "shortLink": "J3eB0j0V",
+    "shortUrl": "https://trello.com/c/J3eB0j0V",
+    "url": "https://trello.com/c/J3eB0j0V/363-doobie-scarf"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

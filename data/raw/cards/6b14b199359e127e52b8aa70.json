@@ -1,0 +1,47 @@
+{
+  "attachments": [
+    {
+      "bytes": 12413,
+      "date": "2026-12-06T00:53:15.556Z",
+      "id": "6b14b1fb979506abb7577544",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image_2026-12-06_015315071.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b14b199359e127e52b8aa70/attachments/6b14b1fb979506abb7577544/download/image_2026-12-06_015315071.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-06T00:53:56.335Z",
+    "desc": "# Obtainable from:\n\n# **When equipped gives you:**\n**+5 Ability**\n**+2 Strength**\n**+2 Health**\n\n**Menacing Pose +15%: Posing fills your EX bar faster and wraps your torso in a menacing aura.**",
+    "id": "6b14b199359e127e52b8aa70",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [
+      {
+        "color": "purple_light",
+        "id": "6af25326efcf475a0337d7fb",
+        "idBoard": "6af25325efcf475a0337cd60",
+        "idOrganization": "6af251bf1cc1611c25bfbeb4",
+        "name": "Accessory",
+        "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d7fb",
+        "uses": 81
+      }
+    ],
+    "name": "DIO's Diary",
+    "pos": 140737489567744,
+    "shortLink": "5xLRvBwK",
+    "shortUrl": "https://trello.com/c/5xLRvBwK",
+    "url": "https://trello.com/c/5xLRvBwK/362-dios-diary"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

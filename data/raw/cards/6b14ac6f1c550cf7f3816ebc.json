@@ -1,0 +1,26 @@
+{
+  "attachments": [],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-06T00:31:35.517Z",
+    "desc": "# Stand Proud is a EX move that pure Stand users at level 50 or higher find in a free EX slot.",
+    "id": "6b14ac6f1c550cf7f3816ebc",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd48",
+    "labels": [],
+    "name": "Stand Proud",
+    "pos": 140737488361472,
+    "shortLink": "DrVfHxMO",
+    "shortUrl": "https://trello.com/c/DrVfHxMO",
+    "url": "https://trello.com/c/DrVfHxMO/356-stand-proud"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd48",
+    "name": "Game Mechanics",
+    "pos": 10240
+  }
+}

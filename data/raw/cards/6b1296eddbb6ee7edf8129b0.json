@@ -12,8 +12,8 @@
     }
   ],
   "card": {
-    "closed": false,
-    "dateLastActivity": "2026-12-04T10:33:37.042Z",
+    "closed": true,
+    "dateLastActivity": "2026-12-05T23:37:42.528Z",
     "desc": "",
     "id": "6b1296eddbb6ee7edf8129b0",
     "idBoard": "6af25325efcf475a0337cd60",

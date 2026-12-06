@@ -1,0 +1,47 @@
+{
+  "attachments": [
+    {
+      "bytes": 7322,
+      "date": "2026-12-06T00:50:19.401Z",
+      "id": "6b14b14ba05e83b5e2791a5c",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image_2026-12-06_015018738.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b14b0c234eb1144a725b2d5/attachments/6b14b14ba05e83b5e2791a5c/download/image_2026-12-06_015018738.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-06T00:50:48.872Z",
+    "desc": "# Obtainable from:\n\n# **When equipped gives you:**\n**+3 Ability**\n**+7 Strength**\n**+7 Health**\n\n**Blade damage +5%: Deal more damage with slashing hits from swords, spears and other blades.**\n\n**Full Bruford set (jacket + pants): Pluck M1 speed +15%**",
+    "id": "6b14b0c234eb1144a725b2d5",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [
+      {
+        "color": "purple_light",
+        "id": "6af25326efcf475a0337d7fb",
+        "idBoard": "6af25325efcf475a0337cd60",
+        "idOrganization": "6af251bf1cc1611c25bfbeb4",
+        "name": "Accessory",
+        "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d7fb",
+        "uses": 81
+      }
+    ],
+    "name": "Bruford's Leggings",
+    "pos": 140737489518592,
+    "shortLink": "Gkvh2CTg",
+    "shortUrl": "https://trello.com/c/Gkvh2CTg",
+    "url": "https://trello.com/c/Gkvh2CTg/359-brufords-leggings"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

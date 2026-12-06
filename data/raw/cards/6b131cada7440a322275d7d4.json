@@ -13,25 +13,25 @@
   ],
   "card": {
     "closed": false,
-    "dateLastActivity": "2026-12-04T20:05:00.961Z",
+    "dateLastActivity": "2026-12-06T00:20:06.151Z",
     "desc": "",
     "id": "6b131cada7440a322275d7d4",
     "idBoard": "6af25325efcf475a0337cd60",
     "idChecklists": [],
-    "idList": "6af25325efcf475a0337cd46",
+    "idList": "6af25325efcf475a0337cd5b",
     "labels": [],
-    "name": "Dio's Castle",
-    "pos": 140737488171200,
+    "name": "Dio's Castle (65+)",
+    "pos": 140737488685056,
     "shortLink": "rFmRxRNX",
     "shortUrl": "https://trello.com/c/rFmRxRNX",
-    "url": "https://trello.com/c/rFmRxRNX/346-dios-castle"
+    "url": "https://trello.com/c/rFmRxRNX/346-dios-castle-65"
   },
   "checklists": [],
   "comments": [],
   "list": {
     "closed": false,
-    "id": "6af25325efcf475a0337cd46",
-    "name": "Unfinished / In Testing / Reworking",
-    "pos": 29696
+    "id": "6af25325efcf475a0337cd5b",
+    "name": "Raids/Bizarre Adventures",
+    "pos": 90112
   }
 }

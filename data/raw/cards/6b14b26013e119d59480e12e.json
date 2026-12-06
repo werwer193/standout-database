@@ -1,0 +1,47 @@
+{
+  "attachments": [
+    {
+      "bytes": 11711,
+      "date": "2026-12-06T00:57:32.167Z",
+      "id": "6b14b2fca4e89a4e795d2f10",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image_2026-12-06_015731530.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b14b26013e119d59480e12e/attachments/6b14b2fca4e89a4e795d2f10/download/image_2026-12-06_015731530.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-06T00:57:57.838Z",
+    "desc": "# Obtainable from:\n\n# **When equipped gives you:**\n**+4 Ability**\n**+5 Strength**\n**+6 Health**\n\n**Status effect duration reduction +5%: Status effects on you wear off sooner.**\n\n**Full Doobie set (jacket + pants): Snake Bite.**",
+    "id": "6b14b26013e119d59480e12e",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [
+      {
+        "color": "purple_light",
+        "id": "6af25326efcf475a0337d7fb",
+        "idBoard": "6af25325efcf475a0337cd60",
+        "idOrganization": "6af251bf1cc1611c25bfbeb4",
+        "name": "Accessory",
+        "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d7fb",
+        "uses": 81
+      }
+    ],
+    "name": "Doobie's Pants",
+    "pos": 140737489633280,
+    "shortLink": "Wt7yjxT5",
+    "shortUrl": "https://trello.com/c/Wt7yjxT5",
+    "url": "https://trello.com/c/Wt7yjxT5/366-doobies-pants"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

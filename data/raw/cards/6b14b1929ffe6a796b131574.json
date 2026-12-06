@@ -1,0 +1,47 @@
+{
+  "attachments": [
+    {
+      "bytes": 15942,
+      "date": "2026-12-06T00:52:39.144Z",
+      "id": "6b14b1d7578c50217685e4d3",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image_2026-12-06_015238751.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b14b1929ffe6a796b131574/attachments/6b14b1d7578c50217685e4d3/download/image_2026-12-06_015238751.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-06T00:53:03.531Z",
+    "desc": "# Obtainable from:\n\n# **When equipped gives you:**\n**+10 Ability**\n**+3 Strength**\n**+3 Health**\n\n**Blood gain +5%: Gain more blood from eligible hits and Blood Drain.**\n\n**Full Dio Brando (Part 1) set (jacket + pants): +13 Ability, Blood Bank +15.**",
+    "id": "6b14b1929ffe6a796b131574",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [
+      {
+        "color": "purple_light",
+        "id": "6af25326efcf475a0337d7fb",
+        "idBoard": "6af25325efcf475a0337cd60",
+        "idOrganization": "6af251bf1cc1611c25bfbeb4",
+        "name": "Accessory",
+        "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d7fb",
+        "uses": 81
+      }
+    ],
+    "name": "Dio Brando's Pants (Part 1)",
+    "pos": 140737489551360,
+    "shortLink": "nTkIRIzq",
+    "shortUrl": "https://trello.com/c/nTkIRIzq",
+    "url": "https://trello.com/c/nTkIRIzq/361-dio-brandos-pants-part-1"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

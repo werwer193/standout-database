@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 33393,
+      "date": "2026-12-06T00:18:30.263Z",
+      "id": "6b14a9d6d525b6abfb14df62",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image_2026-12-06_011829816.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b14a9c50131d07720e3b0be/attachments/6b14a9d6d525b6abfb14df62/download/image_2026-12-06_011829816.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-06T00:18:35.946Z",
+    "desc": "",
+    "id": "6b14a9c50131d07720e3b0be",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd5b",
+    "labels": [],
+    "name": "Tropical Underworld Shop",
+    "pos": 140737488652288,
+    "shortLink": "lUVlY7td",
+    "shortUrl": "https://trello.com/c/lUVlY7td",
+    "url": "https://trello.com/c/lUVlY7td/352-tropical-underworld-shop"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd5b",
+    "name": "Raids/Bizarre Adventures",
+    "pos": 90112
+  }
+}

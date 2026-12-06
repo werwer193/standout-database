@@ -23,8 +23,8 @@
   ],
   "card": {
     "closed": false,
-    "dateLastActivity": "2026-11-14T13:23:45.338Z",
-    "desc": "# Stat points are obtained by levelling up, Each level gives you 3 stat points.\n\n# The current maximum level is 75.\n\n# Health - Scales health\n\n# Damage - Scales damage\n\n# Ability - Scales abilities (for example: With 100 Ability Time-Stop duration doubles.) [https://trello.com/c/BPMoAGWe/343-ability-scaling](https://trello.com/c/BPMoAGWe/343-ability-scaling \"smartCard-inline\")",
+    "dateLastActivity": "2026-12-06T00:15:02.456Z",
+    "desc": "# Stat points are obtained by levelling up, Each level gives you 3 stat points.\n\n# The current maximum level is 100.\n\n# Health - Scales health\n\n# Strength - Scales damage\n\n# Ability - Scales abilities (for example: With 100 Ability Time-Stop duration doubles.) [https://trello.com/c/BPMoAGWe/343-ability-scaling](https://trello.com/c/BPMoAGWe/343-ability-scaling \"smartCard-inline\")",
     "id": "6af25325efcf475a0337cf61",
     "idBoard": "6af25325efcf475a0337cd60",
     "idChecklists": [],

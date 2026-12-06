@@ -9,29 +9,99 @@
       "name": "image_2026-12-04_113400765.png",
       "pos": 140737488355328,
       "url": "https://trello.com/1/cards/6b129714b48fff422dd13c81/attachments/6b1297187d47063720314946/download/image_2026-12-04_113400765.png"
+    },
+    {
+      "bytes": 47419,
+      "date": "2026-12-06T00:22:03.272Z",
+      "id": "6b14aaab9c53778a80afd9da",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image_2026-12-06_012202775.png",
+      "pos": 140737488371712,
+      "url": "https://trello.com/1/cards/6b129714b48fff422dd13c81/attachments/6b14aaab9c53778a80afd9da/download/image_2026-12-06_012202775.png"
+    },
+    {
+      "bytes": 683397,
+      "date": "2026-12-06T00:24:27.659Z",
+      "id": "6b14ab3b77c8b34955584e14",
+      "isUpload": true,
+      "mimeType": "image/gif",
+      "name": "stabby.gif",
+      "pos": 140737488388096,
+      "url": "https://trello.com/1/cards/6b129714b48fff422dd13c81/attachments/6b14ab3b77c8b34955584e14/download/stabby.gif"
+    },
+    {
+      "bytes": 439443,
+      "date": "2026-12-06T00:24:51.446Z",
+      "id": "6b14ab532149a4175e9151ce",
+      "isUpload": true,
+      "mimeType": "image/gif",
+      "name": "heavy.gif",
+      "pos": 140737488404480,
+      "url": "https://trello.com/1/cards/6b129714b48fff422dd13c81/attachments/6b14ab532149a4175e9151ce/download/heavy.gif"
+    },
+    {
+      "bytes": 322449,
+      "date": "2026-12-06T00:27:25.166Z",
+      "id": "6b14abedf63328266657cc78",
+      "isUpload": true,
+      "mimeType": "image/gif",
+      "name": "stabbyng.gif",
+      "pos": 140737488420864,
+      "url": "https://trello.com/1/cards/6b129714b48fff422dd13c81/attachments/6b14abedf63328266657cc78/download/stabbyng.gif"
+    },
+    {
+      "bytes": 255909,
+      "date": "2026-12-06T00:27:49.520Z",
+      "id": "6b14ac05d7399ed5d49b1c2e",
+      "isUpload": true,
+      "mimeType": "image/gif",
+      "name": "throow.gif",
+      "pos": 140737488437248,
+      "url": "https://trello.com/1/cards/6b129714b48fff422dd13c81/attachments/6b14ac05d7399ed5d49b1c2e/download/throow.gif"
+    },
+    {
+      "bytes": 784914,
+      "date": "2026-12-06T00:28:48.149Z",
+      "id": "6b14ac40873613be5a76f551",
+      "isUpload": true,
+      "mimeType": "image/gif",
+      "name": "rip.gif",
+      "pos": 140737488453632,
+      "url": "https://trello.com/1/cards/6b129714b48fff422dd13c81/attachments/6b14ac40873613be5a76f551/download/rip.gif"
     }
   ],
   "card": {
     "closed": false,
-    "dateLastActivity": "2026-12-05T00:06:06.731Z",
-    "desc": "",
+    "dateLastActivity": "2026-12-06T00:28:54.225Z",
+    "desc": "## Obtained from: [https://trello.com/c/w85rbGzi/341-volcano-thing](https://trello.com/c/w85rbGzi/341-volcano-thing \"smartCard-inline\")\n\n# Moveset:\n\n## Spear Strikes:\n\n**The M1s deal 3, 3 and 4 base damage and M2 deals 6. All of them scale entirely with Strength, reaching 7.2, 7.2 and 9.6 for the M1s and 14.4 for M2 at full Strength investment.**\n\n![stabby.gif](https://trello.com/1/cards/6b129714b48fff422dd13c81/attachments/6b14ab3b77c8b34955584e14/previews/6b14ab3e77c8b34955584f87/download/stabby.gif)\n\n## Heavy Attack:\n\n![heavy.gif](https://trello.com/1/cards/6b129714b48fff422dd13c81/attachments/6b14ab532149a4175e9151ce/previews/6b14ab552149a4175e915db1/download/heavy.gif)\n\n## Ihe Stab\n\n**Thrust the Ihe into an enemy and wrench it back out, knocking them away and ragdolling them. It can be blocked or parried.**\n\n**Deals 6 damage, scaling entirely with Strength up to 14.4 at full Strength investment.**\n\n**Base cooldown: 17s**\n\n![stabbyng.gif](https://trello.com/1/cards/6b129714b48fff422dd13c81/attachments/6b14abedf63328266657cc78/previews/6b14abeff63328266657ccdd/download/stabbyng.gif)\n\n## Ihe Throw\n\n**Throw the Ihe to leave it stuck in the first enemy it hits, or walk over it to pick it up when it misses. It can be blocked or parried. While it is stuck in an enemy, hold Rip out beside them to tear it free, knocking them away and ragdolling them. Left alone it comes back to you on its own.**\n\n**The throw deals 4 damage and the rip-out 5.5, both scaling entirely with Strength up to 9.6 and 13.2 at full Strength investment.**\n\n**Base cooldown: 24s**\n\n![throow.gif](https://trello.com/1/cards/6b129714b48fff422dd13c81/attachments/6b14ac05d7399ed5d49b1c2e/previews/6b14ac07d7399ed5d49b1c8b/download/throow.gif)\n\n## Rip-out:\n\n![rip.gif](https://trello.com/1/cards/6b129714b48fff422dd13c81/attachments/6b14ac40873613be5a76f551/previews/6b14ac43873613be5a76f838/download/rip.gif)",
     "id": "6b129714b48fff422dd13c81",
     "idBoard": "6af25325efcf475a0337cd60",
     "idChecklists": [],
-    "idList": "6af25325efcf475a0337cd46",
-    "labels": [],
-    "name": "Wooden Spear",
-    "pos": 140737488220352,
+    "idList": "6af25325efcf475a0337cd47",
+    "labels": [
+      {
+        "color": "purple_dark",
+        "id": "6af25326efcf475a0337d7f8",
+        "idBoard": "6af25325efcf475a0337cd60",
+        "idOrganization": "6af251bf1cc1611c25bfbeb4",
+        "name": "Item",
+        "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d7f8",
+        "uses": 134
+      }
+    ],
+    "name": "Ihe",
+    "pos": 140737488748544,
     "shortLink": "Hcpu1uVY",
     "shortUrl": "https://trello.com/c/Hcpu1uVY",
-    "url": "https://trello.com/c/Hcpu1uVY/343-wooden-spear"
+    "url": "https://trello.com/c/Hcpu1uVY/343-ihe"
   },
   "checklists": [],
   "comments": [],
   "list": {
     "closed": false,
-    "id": "6af25325efcf475a0337cd46",
-    "name": "Unfinished / In Testing / Reworking",
-    "pos": 29696
+    "id": "6af25325efcf475a0337cd47",
+    "name": "Items",
+    "pos": 40960
   }
 }

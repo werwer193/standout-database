@@ -35,10 +35,12 @@ Read original cards and later patch notes; archived cards may be obsolete.
 ## Codes
 
 - Active Codes | data/cards/6af25326efcf475a0337d6ae.md | https://trello.com/c/eAsaM8Jm
-- IMSORRYBANDITS (1 Bizarre Arrow) | data/cards/6b0cab5bea889bc8106f90f3.md | https://trello.com/c/ugZwmDTH
-- 300KMEMBERS! (1 Bizarre Arrow, 1 Lucky Arrow, 3000 Dalas, 30 minutes of 2x Dalas, 30 minutes of 2x EXP) | data/cards/6b0cab420819e2b0e4f74170.md | https://trello.com/c/1anub6qS
-- COOLPATCHBRO (10 Mysterious Arrows) | data/cards/6b0cab0b22320d71bc572782.md | https://trello.com/c/OZGcSJzi
+- WEATHERREPORT (2 Bizarre Arrows, 30 minutes of 2x EXP) | data/cards/6b149efc87b49a315cb9715b.md | https://trello.com/c/W0gLAzFs
+- 300KLIKESWOW (4 Lucky Arrows, 2500 Dalas, 30 Minutes of 2x Dalas) | data/cards/6b149f3089261ad8a8ecd628.md | https://trello.com/c/x97VnsIn
 - Expired Codes | data/cards/6af741a4f333c5f0035a3386.md | https://trello.com/c/vh0pUe3m
+- IMSORRYBANDITS (1 Bizarre Arrow) | data/cards/6b0cab5bea889bc8106f90f3.md | https://trello.com/c/ugZwmDTH
+- COOLPATCHBRO (10 Mysterious Arrows) | data/cards/6b0cab0b22320d71bc572782.md | https://trello.com/c/OZGcSJzi
+- 300KMEMBERS! (1 Bizarre Arrow, 1 Lucky Arrow, 3000 Dalas, 30 minutes of 2x Dalas, 30 minutes of 2x EXP) | data/cards/6b0cab420819e2b0e4f74170.md | https://trello.com/c/1anub6qS
 - SORRYFORSHUTDOWN (50 Mysterious Arrows, 3 Bizarre Arrows, 3 Lucky Arrows, 1 Part 3 Arrow, 1 Part 4 Arrow, 1 Part 5 Arrow, C Rank Opal Roka) | data/cards/6b0caae87436693e93b4f4a8.md | https://trello.com/c/B2bx4V0M
 - REAL200KLIKES (2 Bizarre Arrows, 4000 Dalas) | data/cards/6b089f50927f5595fbcb26ae.md | https://trello.com/c/NUTCxpEz
 - THANKFULFORSTANDOUT (3 Mysterious Arrows, 500 Dalas, 1 Hour of 2x EXP) | data/cards/6b089f600c9afe05180ef887.md | https://trello.com/c/pFfUSC6g
@@ -94,6 +96,7 @@ Read original cards and later patch notes; archived cards may be obsolete.
 ## Game Mechanics
 
 - Awakening Bar (EX Bar) | data/cards/6af25325efcf475a0337ce05.md | https://trello.com/c/bKgZApEb
+- Stand Proud | data/cards/6b14ac6f1c550cf7f3816ebc.md | https://trello.com/c/DrVfHxMO
 - Controls | data/cards/6af25325efcf475a0337cf88.md | https://trello.com/c/B42s8kvv
 - Party System | data/cards/6af25325efcf475a0337cf7c.md | https://trello.com/c/os3pw95E
 - Stats | data/cards/6af25325efcf475a0337cf61.md | https://trello.com/c/P9TiOYjP
@@ -208,6 +211,7 @@ Read original cards and later patch notes; archived cards may be obsolete.
 
 ## Updates/Changelogs
 
+- 06/12/2026 (UPDATE 2) | data/cards/6b149eaa9a7688f2148ec8af.md | https://trello.com/c/JaQ80dB3
 - 29/11/2026 (UPDATE 1.5) | data/cards/6b0c9f39431eb0189277882b.md | https://trello.com/c/daEPHDwW
 - 26/11/2026 (Thanksgiving Update) | data/cards/6b089f891d5ff03928e4a3f0.md | https://trello.com/c/Blv2uX9N
 - 24/11/2026 (Bad Company Rework) | data/cards/6b059e5ef526b5fa704e176b.md | https://trello.com/c/IaoNuyOZ
@@ -288,6 +292,7 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - Smoke On The Water | data/cards/6af25325efcf475a0337cf9a.md | https://trello.com/c/EnFTMQ9U
 - The Grateful Dead | data/cards/6af25325efcf475a0337cf67.md | https://trello.com/c/ZtgfdRmq
 - Legendary | data/cards/6af25325efcf475a0337cdea.md | https://trello.com/c/xLC7XNaw
+- Manhattan Transfer | data/cards/6b109ae72a6fc3d2d9b75d42.md | https://trello.com/c/t2xzNGEr
 - Emperor | data/cards/6af25325efcf475a0337cdae.md | https://trello.com/c/4NOIQXnr
 - Kiss (Kizz) | data/cards/6af25326efcf475a0337d58b.md | https://trello.com/c/2nAQHY0X
 - Burning Down The House | data/cards/6af25326efcf475a0337d2d9.md | https://trello.com/c/P3idhe0N
@@ -313,6 +318,7 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - Crazy Diamond | data/cards/6af48613e66aa310dd1d2009.md | https://trello.com/c/VecwqvNo
 - The World | data/cards/6af25325efcf475a0337cd96.md | https://trello.com/c/dsoFWZ5b
 - Star Platinum | data/cards/6af25325efcf475a0337cd93.md | https://trello.com/c/MMUX7vzF
+- Weather Report | data/cards/6b0df7ac94b3a8e59a401510.md | https://trello.com/c/or7on8Hf
 
 ## placeholder
 
@@ -529,16 +535,11 @@ Read original cards and later patch notes; archived cards may be obsolete.
 
 ## Unfinished / In Testing / Reworking
 
-- Mr. President Bankey Moves | data/cards/6b1340c393b2fefcbb5ab368.md | https://trello.com/c/1oD3T3kf
-- Dio's Castle | data/cards/6b131cada7440a322275d7d4.md | https://trello.com/c/rFmRxRNX
+- Mr. President Bankey Moves (archived) | data/cards/6b1340c393b2fefcbb5ab368.md | https://trello.com/c/1oD3T3kf
 - Steel Ball Run | data/cards/6b12f5167c2f1ce36b30922e.md | https://trello.com/c/TUlNSyZg
 - Hierophant Green | data/cards/6b12ee5ac416a089fde29874.md | https://trello.com/c/jhqMntvU
-- Wooden Spear | data/cards/6b129714b48fff422dd13c81.md | https://trello.com/c/Hcpu1uVY
-- Tropical Underworld | data/cards/6b1296d4d23fb183b69dc62e.md | https://trello.com/c/w85rbGzi
-- Stand Homes | data/cards/6b1296eddbb6ee7edf8129b0.md | https://trello.com/c/37CrIECL
+- Stand Homes (archived) | data/cards/6b1296eddbb6ee7edf8129b0.md | https://trello.com/c/37CrIECL
 - Hierophant Green (archived) | data/cards/6b0f23e76b8ec96db7116a70.md | https://trello.com/c/b2BUtJSE
-- Manhattan Transfer | data/cards/6b109ae72a6fc3d2d9b75d42.md | https://trello.com/c/t2xzNGEr
-- Weather Report | data/cards/6b0df7ac94b3a8e59a401510.md | https://trello.com/c/or7on8Hf
 - Cyborg (archived) | data/cards/6b05c5b1b5b5b88d43a1f561.md | https://trello.com/c/xKGt7WBK
 - Rock Human | data/cards/6b05c8f2d1edf7233a1a0aa5.md | https://trello.com/c/zW2GGMyk
 - Metallica | data/cards/6af77ccbba0f54b61330555c.md | https://trello.com/c/116ZRId8
@@ -650,6 +651,8 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - Pluck Blade | data/cards/6afdfabf6d071eb008337931.md | https://trello.com/c/Ez9MqvXz
 - Pluck Guard | data/cards/6afdfac18dfc930c49a9c6b6.md | https://trello.com/c/mbE4ADVm
 - Pluck Handle | data/cards/6afdfac4036578fb00dfd57e.md | https://trello.com/c/oGoPWoAy
+- Ihe | data/cards/6b129714b48fff422dd13c81.md | https://trello.com/c/Hcpu1uVY
+- Ihe (archived) | data/cards/6b14aa8c309f27852fd9fc38.md | https://trello.com/c/lkl1TFSe
 
 ## Accessories
 
@@ -725,6 +728,16 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - Merchant Pants | data/cards/6b0cbabf2cc1491241422cdd.md | https://trello.com/c/AnodMmnt
 - Merchant Jacket | data/cards/6b0cbac235c724baa52e7c64.md | https://trello.com/c/jOy0YjlZ
 - Six Eyes | data/cards/6b0cbacd91c32a819c40ab38.md | https://trello.com/c/dC3yaz55
+- Bruford's Armor | data/cards/6b14b0b643de765cac26caf7.md | https://trello.com/c/HRImhrij
+- Bruford's Diadem | data/cards/6b14b0bdb78f865181981153.md | https://trello.com/c/6qa866Bt
+- Bruford's Leggings | data/cards/6b14b0c234eb1144a725b2d5.md | https://trello.com/c/Gkvh2CTg
+- Dio Brando's Jacket (Part 1) | data/cards/6b14b18bd9df11eb17d2a9ed.md | https://trello.com/c/fKWhqPHk
+- Dio Brando's Pants (Part 1) | data/cards/6b14b1929ffe6a796b131574.md | https://trello.com/c/nTkIRIzq
+- DIO's Diary | data/cards/6b14b199359e127e52b8aa70.md | https://trello.com/c/5xLRvBwK
+- Doobie Scarf | data/cards/6b14b2459c44fcc3caab2a58.md | https://trello.com/c/J3eB0j0V
+- Doobie's Hat | data/cards/6b14b255eb728d7e468e64ad.md | https://trello.com/c/HoiJNF5x
+- Doobie's Jacket | data/cards/6b14b25979ae96595d4124c7.md | https://trello.com/c/EGj8i8ea
+- Doobie's Pants | data/cards/6b14b26013e119d59480e12e.md | https://trello.com/c/Wt7yjxT5
 
 ## Gardening / Gardening Items
 
@@ -957,6 +970,11 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - Nijimura House (25+) | data/cards/6b084ec18fc81f2f93f28e4c.md | https://trello.com/c/qnb2bW2T
 - Nijimura House Shop | data/cards/6b0cb9950480564f0d7d34f6.md | https://trello.com/c/RFgTNMxy
 - --- | data/cards/6b0cb878c1164e624dc06cce.md | https://trello.com/c/uhCCHVZ6
+- Tropical Underworld (50+) | data/cards/6b1296d4d23fb183b69dc62e.md | https://trello.com/c/w85rbGzi
+- Tropical Underworld Shop | data/cards/6b14a9c50131d07720e3b0be.md | https://trello.com/c/lUVlY7td
+- --- | data/cards/6b14a9e94c6dfdfdfba96917.md | https://trello.com/c/UMKQXr2X
+- Dio's Castle (65+) | data/cards/6b131cada7440a322275d7d4.md | https://trello.com/c/rFmRxRNX
+- Dio's Castle Shop | data/cards/6b14aa4b2d7e08c2809b9f04.md | https://trello.com/c/HauZqUmW
 
 ## NPCs
 
@@ -995,6 +1013,7 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - Wandering Trader | data/cards/6b0cc6abfd8de4b027c13597.md | https://trello.com/c/VzyXaFTb
 - Homeless Magician | data/cards/6b11812fec6ac0b110a4c342.md | https://trello.com/c/D1yOwnTS
 - Crazy Theorist | data/cards/6b1182d012e6235cb427bfad.md | https://trello.com/c/rdbIMcoF
+- Valentine | data/cards/6b14a91d4999c1629bdacc56.md | https://trello.com/c/1L3yLdh6
 
 ## Enemies/Bosses
 

@@ -1,0 +1,47 @@
+{
+  "attachments": [
+    {
+      "bytes": 4570,
+      "date": "2026-12-06T00:55:59.814Z",
+      "id": "6b14b29f61151a94857d4207",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image_2026-12-06_015559381.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b14b255eb728d7e468e64ad/attachments/6b14b29f61151a94857d4207/download/image_2026-12-06_015559381.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-06T00:56:31.423Z",
+    "desc": "# Obtainable from:\n\n# **When equipped gives you:**\n**+6 Ability**\n**+2 Strength**\n**+4 Health**\n\n**Blood gain +5%: Gain more blood from eligible hits and Blood Drain.**",
+    "id": "6b14b255eb728d7e468e64ad",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [
+      {
+        "color": "purple_light",
+        "id": "6af25326efcf475a0337d7fb",
+        "idBoard": "6af25325efcf475a0337cd60",
+        "idOrganization": "6af251bf1cc1611c25bfbeb4",
+        "name": "Accessory",
+        "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d7fb",
+        "uses": 81
+      }
+    ],
+    "name": "Doobie's Hat",
+    "pos": 140737489600512,
+    "shortLink": "HoiJNF5x",
+    "shortUrl": "https://trello.com/c/HoiJNF5x",
+    "url": "https://trello.com/c/HoiJNF5x/364-doobies-hat"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

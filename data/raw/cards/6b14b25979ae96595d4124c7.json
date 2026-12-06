@@ -1,0 +1,47 @@
+{
+  "attachments": [
+    {
+      "bytes": 6503,
+      "date": "2026-12-06T00:56:44.950Z",
+      "id": "6b14b2cc18eee1b1398eb68e",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image_2026-12-06_015644489.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b14b25979ae96595d4124c7/attachments/6b14b2cc18eee1b1398eb68e/download/image_2026-12-06_015644489.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-06T00:57:24.361Z",
+    "desc": "# Obtainable from:\n\n# **When equipped gives you:**\n**+4 Ability**\n**+8 Strength**\n**+6 Health**\n\n**Knockback resistance +5%: Hits knock you back a shorter distance.**\n\n**Full Doobie set (jacket + pants): Snake Bite.**",
+    "id": "6b14b25979ae96595d4124c7",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [
+      {
+        "color": "purple_light",
+        "id": "6af25326efcf475a0337d7fb",
+        "idBoard": "6af25325efcf475a0337cd60",
+        "idOrganization": "6af251bf1cc1611c25bfbeb4",
+        "name": "Accessory",
+        "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d7fb",
+        "uses": 81
+      }
+    ],
+    "name": "Doobie's Jacket",
+    "pos": 140737489616896,
+    "shortLink": "EGj8i8ea",
+    "shortUrl": "https://trello.com/c/EGj8i8ea",
+    "url": "https://trello.com/c/EGj8i8ea/365-doobies-jacket"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}
