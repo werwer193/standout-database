@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 302010,
+      "date": "2026-12-07T17:09:31.296Z",
+      "id": "6b16e84bfffc5bea7a7d60ef",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488404480,
+      "url": "https://trello.com/1/cards/6b16e844b43722853eebc63b/attachments/6b16e84bfffc5bea7a7d60ef/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-07T17:09:37.533Z",
+    "desc": "",
+    "id": "6b16e844b43722853eebc63b",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af4edd32c579bfa3e04bd9a",
+    "labels": [],
+    "name": "Alt 3",
+    "pos": 140737488793088,
+    "shortLink": "f99Y0jrm",
+    "shortUrl": "https://trello.com/c/f99Y0jrm",
+    "url": "https://trello.com/c/f99Y0jrm/453-alt-3"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af4edd32c579bfa3e04bd9a",
+    "name": "Alternative Color Schemes",
+    "pos": 21504
+  }
+}

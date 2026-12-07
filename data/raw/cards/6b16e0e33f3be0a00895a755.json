@@ -1,0 +1,26 @@
+{
+  "attachments": [],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-07T16:38:20.280Z",
+    "desc": "",
+    "id": "6b16e0e33f3be0a00895a755",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af4edd32c579bfa3e04bd9a",
+    "labels": [],
+    "name": "Bad Company",
+    "pos": 140737489821696,
+    "shortLink": "EGgMJubV",
+    "shortUrl": "https://trello.com/c/EGgMJubV",
+    "url": "https://trello.com/c/EGgMJubV/417-bad-company"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af4edd32c579bfa3e04bd9a",
+    "name": "Alternative Color Schemes",
+    "pos": 21504
+  }
+}

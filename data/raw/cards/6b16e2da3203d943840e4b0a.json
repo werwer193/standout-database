@@ -1,0 +1,26 @@
+{
+  "attachments": [],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-07T16:46:42.099Z",
+    "desc": "",
+    "id": "6b16e2da3203d943840e4b0a",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af4edd32c579bfa3e04bd9a",
+    "labels": [],
+    "name": "Tower Of Gray",
+    "pos": 140737488625664,
+    "shortLink": "CaQkbEPt",
+    "shortUrl": "https://trello.com/c/CaQkbEPt",
+    "url": "https://trello.com/c/CaQkbEPt/427-tower-of-gray"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af4edd32c579bfa3e04bd9a",
+    "name": "Alternative Color Schemes",
+    "pos": 21504
+  }
+}

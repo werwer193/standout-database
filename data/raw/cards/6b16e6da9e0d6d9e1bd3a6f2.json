@@ -1,0 +1,26 @@
+{
+  "attachments": [],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-07T17:03:48.500Z",
+    "desc": "",
+    "id": "6b16e6da9e0d6d9e1bd3a6f2",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af4edd32c579bfa3e04bd9a",
+    "labels": [],
+    "name": "Kizz",
+    "pos": 140737488621568,
+    "shortLink": "HOJl2z9m",
+    "shortUrl": "https://trello.com/c/HOJl2z9m",
+    "url": "https://trello.com/c/HOJl2z9m/444-kizz"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af4edd32c579bfa3e04bd9a",
+    "name": "Alternative Color Schemes",
+    "pos": 21504
+  }
+}

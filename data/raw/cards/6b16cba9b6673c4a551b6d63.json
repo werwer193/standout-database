@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 10341527,
+      "date": "2026-12-07T15:13:25.429Z",
+      "id": "6b16cd152eba8b9340fe3a5d",
+      "isUpload": true,
+      "mimeType": "image/gif",
+      "name": "StandProudOptimized.gif",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b16cba9b6673c4a551b6d63/attachments/6b16cd152eba8b9340fe3a5d/download/StandProudOptimized.gif"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-07T15:27:09.027Z",
+    "desc": "### Spend 1 EX bar to power yourself up for as long as your EX lasts.\n\nAt the cost of one EX bar, power yourself up for 30 seconds, taking another bar every 25 seconds after.\n\n---\n\n### When activated, you will gain:\n\n30 HP Heal\n20% Damage Boost\n15% Damage Resistance boost\n13% Cooldown Length Reduction\n15% Dash Length Boost\n\n##### **This ability is locked to Pure stand users. (No Sub Ability)**\n\nUnlocked from [https://trello.com/c/w85rbGzi/341-tropical-underworld-50](https://trello.com/c/w85rbGzi/341-tropical-underworld-50 \"smartCard-inline\")  at a 5% chance (10% Hard Mode), or from buying it in the raid’s Token Shop for 90 tokens.",
+    "id": "6b16cba9b6673c4a551b6d63",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd48",
+    "labels": [],
+    "name": "Stand Proud",
+    "pos": 140737488358400,
+    "shortLink": "ZXRcFQ61",
+    "shortUrl": "https://trello.com/c/ZXRcFQ61",
+    "url": "https://trello.com/c/ZXRcFQ61/395-stand-proud"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd48",
+    "name": "Game Mechanics",
+    "pos": 10240
+  }
+}

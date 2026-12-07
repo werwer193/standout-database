@@ -1,8 +1,29 @@
 {
-  "attachments": [],
+  "attachments": [
+    {
+      "bytes": 725369,
+      "date": "2026-12-07T16:15:14.749Z",
+      "id": "6b16db923a0f447954dc3bb0",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6af4fb7b00623aa01d8bb1fa/attachments/6b16db923a0f447954dc3bb0/download/image.png"
+    },
+    {
+      "bytes": 781420,
+      "date": "2026-12-07T16:15:37.159Z",
+      "id": "6b16dba9b9de3b4309765fe9",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488371712,
+      "url": "https://trello.com/1/cards/6af4fb7b00623aa01d8bb1fa/attachments/6b16dba9b9de3b4309765fe9/download/image.png"
+    }
+  ],
   "card": {
     "closed": false,
-    "dateLastActivity": "2026-11-11T23:34:19.500Z",
+    "dateLastActivity": "2026-12-07T16:15:40.311Z",
     "desc": "",
     "id": "6af4fb7b00623aa01d8bb1fa",
     "idBoard": "6af25325efcf475a0337cd60",

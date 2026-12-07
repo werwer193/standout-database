@@ -1,0 +1,26 @@
+{
+  "attachments": [],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-07T16:52:26.511Z",
+    "desc": "",
+    "id": "6b16e4163432a79f0e387aa1",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af4edd32c579bfa3e04bd9a",
+    "labels": [],
+    "name": "White Album",
+    "pos": 140737488549888,
+    "shortLink": "rM8RLZnQ",
+    "shortUrl": "https://trello.com/c/rM8RLZnQ",
+    "url": "https://trello.com/c/rM8RLZnQ/432-white-album"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af4edd32c579bfa3e04bd9a",
+    "name": "Alternative Color Schemes",
+    "pos": 21504
+  }
+}

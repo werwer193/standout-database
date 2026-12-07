@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 215221,
+      "date": "2026-12-07T17:05:46.770Z",
+      "id": "6b16e76ac1df6bb5b6734f14",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "Screenshot 2026-12-07 at 19.05.41.png",
+      "pos": 140737488371712,
+      "url": "https://trello.com/1/cards/6b16e6d08f484cfff93fbe82/attachments/6b16e76ac1df6bb5b6734f14/download/Screenshot_2026-12-07_at_19.05.41.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-07T17:12:04.605Z",
+    "desc": "ping / dm me at sovastt if something is wrong or has to be added\n\nPoca Pom Poioi",
+    "id": "6b16e6d08f484cfff93fbe82",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd42",
+    "labels": [],
+    "name": "so va / sovastt",
+    "pos": 140737488486400,
+    "shortLink": "7n6ss2rf",
+    "shortUrl": "https://trello.com/c/7n6ss2rf",
+    "url": "https://trello.com/c/7n6ss2rf/443-so-va-sovastt"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd42",
+    "name": "STAND OUT",
+    "pos": 8192
+  }
+}

@@ -9,11 +9,21 @@
       "name": "image_2026-11-12_001113633.png",
       "pos": 140737488355328,
       "url": "https://trello.com/1/cards/6af4f5e8bc92079fd80e46ef/attachments/6af4f612059efd2f237d8300/download/image_2026-11-12_001113633.png"
+    },
+    {
+      "bytes": 316952,
+      "date": "2026-12-07T16:02:21.683Z",
+      "id": "6b16d88dc43eaf9bb2cd2d1d",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488371712,
+      "url": "https://trello.com/1/cards/6af4f5e8bc92079fd80e46ef/attachments/6b16d88dc43eaf9bb2cd2d1d/download/image.png"
     }
   ],
   "card": {
     "closed": false,
-    "dateLastActivity": "2026-11-11T23:11:19.721Z",
+    "dateLastActivity": "2026-12-07T16:02:25.196Z",
     "desc": "",
     "id": "6af4f5e8bc92079fd80e46ef",
     "idBoard": "6af25325efcf475a0337cd60",

@@ -1,0 +1,47 @@
+{
+  "attachments": [
+    {
+      "bytes": 941361,
+      "date": "2026-12-07T16:20:33.587Z",
+      "id": "6b16dcd14d9b87d0e376572b",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b16dcc07ba29c0c0f38c14d/attachments/6b16dcd14d9b87d0e376572b/download/image.png"
+    },
+    {
+      "bytes": 919694,
+      "date": "2026-12-07T16:20:58.658Z",
+      "id": "6b16dceaa015c2f8b933fe2d",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488371712,
+      "url": "https://trello.com/1/cards/6b16dcc07ba29c0c0f38c14d/attachments/6b16dceaa015c2f8b933fe2d/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-07T16:21:02.380Z",
+    "desc": "",
+    "id": "6b16dcc07ba29c0c0f38c14d",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af4edd32c579bfa3e04bd9a",
+    "labels": [],
+    "name": "Alt 2",
+    "pos": 140737488346112,
+    "shortLink": "gx7k553D",
+    "shortUrl": "https://trello.com/c/gx7k553D",
+    "url": "https://trello.com/c/gx7k553D/400-alt-2"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af4edd32c579bfa3e04bd9a",
+    "name": "Alternative Color Schemes",
+    "pos": 21504
+  }
+}

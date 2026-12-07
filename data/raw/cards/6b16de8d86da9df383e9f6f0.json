@@ -1,0 +1,26 @@
+{
+  "attachments": [],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-07T16:28:02.731Z",
+    "desc": "",
+    "id": "6b16de8d86da9df383e9f6f0",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af4edd32c579bfa3e04bd9a",
+    "labels": [],
+    "name": "Crazy Diamond",
+    "pos": 140737488539648,
+    "shortLink": "HwNsh9NO",
+    "shortUrl": "https://trello.com/c/HwNsh9NO",
+    "url": "https://trello.com/c/HwNsh9NO/407-crazy-diamond"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af4edd32c579bfa3e04bd9a",
+    "name": "Alternative Color Schemes",
+    "pos": 21504
+  }
+}

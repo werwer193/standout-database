@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 200184,
+      "date": "2026-12-07T15:31:25.585Z",
+      "id": "6b16d14d763cf4b9e8a5ae8b",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "nori.png",
+      "pos": 140737488371712,
+      "url": "https://trello.com/1/cards/6b16d07ab51f55b340dda374/attachments/6b16d14d763cf4b9e8a5ae8b/download/nori.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-07T17:11:47.482Z",
+    "desc": "dm me with any trello mistakes/if anything is missing on it\n\neveiyre",
+    "id": "6b16d07ab51f55b340dda374",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd42",
+    "labels": [],
+    "name": "Eveiyre / Evilyre, #1 Lyin' Eyes Main",
+    "pos": 140737488470016,
+    "shortLink": "jxAuIijd",
+    "shortUrl": "https://trello.com/c/jxAuIijd",
+    "url": "https://trello.com/c/jxAuIijd/396-eveiyre-evilyre-1-lyin-eyes-main"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd42",
+    "name": "STAND OUT",
+    "pos": 8192
+  }
+}

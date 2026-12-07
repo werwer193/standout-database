@@ -1,0 +1,57 @@
+{
+  "attachments": [
+    {
+      "bytes": 741885,
+      "date": "2026-12-07T16:24:37.129Z",
+      "id": "6b16ddc5b09682bb6c70d401",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b16ddbbefb9ef6a37e27f3c/attachments/6b16ddc5b09682bb6c70d401/download/image.png"
+    },
+    {
+      "bytes": 763310,
+      "date": "2026-12-07T16:24:56.463Z",
+      "id": "6b16ddd8a3508ec5c39dd0dd",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488371712,
+      "url": "https://trello.com/1/cards/6b16ddbbefb9ef6a37e27f3c/attachments/6b16ddd8a3508ec5c39dd0dd/download/image.png"
+    },
+    {
+      "bytes": 591181,
+      "date": "2026-12-07T16:25:58.504Z",
+      "id": "6b16de16545c719382ede6a6",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488388096,
+      "url": "https://trello.com/1/cards/6b16ddbbefb9ef6a37e27f3c/attachments/6b16de16545c719382ede6a6/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-07T16:25:59.050Z",
+    "desc": "",
+    "id": "6b16ddbbefb9ef6a37e27f3c",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af4edd32c579bfa3e04bd9a",
+    "labels": [],
+    "name": "Alt 1",
+    "pos": 140737488545792,
+    "shortLink": "oReSPb7Q",
+    "shortUrl": "https://trello.com/c/oReSPb7Q",
+    "url": "https://trello.com/c/oReSPb7Q/404-alt-1"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af4edd32c579bfa3e04bd9a",
+    "name": "Alternative Color Schemes",
+    "pos": 21504
+  }
+}

@@ -17,7 +17,9 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - Trello Managers | data/cards/6af25325efcf475a0337cda5.md | https://trello.com/c/VI4QOTmm
 - local / #1 mr president main worldwide | data/cards/6af25325efcf475a0337cda8.md | https://trello.com/c/UwRRDCuH
 - mase/Masebound | data/cards/6af25325efcf475a0337d0ff.md | https://trello.com/c/tLtLLzca
-- Sena the bum / Senaa_dw | data/cards/6af25326efcf475a0337d69c.md | https://trello.com/c/36gyuIkT
+- Sena the bum / Senaa_dw (archived) | data/cards/6af25326efcf475a0337d69c.md | https://trello.com/c/36gyuIkT
+- Eveiyre / Evilyre, #1 Lyin' Eyes Main | data/cards/6b16d07ab51f55b340dda374.md | https://trello.com/c/jxAuIijd
+- so va / sovastt | data/cards/6b16e6d08f484cfff93fbe82.md | https://trello.com/c/7n6ss2rf
 
 ## FAQ (Frequently Asked Questions)
 
@@ -96,7 +98,8 @@ Read original cards and later patch notes; archived cards may be obsolete.
 ## Game Mechanics
 
 - Awakening Bar (EX Bar) | data/cards/6af25325efcf475a0337ce05.md | https://trello.com/c/bKgZApEb
-- Stand Proud | data/cards/6b14ac6f1c550cf7f3816ebc.md | https://trello.com/c/DrVfHxMO
+- Stand Proud | data/cards/6b16cba9b6673c4a551b6d63.md | https://trello.com/c/ZXRcFQ61
+- Stand Proud (archived) | data/cards/6b14ac6f1c550cf7f3816ebc.md | https://trello.com/c/DrVfHxMO
 - Controls | data/cards/6af25325efcf475a0337cf88.md | https://trello.com/c/B42s8kvv
 - Party System | data/cards/6af25325efcf475a0337cf7c.md | https://trello.com/c/os3pw95E
 - Stats | data/cards/6af25325efcf475a0337cf61.md | https://trello.com/c/P9TiOYjP
@@ -341,6 +344,11 @@ Read original cards and later patch notes; archived cards may be obsolete.
 ## Alternative Color Schemes
 
 - IF A ALT COLOR LOOKS OFF, IT IS POSSIBLE THAT IT IS A PLACEHOLDER. | data/cards/6af4f1fce0ee9777cc29ec38.md | https://trello.com/c/U5myhcgB
+- ---- | data/cards/6b16dc5efb61cd6d37d059a2.md | https://trello.com/c/hrtEv4Gh
+- Weather Report | data/cards/6b16dc0e1072d8a459ae7c35.md | https://trello.com/c/zLlBZQGA
+- Alt 1 | data/cards/6b16dc85303848c2e255e286.md | https://trello.com/c/sJdgs3U5
+- Alt 2 | data/cards/6b16dcc07ba29c0c0f38c14d.md | https://trello.com/c/gx7k553D
+- Alt 3 | data/cards/6b16dd17370167d47a10f391.md | https://trello.com/c/WXPgrcia
 - ---- | data/cards/6af4f208909cd659b06edb2f.md | https://trello.com/c/JEWo3XZr
 - Alt 1: The World (archived) | data/cards/6af4ef33997f987b93c2d266.md | https://trello.com/c/Mj6vpt86
 - The World | data/cards/6af4ef3cc50c004a584a6023.md | https://trello.com/c/fAFrojfT
@@ -358,11 +366,47 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - Alt 2 | data/cards/6af4f015e89db3b0801def99.md | https://trello.com/c/5UY3eJwX
 - Alt 3 | data/cards/6af4f0167e6be54c63ba9040.md | https://trello.com/c/kaUitK8J
 - --- | data/cards/6af4f01864b743d9256078f0.md | https://trello.com/c/Llwv1Y3h
+- Crazy Diamond | data/cards/6b16de8d86da9df383e9f6f0.md | https://trello.com/c/HwNsh9NO
+- Alt 1 | data/cards/6b16dea921146c18be5d1f4d.md | https://trello.com/c/rwgPROFO
+- Alt 2 | data/cards/6b16def22e9c3591969f8b88.md | https://trello.com/c/qxvj556m
+- Alt 3 | data/cards/6b16df1df28945b72ed7a2c2.md | https://trello.com/c/XCNXlqMV
+- --- | data/cards/6b16dea0b6e318a3b87ee378.md | https://trello.com/c/P1fhvPMN
+- Lyin' Eyes | data/cards/6b16e18bc949260b781f66a4.md | https://trello.com/c/0DAPf1g8
+- Alt 1 | data/cards/6b16e22b2d3a4d3e329ab4a9.md | https://trello.com/c/QdKGcbkD
+- Alt 2 | data/cards/6b16e24f8207e4410f92aac1.md | https://trello.com/c/EYEa5amk
+- Alt 3 | data/cards/6b16e27539a1532ce1d14bed.md | https://trello.com/c/N38rbwM7
+- --- | data/cards/6b16e1ce119aab285d2b56df.md | https://trello.com/c/xDvBVakM
+- The Hand | data/cards/6b16dd894b5fdd5d3dec7fe4.md | https://trello.com/c/QxatdJr6
+- Alt 1 | data/cards/6b16ddbbefb9ef6a37e27f3c.md | https://trello.com/c/oReSPb7Q
+- Alt 2 | data/cards/6b16de29873613be5ae5b5e9.md | https://trello.com/c/37PhF6lN
+- Alt 2 | data/cards/6b16de592029f387afeaf971.md | https://trello.com/c/fnDnMjb8
+- --- | data/cards/6b16dda9c63268809b7239dd.md | https://trello.com/c/G4PLlD9E
+- White Album | data/cards/6b16e4163432a79f0e387aa1.md | https://trello.com/c/rM8RLZnQ
+- Alt 1 | data/cards/6b16e461c8a0f29fa4add298.md | https://trello.com/c/QxVIs2L5
+- Alt 2 | data/cards/6b16e49a2f9c1a9793be845e.md | https://trello.com/c/4hKb4dFB
+- Alt 3 | data/cards/6b16e4bc0fd5204dbbf2b601.md | https://trello.com/c/c3gmQvX1
+- Alt 4 | data/cards/6b16e4e6543a4d2d35d9d551.md | https://trello.com/c/v59mkrhK
+- --- | data/cards/6b16e4578ade18b7e35aef05.md | https://trello.com/c/QBDNyUIg
+- Big Mouth Strikes Again | data/cards/6b16e58fc7f001e4d5f7c62c.md | https://trello.com/c/63sezUBT
+- Alt 1 | data/cards/6b16e5b2f21ac1ea18dff1fa.md | https://trello.com/c/I9Bwsarf
+- Alt 2 | data/cards/6b16e5db74db057314a99a21.md | https://trello.com/c/2eI08vTA
+- Alt 3 | data/cards/6b16e5fbc77056360533974d.md | https://trello.com/c/sFcMiSle
+- --- | data/cards/6b16e5a3628dabf13338ab14.md | https://trello.com/c/1xcLSt02
 - Under World | data/cards/6af4f05c7bcd3c175c243564.md | https://trello.com/c/MQesdOJx
 - Alt 1 | data/cards/6af4f05de1d4f774ee5cf464.md | https://trello.com/c/sTiai7JX
 - Alt 2 | data/cards/6af4f05e135433fabb1ff249.md | https://trello.com/c/gtY35h8V
 - Alt 3 | data/cards/6af4f05fa9f4ff79924270db.md | https://trello.com/c/9eC5uPvc
 - --- | data/cards/6af4f0616b6cb6b8990d6298.md | https://trello.com/c/frRx7Yu9
+- Kizz | data/cards/6b16e6da9e0d6d9e1bd3a6f2.md | https://trello.com/c/HOJl2z9m
+- Alt 1 | data/cards/6b16e6fdcd02374ce2f3ed2a.md | https://trello.com/c/1l0KAeVF
+- Alt 2 | data/cards/6b16e752bc7743592dc422c0.md | https://trello.com/c/B7Avg1EV
+- Alt 3 | data/cards/6b16e772b9c8086e07f9e12e.md | https://trello.com/c/lEHWoi6M
+- --- | data/cards/6b16e6f0e1d3b841593489e6.md | https://trello.com/c/m7VU1d8e
+- Tower Of Gray | data/cards/6b16e2da3203d943840e4b0a.md | https://trello.com/c/CaQkbEPt
+- Alt 1 | data/cards/6b16e301e043c05a43ac93f0.md | https://trello.com/c/BBusAeBi
+- Alt 2 | data/cards/6b16e341eaf32a4a2d15edc5.md | https://trello.com/c/2e2k82d1
+- Alt 3 | data/cards/6b16e36af6318bd22bd15c65.md | https://trello.com/c/DmUmHSHW
+- --- | data/cards/6b16e2eea928770bc93dcce3.md | https://trello.com/c/8KskLaqq
 - Heaven's Door | data/cards/6af4f0c6dbbe9c792d4c1127.md | https://trello.com/c/t2qsXB7V
 - Alt 1 | data/cards/6af4f0c7f27b8a389deecf5c.md | https://trello.com/c/oXlVipeg
 - Alt 2 | data/cards/6af4f0c9f2cbbf07c57e2bb1.md | https://trello.com/c/3he0xjwI
@@ -373,6 +417,11 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - Alt 2 | data/cards/6af4f1588e3153133d1bc8bc.md | https://trello.com/c/Z7fSmjsQ
 - Alt 3 | data/cards/6af4f159fa22df1fc4f1e631.md | https://trello.com/c/iEJbII3V
 - --- | data/cards/6af4f1a6b9021fd14011189b.md | https://trello.com/c/0gzUYgyu
+- November rain | data/cards/6b16e7c89a9871c731e41b86.md | https://trello.com/c/WZV552W7
+- Alt 1 | data/cards/6b16e7e72adf44f5a1a7d431.md | https://trello.com/c/NQ6SLA81
+- Alt 2 | data/cards/6b16e82847d09a24ab8b6eed.md | https://trello.com/c/I6t5m1WV
+- Alt 3 | data/cards/6b16e844b43722853eebc63b.md | https://trello.com/c/f99Y0jrm
+- --- | data/cards/6b16e7dc03028c90f5a33924.md | https://trello.com/c/LG7Pl7Kn
 - Death 13 | data/cards/6af4f22629a7fa467f3bb325.md | https://trello.com/c/F4NLJ5IM
 - Alt 1 | data/cards/6af4f228b7a5bac51f3872fb.md | https://trello.com/c/URDChBFi
 - Alt 2 | data/cards/6af4f22ac1a5374120137858.md | https://trello.com/c/JSnO1A52
@@ -423,6 +472,11 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - Alt 2 | data/cards/6af4f4cc8c809961b150a66e.md | https://trello.com/c/oe7nlnth
 - Alt 3 | data/cards/6af4f4cd994266f9f461bf78.md | https://trello.com/c/MgAW0Atz
 - --- | data/cards/6af4f4ceca9d6ea25f42c753.md | https://trello.com/c/1nGYp5Rt
+- Six Pistols | data/cards/6b16dfe3affc3577772c7436.md | https://trello.com/c/lVlszMrs
+- Alt 1 | data/cards/6b16e02373b04f5ce54592b7.md | https://trello.com/c/q3oyncnC
+- Alt 2 | data/cards/6b16e058fdad5f8c100c91b4.md | https://trello.com/c/BYtFbh4U
+- Alt 3 | data/cards/6b16e07af4aabd2fb868e233.md | https://trello.com/c/yPMOqMa9
+- --- | data/cards/6b16e0073c0ae46629f5f2e8.md | https://trello.com/c/R47GML2k
 - Smoke On The Water | data/cards/6af4f52f0b84a4ea0551fef1.md | https://trello.com/c/ejVGByxK
 - Alt 1 | data/cards/6af4f531efbdb017826784c5.md | https://trello.com/c/5WDFrU6E
 - Alt 2 | data/cards/6af4f53344e61aed89d72c6a.md | https://trello.com/c/4MwPUTYp
@@ -438,6 +492,11 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - Alt 2 | data/cards/6af4f5e8bc92079fd80e46ef.md | https://trello.com/c/6xSZ4zFE
 - Alt 3 | data/cards/6af4f5e9683b5290eada16df.md | https://trello.com/c/PG00zV1v
 - --- | data/cards/6af4f5ebbd99efabf0ed9960.md | https://trello.com/c/RxT5i2VK
+- Bad Company | data/cards/6b16e0e33f3be0a00895a755.md | https://trello.com/c/EGgMJubV
+- Alt 1 | data/cards/6b16e10973fc9067c8cf5ba9.md | https://trello.com/c/ZkRHAwoU
+- Alt 2 | data/cards/6b16e12d14df586e589d8f77.md | https://trello.com/c/yjMmlpru
+- Alt 3 | data/cards/6b16e14dd526e2d6f4465d88.md | https://trello.com/c/3Kno1D5w
+- --- | data/cards/6b16e0f0efda3f90cf72b96a.md | https://trello.com/c/M5qKeP9J
 - Walking Heart | data/cards/6af4f62d4e27d48c224cdb8a.md | https://trello.com/c/fj0I6OYe
 - Alt 1 | data/cards/6af4f62fc59794578b16516b.md | https://trello.com/c/LyAiGgt4
 - Alt 2 | data/cards/6af4f630c7a067972d0c2212.md | https://trello.com/c/5upsPOga

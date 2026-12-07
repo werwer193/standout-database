@@ -1,0 +1,26 @@
+{
+  "attachments": [],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-07T17:07:29.305Z",
+    "desc": "",
+    "id": "6b16e7c89a9871c731e41b86",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af4edd32c579bfa3e04bd9a",
+    "labels": [],
+    "name": "November rain",
+    "pos": 140737488789504,
+    "shortLink": "WZV552W7",
+    "shortUrl": "https://trello.com/c/WZV552W7",
+    "url": "https://trello.com/c/WZV552W7/449-november-rain"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af4edd32c579bfa3e04bd9a",
+    "name": "Alternative Color Schemes",
+    "pos": 21504
+  }
+}

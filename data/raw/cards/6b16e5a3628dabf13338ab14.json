@@ -1,0 +1,26 @@
+{
+  "attachments": [],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-07T16:58:17.179Z",
+    "desc": "",
+    "id": "6b16e5a3628dabf13338ab14",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af4edd32c579bfa3e04bd9a",
+    "labels": [],
+    "name": "---",
+    "pos": 140737488551680,
+    "shortLink": "1xcLSt02",
+    "shortUrl": "https://trello.com/c/1xcLSt02",
+    "url": "https://trello.com/c/1xcLSt02/439-untitled"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af4edd32c579bfa3e04bd9a",
+    "name": "Alternative Color Schemes",
+    "pos": 21504
+  }
+}
