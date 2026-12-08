@@ -103,6 +103,12 @@
   },
   {
     "closed": false,
+    "id": "6b1770c2399af4e3d12f7889",
+    "name": "Weapons",
+    "pos": 26112
+  },
+  {
+    "closed": false,
     "id": "6af25325efcf475a0337cd46",
     "name": "Unfinished / In Testing / Reworking",
     "pos": 29696

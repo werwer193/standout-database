@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 728836,
+      "date": "2026-12-08T03:16:50.688Z",
+      "id": "6b1776a2668558bd6a27e12f",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b17769e2b65e333bd96c7f5/attachments/6b1776a2668558bd6a27e12f/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-08T03:17:20.031Z",
+    "desc": "## “Land 250 light hits with PLUCK.”",
+    "id": "6b17769e2b65e333bd96c7f5",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af4edd32c579bfa3e04bd9a",
+    "labels": [],
+    "name": "Alt 1",
+    "pos": 140737491202048,
+    "shortLink": "yxd5Cc8q",
+    "shortUrl": "https://trello.com/c/yxd5Cc8q",
+    "url": "https://trello.com/c/yxd5Cc8q/458-alt-1"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af4edd32c579bfa3e04bd9a",
+    "name": "Alternative Color Schemes",
+    "pos": 21504
+  }
+}

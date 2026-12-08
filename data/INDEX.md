@@ -581,6 +581,11 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - Alt 1 | data/cards/6af74a01b7d2a1a2fee95a05.md | https://trello.com/c/g5pXllRy
 - Alt 2 | data/cards/6af74a039e5a4f3b691612af.md | https://trello.com/c/PjjpZEz5
 - Alt 3 | data/cards/6af74a04037bb5dc57ebcedc.md | https://trello.com/c/TVr1MWHl
+- --- | data/cards/6b177698b717d459d4884327.md | https://trello.com/c/BvMHD8kv
+- PLUCK | data/cards/6b17765b7ba380e2d1646cfc.md | https://trello.com/c/iRFRnZ4N
+- Alt 1 | data/cards/6b17769e2b65e333bd96c7f5.md | https://trello.com/c/yxd5Cc8q
+- Alt 2 | data/cards/6b1776c436196cad606af6bc.md | https://trello.com/c/xmBMy8iB
+- Alt 3 | data/cards/6b1776f97ba380e2d1657df6.md | https://trello.com/c/vCZxRQPG
 
 ## Sub-Abilities
 
@@ -591,6 +596,11 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - Zeppeli Hamon | data/cards/6af25326efcf475a0337d315.md | https://trello.com/c/8Q5nhYEr
 - --- | data/cards/6af25326efcf475a0337d6ba.md | https://trello.com/c/WnAOaDua
 - Vampire | data/cards/6af25325efcf475a0337cd90.md | https://trello.com/c/q7DhGek7
+
+## Weapons
+
+- Ihe | data/cards/6b1770da5df784adca18c908.md | https://trello.com/c/P8u0LhTS
+- Pluck | data/cards/6b1775fbf112696c21431c72.md | https://trello.com/c/I6CJn24r
 
 ## Unfinished / In Testing / Reworking
 

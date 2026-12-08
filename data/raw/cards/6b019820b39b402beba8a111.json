@@ -1,9 +1,30 @@
 {
-  "attachments": [],
+  "attachments": [
+    {
+      "bytes": 9406635,
+      "date": "2026-12-08T02:25:04.501Z",
+      "id": "6b176a8084526ec454cf0464",
+      "isUpload": true,
+      "mimeType": "image/gif",
+      "name": "7_v9cI2Ad3LR7zqvODWIgQ-ezgif.com-video-to-gif-converter (1).gif",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b019820b39b402beba8a111/attachments/6b176a8084526ec454cf0464/download/7_v9cI2Ad3LR7zqvODWIgQ-ezgif.com-video-to-gif-converter_(1).gif"
+    },
+    {
+      "bytes": 3584382,
+      "date": "2026-12-08T02:28:16.964Z",
+      "id": "6b176b40bcdd9ba6e3e6012a",
+      "isUpload": true,
+      "mimeType": "image/gif",
+      "name": "7_v9cI2Ad3LR7zqvODWIgQ-ezgif.com-video-to-gif-converter (2).gif",
+      "pos": 140737488371712,
+      "url": "https://trello.com/1/cards/6b019820b39b402beba8a111/attachments/6b176b40bcdd9ba6e3e6012a/download/7_v9cI2Ad3LR7zqvODWIgQ-ezgif.com-video-to-gif-converter_(2).gif"
+    }
+  ],
   "card": {
     "closed": false,
-    "dateLastActivity": "2026-11-21T13:11:23.771Z",
-    "desc": "**Guard starts at 35 block HP and reaches 50 at max level. Regeneration starts 2.5 seconds after the last blocked hit and rises from 1.25 to 2.5 HP per second with level. At 166 effective Health, capacity and regeneration are both 30% higher.**\n\n**A blocked hit spends guard based on the damage it would deal to you. An M1 combo finisher spends twice its normal damage. The opening hit of a blockable grab spends half the damage of the full grab sequence.**\n\n**Guard sparks appear where the hit lands and fade from white toward red as guard runs low. Barrages show the color for each blocked hit. Knives, Stingy Eyes and most projectiles make half-size sparks. The hit that empties guard is absorbed, and the next guarded hit breaks it. Guard-breaking moves can break it immediately.**\n\n**A guard break restores 50% of maximum block HP. A successful parry restores 20% of maximum block HP, up to full.**\n**Against players, each attacker builds a separate combo from the health their hits actually take. After dealing 50% of your max HP, their next hit deals 25% less damage. The reduction grows to 40% once they have dealt 99%. Direct hits refresh the 2.5-second window. Chip and damage over time count toward an active combo but cannot extend it.**\n\n**Your current HP scales ordinary walking and sprinting. You move at 100% of your normal speed at full HP, 82% speed at half HP, and 65% speed at 1% HP or below. Healing raises your speed along the same curve.**\n\n**A normal dash near the end of a light attack, or at the start of the next M1 in the string, lets you keep the next punch. A fresh dash at the start of the opening M1 can still cancel it.**\n\n**During a gang war, posing charges EX only while you have an active combat tag from an opponent. Joining the match or taking environmental damage alone earns no pose EX.**",
+    "dateLastActivity": "2026-12-08T02:28:41.017Z",
+    "desc": "**Guard starts at 35 block HP and reaches 50 at max level. Regeneration starts 2.5 seconds after the last blocked hit and rises from 1.25 to 2.5 HP per second with level. At 166 effective Health, capacity and regeneration are both 30% higher.**\n\n**A blocked hit spends guard based on the damage it would deal to you. An M1 combo finisher spends twice its normal damage. The opening hit of a blockable grab spends half the damage of the full grab sequence.**\n\n**Guard sparks appear where the hit lands and fade from white toward red as guard runs low. Barrages show the color for each blocked hit. Knives, Stingy Eyes and most projectiles make half-size sparks. The hit that empties guard is absorbed, and the next guarded hit breaks it. Guard-breaking moves can break it immediately.**\n\n**A guard break restores 50% of maximum block HP. A successful parry restores 20% of maximum block HP, up to full.**\n**Against players, each attacker builds a separate combo from the health their hits actually take. After dealing 50% of your max HP, their next hit deals 25% less damage. The reduction grows to 40% once they have dealt 99%. Direct hits refresh the 2.5-second window. Chip and damage over time count toward an active combo but cannot extend it.**\n\n**Your current HP scales ordinary walking and sprinting. You move at 100% of your normal speed at full HP, 82% speed at half HP, and 65% speed at 1% HP or below. Healing raises your speed along the same curve.**\n\n**A normal dash near the end of a light attack, or at the start of the next M1 in the string, lets you keep the next punch. A fresh dash at the start of the opening M1 can still cancel it.**\n\n**During a gang war, posing charges EX only while you have an active combat tag from an opponent. Joining the match or taking environmental damage alone earns no pose EX.**\n\n\n![7\\_v9cI2Ad3LR7zqvODWIgQ-ezgif.com-video-to-gif-converter\\_\\(1\\).gif](https://trello.com/1/cards/6b019820b39b402beba8a111/attachments/6b176a8084526ec454cf0464/download/7_v9cI2Ad3LR7zqvODWIgQ-ezgif.com-video-to-gif-converter_(1).gif)",
     "id": "6b019820b39b402beba8a111",
     "idBoard": "6af25325efcf475a0337cd60",
     "idChecklists": [],
