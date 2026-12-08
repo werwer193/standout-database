@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 31415,
+      "date": "2026-12-08T14:03:10.532Z",
+      "id": "6b180e1e87a17e226d173988",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b180e1d87a17e226d1738ce/attachments/6b180e1e87a17e226d173988/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-08T14:03:48.452Z",
+    "desc": "",
+    "id": "6b180e1d87a17e226d1738ce",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd5c",
+    "labels": [],
+    "name": "Disapproving",
+    "pos": 140737489289216,
+    "shortLink": "FRPcSnHa",
+    "shortUrl": "https://trello.com/c/FRPcSnHa",
+    "url": "https://trello.com/c/FRPcSnHa/469-disapproving"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd5c",
+    "name": "Emojis",
+    "pos": 134144
+  }
+}

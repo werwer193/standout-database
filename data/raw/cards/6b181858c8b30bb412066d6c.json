@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 29306,
+      "date": "2026-12-08T14:46:49.296Z",
+      "id": "6b181859c8b30bb412066dcc",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b181858c8b30bb412066d6c/attachments/6b181859c8b30bb412066dcc/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-08T14:47:11.448Z",
+    "desc": "",
+    "id": "6b181858c8b30bb412066d6c",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd5c",
+    "labels": [],
+    "name": "Leering",
+    "pos": 140737489321984,
+    "shortLink": "KMBBgPdD",
+    "shortUrl": "https://trello.com/c/KMBBgPdD",
+    "url": "https://trello.com/c/KMBBgPdD/471-leering"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd5c",
+    "name": "Emojis",
+    "pos": 134144
+  }
+}

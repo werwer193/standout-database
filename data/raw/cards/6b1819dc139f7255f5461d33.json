@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 21143,
+      "date": "2026-12-08T14:53:17.345Z",
+      "id": "6b1819dd139f7255f5461dd4",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "Screenshot 2026-12-08 at 16.53.12.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b1819dc139f7255f5461d33/attachments/6b1819dd139f7255f5461dd4/download/Screenshot_2026-12-08_at_16.53.12.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-08T14:53:36.468Z",
+    "desc": "",
+    "id": "6b1819dc139f7255f5461d33",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd5c",
+    "labels": [],
+    "name": "Guffaw",
+    "pos": 140737489371136,
+    "shortLink": "NevwrmFE",
+    "shortUrl": "https://trello.com/c/NevwrmFE",
+    "url": "https://trello.com/c/NevwrmFE/474-guffaw"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd5c",
+    "name": "Emojis",
+    "pos": 134144
+  }
+}

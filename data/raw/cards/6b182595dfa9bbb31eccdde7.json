@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 11990,
+      "date": "2026-12-08T15:43:18.265Z",
+      "id": "6b182596dfa9bbb31eccdf1a",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b182595dfa9bbb31eccdde7/attachments/6b182596dfa9bbb31eccdf1a/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-08T15:44:08.557Z",
+    "desc": "",
+    "id": "6b182595dfa9bbb31eccdde7",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd5c",
+    "labels": [],
+    "name": "Giggle",
+    "pos": 140737489387520,
+    "shortLink": "4bVxcT4q",
+    "shortUrl": "https://trello.com/c/4bVxcT4q",
+    "url": "https://trello.com/c/4bVxcT4q/475-giggle"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd5c",
+    "name": "Emojis",
+    "pos": 134144
+  }
+}

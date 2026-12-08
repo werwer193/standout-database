@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 19085,
+      "date": "2026-12-08T15:49:04.336Z",
+      "id": "6b1826f02382a536f74ff0e8",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b1826ef2382a536f74ff08d/attachments/6b1826f02382a536f74ff0e8/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-08T15:49:41.745Z",
+    "desc": "",
+    "id": "6b1826ef2382a536f74ff08d",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd5c",
+    "labels": [],
+    "name": "Deadpan",
+    "pos": 140737489436672,
+    "shortLink": "wGexYsCg",
+    "shortUrl": "https://trello.com/c/wGexYsCg",
+    "url": "https://trello.com/c/wGexYsCg/478-deadpan"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd5c",
+    "name": "Emojis",
+    "pos": 134144
+  }
+}

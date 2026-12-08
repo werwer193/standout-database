@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 23666,
+      "date": "2026-12-08T14:52:14.315Z",
+      "id": "6b18199e521bea22a9b99863",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b18199d521bea22a9b99808/attachments/6b18199e521bea22a9b99863/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-08T14:52:39.504Z",
+    "desc": "Gloating",
+    "id": "6b18199d521bea22a9b99808",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd5c",
+    "labels": [],
+    "name": "Gloating",
+    "pos": 140737489354752,
+    "shortLink": "PNNl72tS",
+    "shortUrl": "https://trello.com/c/PNNl72tS",
+    "url": "https://trello.com/c/PNNl72tS/473-gloating"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd5c",
+    "name": "Emojis",
+    "pos": 134144
+  }
+}

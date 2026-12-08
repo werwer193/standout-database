@@ -1016,6 +1016,7 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - Metal Work | data/cards/6af445f63a1c15228a5e3018.md | https://trello.com/c/SEihxh1K
 - Crash Course | data/cards/6af25326efcf475a0337d2ee.md | https://trello.com/c/EL4vJXHy
 - Big Chop's Daily Garden | data/cards/6af25326efcf475a0337d336.md | https://trello.com/c/u53t3wIo
+- To Become A Fashionista | data/cards/6b185b458755e3cd201cd918.md | https://trello.com/c/ILtUeWY9
 
 ## Weather Events/World Events
 
@@ -1353,6 +1354,16 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - Serene Mask | data/cards/6af25326efcf475a0337d68d.md | https://trello.com/c/Uvyqfmij
 - Fierce Mask | data/cards/6af25326efcf475a0337d690.md | https://trello.com/c/WsBzFvyz
 - Crimson Glare | data/cards/6af25326efcf475a0337d693.md | https://trello.com/c/SWRtNvZu
+- Disapproving | data/cards/6b180e1d87a17e226d1738ce.md | https://trello.com/c/FRPcSnHa
+- Shushing | data/cards/6b180ea64413f1c3732b3104.md | https://trello.com/c/QTZJ9r4k
+- Leering | data/cards/6b181858c8b30bb412066d6c.md | https://trello.com/c/KMBBgPdD
+- Golden Mask | data/cards/6b18185d953e3efb83f8fe38.md | https://trello.com/c/wAG1l4WK
+- Gloating | data/cards/6b18199d521bea22a9b99808.md | https://trello.com/c/PNNl72tS
+- Guffaw | data/cards/6b1819dc139f7255f5461d33.md | https://trello.com/c/NevwrmFE
+- Giggle | data/cards/6b182595dfa9bbb31eccdde7.md | https://trello.com/c/4bVxcT4q
+- Skeptical | data/cards/6b182660ad470a2e7d5a66fe.md | https://trello.com/c/1xFG90if
+- Cheesy Grin | data/cards/6b1826b6cf77037ddce4514f.md | https://trello.com/c/Nyk3hDAK
+- Deadpan | data/cards/6b1826ef2382a536f74ff08d.md | https://trello.com/c/wGexYsCg
 
 ## Minigames
 

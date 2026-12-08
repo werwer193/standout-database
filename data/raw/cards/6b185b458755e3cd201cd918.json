@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 408665,
+      "date": "2026-12-08T19:33:27.738Z",
+      "id": "6b185b87d1b7a7a4c7e47562",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "Screenshot 2026-12-08 at 21.33.23.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b185b458755e3cd201cd918/attachments/6b185b87d1b7a7a4c7e47562/download/Screenshot_2026-12-08_at_21.33.23.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-08T19:53:22.043Z",
+    "desc": "#### Quest from [https://trello.com/c/SIt82TDu/67-meryl-mei-qi](https://trello.com/c/SIt82TDu/67-meryl-mei-qi \"smartCard-inline\")\n\n## **Objectives**\n\n**Rebuild Meryl's two-tone hat 0/1**\n\n**Fit a pair of glasses 0/1**\n\n**Make a matched pair of earrings 0/1**\n\n**Ask Meryl about the pendant materials 0/1**\n\n**Collect the late shipment from Jodio 0/1**\n\n**Bring Meryl the materials and build the pendant 0/1**\n\n**Make a chest brooch 0/1**\n\n**Build Meryl's back accessory 0/1**\n\n**Ask Meryl about Jodio's surprise 0/1**\n\n**Talk to Jodio about Rohan's commission 0/1**\n\n**Complete Rohan's Pink Dark Boy commission 0/1**\n\n**Tell Meryl how the commission went 0/1**\n\n**Name and save your original accessory with Meryl 0/1**",
+    "id": "6b185b458755e3cd201cd918",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd4d",
+    "labels": [],
+    "name": "To Become A Fashionista",
+    "pos": 140737488486400,
+    "shortLink": "ILtUeWY9",
+    "shortUrl": "https://trello.com/c/ILtUeWY9",
+    "url": "https://trello.com/c/ILtUeWY9/479-to-become-a-fashionista"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd4d",
+    "name": "Quests",
+    "pos": 61440
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 23938,
+      "date": "2026-12-08T14:05:27.356Z",
+      "id": "6b180ea74413f1c3732b3178",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b180ea64413f1c3732b3104/attachments/6b180ea74413f1c3732b3178/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-08T14:05:57.124Z",
+    "desc": "",
+    "id": "6b180ea64413f1c3732b3104",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd5c",
+    "labels": [],
+    "name": "Shushing",
+    "pos": 140737489305600,
+    "shortLink": "QTZJ9r4k",
+    "shortUrl": "https://trello.com/c/QTZJ9r4k",
+    "url": "https://trello.com/c/QTZJ9r4k/470-shushing"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd5c",
+    "name": "Emojis",
+    "pos": 134144
+  }
+}

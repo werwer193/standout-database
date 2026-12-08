@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 29639,
+      "date": "2026-12-08T15:48:07.201Z",
+      "id": "6b1826b7cf77037ddce451c9",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b1826b6cf77037ddce4514f/attachments/6b1826b7cf77037ddce451c9/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-08T15:48:31.337Z",
+    "desc": "",
+    "id": "6b1826b6cf77037ddce4514f",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd5c",
+    "labels": [],
+    "name": "Cheesy Grin",
+    "pos": 140737489420288,
+    "shortLink": "Nyk3hDAK",
+    "shortUrl": "https://trello.com/c/Nyk3hDAK",
+    "url": "https://trello.com/c/Nyk3hDAK/477-cheesy-grin"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd5c",
+    "name": "Emojis",
+    "pos": 134144
+  }
+}

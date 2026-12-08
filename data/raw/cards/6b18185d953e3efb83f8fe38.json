@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 28103,
+      "date": "2026-12-08T14:47:48.736Z",
+      "id": "6b18189409236d129e3e7d58",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488371712,
+      "url": "https://trello.com/1/cards/6b18185d953e3efb83f8fe38/attachments/6b18189409236d129e3e7d58/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-08T14:48:14.544Z",
+    "desc": "",
+    "id": "6b18185d953e3efb83f8fe38",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd5c",
+    "labels": [],
+    "name": "Golden Mask",
+    "pos": 140737489338368,
+    "shortLink": "wAG1l4WK",
+    "shortUrl": "https://trello.com/c/wAG1l4WK",
+    "url": "https://trello.com/c/wAG1l4WK/472-golden-mask"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd5c",
+    "name": "Emojis",
+    "pos": 134144
+  }
+}
