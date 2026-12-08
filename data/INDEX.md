@@ -17,8 +17,8 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - Trello Managers | data/cards/6af25325efcf475a0337cda5.md | https://trello.com/c/VI4QOTmm
 - local / #1 mr president main worldwide | data/cards/6af25325efcf475a0337cda8.md | https://trello.com/c/UwRRDCuH
 - mase/Masebound | data/cards/6af25325efcf475a0337d0ff.md | https://trello.com/c/tLtLLzca
-- Sena the bum / Senaa_dw (archived) | data/cards/6af25326efcf475a0337d69c.md | https://trello.com/c/36gyuIkT
 - Eveiyre / Evilyre, #1 Lyin' Eyes Main | data/cards/6b16d07ab51f55b340dda374.md | https://trello.com/c/jxAuIijd
+- Sena the bum / Senaa_dw | data/cards/6af25326efcf475a0337d69c.md | https://trello.com/c/36gyuIkT
 - so va / sovastt | data/cards/6b16e6d08f484cfff93fbe82.md | https://trello.com/c/7n6ss2rf
 
 ## FAQ (Frequently Asked Questions)
@@ -595,7 +595,7 @@ Read original cards and later patch notes; archived cards may be obsolete.
 ## Unfinished / In Testing / Reworking
 
 - Mr. President Bankey Moves (archived) | data/cards/6b1340c393b2fefcbb5ab368.md | https://trello.com/c/1oD3T3kf
-- Steel Ball Run | data/cards/6b12f5167c2f1ce36b30922e.md | https://trello.com/c/TUlNSyZg
+- Steel Block Run | data/cards/6b12f5167c2f1ce36b30922e.md | https://trello.com/c/TUlNSyZg
 - Hierophant Green | data/cards/6b12ee5ac416a089fde29874.md | https://trello.com/c/jhqMntvU
 - Stand Homes (archived) | data/cards/6b1296eddbb6ee7edf8129b0.md | https://trello.com/c/37CrIECL
 - Hierophant Green (archived) | data/cards/6b0f23e76b8ec96db7116a70.md | https://trello.com/c/b2BUtJSE

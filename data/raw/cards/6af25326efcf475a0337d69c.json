@@ -12,8 +12,8 @@
     }
   ],
   "card": {
-    "closed": true,
-    "dateLastActivity": "2026-12-07T15:06:10.980Z",
+    "closed": false,
+    "dateLastActivity": "2026-12-07T23:23:56.125Z",
     "desc": "# DM / Ping me if something is missing on the trello\n\ndiscord: senaa_dw",
     "id": "6af25326efcf475a0337d69c",
     "idBoard": "6af25325efcf475a0337cd60",
@@ -21,7 +21,7 @@
     "idList": "6af25325efcf475a0337cd42",
     "labels": [],
     "name": "Sena the bum / Senaa_dw",
-    "pos": 140737488470016,
+    "pos": 140737488478208,
     "shortLink": "36gyuIkT",
     "shortUrl": "https://trello.com/c/36gyuIkT",
     "url": "https://trello.com/c/36gyuIkT/773-sena-the-bum-senaadw"

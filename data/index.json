@@ -110,17 +110,6 @@
     "url": "https://trello.com/c/tLtLLzca"
   },
   {
-    "archived": true,
-    "id": "6af25326efcf475a0337d69c",
-    "json": "data/raw/cards/6af25326efcf475a0337d69c.json",
-    "last_activity": "2026-12-07T15:06:10.980Z",
-    "list": "STAND OUT",
-    "list_id": "6af25325efcf475a0337cd42",
-    "markdown": "data/cards/6af25326efcf475a0337d69c.md",
-    "name": "Sena the bum / Senaa_dw",
-    "url": "https://trello.com/c/36gyuIkT"
-  },
-  {
     "archived": false,
     "id": "6b16d07ab51f55b340dda374",
     "json": "data/raw/cards/6b16d07ab51f55b340dda374.json",
@@ -130,6 +119,17 @@
     "markdown": "data/cards/6b16d07ab51f55b340dda374.md",
     "name": "Eveiyre / Evilyre, #1 Lyin' Eyes Main",
     "url": "https://trello.com/c/jxAuIijd"
+  },
+  {
+    "archived": false,
+    "id": "6af25326efcf475a0337d69c",
+    "json": "data/raw/cards/6af25326efcf475a0337d69c.json",
+    "last_activity": "2026-12-07T23:23:56.125Z",
+    "list": "STAND OUT",
+    "list_id": "6af25325efcf475a0337cd42",
+    "markdown": "data/cards/6af25326efcf475a0337d69c.md",
+    "name": "Sena the bum / Senaa_dw",
+    "url": "https://trello.com/c/36gyuIkT"
   },
   {
     "archived": false,
@@ -3127,7 +3127,7 @@
     "archived": false,
     "id": "6b0df7ac94b3a8e59a401510",
     "json": "data/raw/cards/6b0df7ac94b3a8e59a401510.json",
-    "last_activity": "2026-12-07T23:05:27.846Z",
+    "last_activity": "2026-12-07T23:23:24.070Z",
     "list": "Stands (Arrow)",
     "list_id": "6af25325efcf475a0337cd3f",
     "markdown": "data/cards/6b0df7ac94b3a8e59a401510.md",
@@ -5943,11 +5943,11 @@
     "archived": false,
     "id": "6b12f5167c2f1ce36b30922e",
     "json": "data/raw/cards/6b12f5167c2f1ce36b30922e.json",
-    "last_activity": "2026-12-04T17:15:09.106Z",
+    "last_activity": "2026-12-07T23:21:52.597Z",
     "list": "Unfinished / In Testing / Reworking",
     "list_id": "6af25325efcf475a0337cd46",
     "markdown": "data/cards/6b12f5167c2f1ce36b30922e.md",
-    "name": "Steel Ball Run",
+    "name": "Steel Block Run",
     "url": "https://trello.com/c/TUlNSyZg"
   },
   {
