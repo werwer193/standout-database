@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 22496,
+      "date": "2026-12-08T09:50:32.830Z",
+      "id": "6b17d2e8a6cb08098cbf9737",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b17d2e5b36e91781fea0e83/attachments/6b17d2e8a6cb08098cbf9737/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-08T09:51:23.927Z",
+    "desc": "A hit briefly interrupts your actions.\n\nStun lasts as long as its attack specifies, with armor protecting against ordinary stun except bypassing attacks and Time Stop or Knockouts keeping you locked until those effects end.",
+    "id": "6b17d2e5b36e91781fea0e83",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd54",
+    "labels": [],
+    "name": "Stunned",
+    "pos": 140737489666048,
+    "shortLink": "BczjFpOk",
+    "shortUrl": "https://trello.com/c/BczjFpOk",
+    "url": "https://trello.com/c/BczjFpOk/467-stunned"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd54",
+    "name": "Status Effects",
+    "pos": 10752
+  }
+}

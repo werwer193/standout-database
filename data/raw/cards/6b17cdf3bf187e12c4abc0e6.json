@@ -1,0 +1,47 @@
+{
+  "attachments": [
+    {
+      "bytes": 5532,
+      "date": "2026-12-08T09:29:27.591Z",
+      "id": "6b17cdf7dc9e3ba30304bfa9",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b17cdf3bf187e12c4abc0e6/attachments/6b17cdf7dc9e3ba30304bfa9/download/image.png"
+    },
+    {
+      "bytes": 21435,
+      "date": "2026-12-08T09:29:49.342Z",
+      "id": "6b17ce0d201bc6ab68a6e856",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488371712,
+      "url": "https://trello.com/1/cards/6b17cdf3bf187e12c4abc0e6/attachments/6b17ce0d201bc6ab68a6e856/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-08T09:32:03.939Z",
+    "desc": "[https://trello.com/c/or7on8Hf/333-weather-report](https://trello.com/c/or7on8Hf/333-weather-report \"smartCard-inline\") ’s Storm leaves **Charged** for 5 seconds, or 2.5 through a block. Rain on top of it conducts, Wind detonates it and Hail makes you brittle, and each of those spends the **charge**.",
+    "id": "6b17cdf3bf187e12c4abc0e6",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd54",
+    "labels": [],
+    "name": "Charged",
+    "pos": 140737489567744,
+    "shortLink": "1DYQSSDc",
+    "shortUrl": "https://trello.com/c/1DYQSSDc",
+    "url": "https://trello.com/c/1DYQSSDc/461-charged"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd54",
+    "name": "Status Effects",
+    "pos": 10752
+  }
+}

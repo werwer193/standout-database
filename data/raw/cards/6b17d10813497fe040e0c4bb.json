@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 29517,
+      "date": "2026-12-08T09:42:45.145Z",
+      "id": "6b17d115da5ddf1211925851",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b17d10813497fe040e0c4bb/attachments/6b17d115da5ddf1211925851/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-08T09:44:32.102Z",
+    "desc": "The wearer has reached 100 Guilt.\n\nThe wearer can’t dash. After 25 seconds at 100 Guilt, a player is stunned for 1.3 seconds and the accuser’s lock breaks. NPC’s can be finished by the collapse. Bosses take 60 seconds. Dropping below 100 resets the countdown. Training dummies are exempt.\n\n[https://trello.com/c/foW25rEZ/260-the-lock](https://trello.com/c/foW25rEZ/260-the-lock \"smartCard-block\")",
+    "id": "6b17d10813497fe040e0c4bb",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd54",
+    "labels": [],
+    "name": "Crushing Guilt",
+    "pos": 140737489633280,
+    "shortLink": "Sr6Lqiyc",
+    "shortUrl": "https://trello.com/c/Sr6Lqiyc",
+    "url": "https://trello.com/c/Sr6Lqiyc/465-crushing-guilt"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd54",
+    "name": "Status Effects",
+    "pos": 10752
+  }
+}

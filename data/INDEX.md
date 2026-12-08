@@ -117,7 +117,7 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - Root Vision | data/cards/6af25325efcf475a0337d0bd.md | https://trello.com/c/4QWhYpS4
 - Couch Potato | data/cards/6af25325efcf475a0337d0a8.md | https://trello.com/c/xJgGT1e7
 - Attractive | data/cards/6af25325efcf475a0337d099.md | https://trello.com/c/i9AoQxCz
-- Antimatter | data/cards/6af25325efcf475a0337d09c.md | https://trello.com/c/zbsLOOp2
+- Antimatter (archived) | data/cards/6af25325efcf475a0337d09c.md | https://trello.com/c/zbsLOOp2
 - Sticky | data/cards/6af25325efcf475a0337d09f.md | https://trello.com/c/3URJMaaj
 - Stinky | data/cards/6af25325efcf475a0337d0a2.md | https://trello.com/c/sIA7Kjr5
 - Carbonated | data/cards/6af25325efcf475a0337d0a5.md | https://trello.com/c/m3Yc6diU
@@ -177,7 +177,7 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - Resistance Up | data/cards/6af25326efcf475a0337d651.md | https://trello.com/c/C4gXFzoR
 - Ripple | data/cards/6af25326efcf475a0337d654.md | https://trello.com/c/eS3bA8y2
 - Scented | data/cards/6af25326efcf475a0337d657.md | https://trello.com/c/zSVqpCeW
-- Seed Machine | data/cards/6af25326efcf475a0337d65a.md | https://trello.com/c/8IG19meM
+- Seed Machine (archived) | data/cards/6af25326efcf475a0337d65a.md | https://trello.com/c/8IG19meM
 - Slippery | data/cards/6af25326efcf475a0337d65d.md | https://trello.com/c/7lnvnz5U
 - Slowed | data/cards/6af25326efcf475a0337d660.md | https://trello.com/c/qWXlciFG
 - Slumber | data/cards/6af25326efcf475a0337d663.md | https://trello.com/c/llTG1Gjd
@@ -189,6 +189,14 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - Unstoppable | data/cards/6af25326efcf475a0337d675.md | https://trello.com/c/y3suQN4n
 - Weakness | data/cards/6af25326efcf475a0337d678.md | https://trello.com/c/wpJSKcCS
 - Withered | data/cards/6af25326efcf475a0337d67b.md | https://trello.com/c/kDvdW5Q8
+- Charged | data/cards/6b17cdf3bf187e12c4abc0e6.md | https://trello.com/c/1DYQSSDc
+- Chilled | data/cards/6b17ceb1685d6cfbe0084a6c.md | https://trello.com/c/MbwIIGvX
+- Concussion | data/cards/6b17cff9b5e1df7b5406daca.md | https://trello.com/c/LKtgNdaz
+- Crackling | data/cards/6b17d07b91e0c4416c7cf708.md | https://trello.com/c/1WI43Awz
+- Crushing Guilt | data/cards/6b17d10813497fe040e0c4bb.md | https://trello.com/c/Sr6Lqiyc
+- Deafen | data/cards/6b17d1a627a107074945f9f0.md | https://trello.com/c/b8fZLjK3
+- Stunned | data/cards/6b17d2e5b36e91781fea0e83.md | https://trello.com/c/BczjFpOk
+- Tired | data/cards/6b17d33664a01546387f239d.md | https://trello.com/c/fDnqBE5L
 
 ## Objects/Interactables
 
@@ -716,11 +724,11 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - 2x Coins Booster (archived) | data/cards/6af7453a80b7a74500eeb89a.md | https://trello.com/c/aF12mHKi
 - Guitar | data/cards/6af786c807e755638e08dd7b.md | https://trello.com/c/hdDnuoqb
 - Pogo Stick | data/cards/6af786cbecdcb7070fcd0541.md | https://trello.com/c/jO7sXDap
-- Pluck | data/cards/6afdfa94ba0ab93312ab19fc.md | https://trello.com/c/D9n9FxBX
+- Pluck (archived) | data/cards/6afdfa94ba0ab93312ab19fc.md | https://trello.com/c/D9n9FxBX
 - Pluck Blade | data/cards/6afdfabf6d071eb008337931.md | https://trello.com/c/Ez9MqvXz
 - Pluck Guard | data/cards/6afdfac18dfc930c49a9c6b6.md | https://trello.com/c/mbE4ADVm
 - Pluck Handle | data/cards/6afdfac4036578fb00dfd57e.md | https://trello.com/c/oGoPWoAy
-- Ihe | data/cards/6b129714b48fff422dd13c81.md | https://trello.com/c/Hcpu1uVY
+- Ihe (archived) | data/cards/6b129714b48fff422dd13c81.md | https://trello.com/c/Hcpu1uVY
 - Ihe (archived) | data/cards/6b14aa8c309f27852fd9fc38.md | https://trello.com/c/lkl1TFSe
 
 ## Accessories

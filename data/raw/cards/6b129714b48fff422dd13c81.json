@@ -72,8 +72,8 @@
     }
   ],
   "card": {
-    "closed": false,
-    "dateLastActivity": "2026-12-06T00:28:54.225Z",
+    "closed": true,
+    "dateLastActivity": "2026-12-08T09:48:54.986Z",
     "desc": "## Obtained from: [https://trello.com/c/w85rbGzi/341-volcano-thing](https://trello.com/c/w85rbGzi/341-volcano-thing \"smartCard-inline\")\n\n# Moveset:\n\n## Spear Strikes:\n\n**The M1s deal 3, 3 and 4 base damage and M2 deals 6. All of them scale entirely with Strength, reaching 7.2, 7.2 and 9.6 for the M1s and 14.4 for M2 at full Strength investment.**\n\n![stabby.gif](https://trello.com/1/cards/6b129714b48fff422dd13c81/attachments/6b14ab3b77c8b34955584e14/previews/6b14ab3e77c8b34955584f87/download/stabby.gif)\n\n## Heavy Attack:\n\n![heavy.gif](https://trello.com/1/cards/6b129714b48fff422dd13c81/attachments/6b14ab532149a4175e9151ce/previews/6b14ab552149a4175e915db1/download/heavy.gif)\n\n## Ihe Stab\n\n**Thrust the Ihe into an enemy and wrench it back out, knocking them away and ragdolling them. It can be blocked or parried.**\n\n**Deals 6 damage, scaling entirely with Strength up to 14.4 at full Strength investment.**\n\n**Base cooldown: 17s**\n\n![stabbyng.gif](https://trello.com/1/cards/6b129714b48fff422dd13c81/attachments/6b14abedf63328266657cc78/previews/6b14abeff63328266657ccdd/download/stabbyng.gif)\n\n## Ihe Throw\n\n**Throw the Ihe to leave it stuck in the first enemy it hits, or walk over it to pick it up when it misses. It can be blocked or parried. While it is stuck in an enemy, hold Rip out beside them to tear it free, knocking them away and ragdolling them. Left alone it comes back to you on its own.**\n\n**The throw deals 4 damage and the rip-out 5.5, both scaling entirely with Strength up to 9.6 and 13.2 at full Strength investment.**\n\n**Base cooldown: 24s**\n\n![throow.gif](https://trello.com/1/cards/6b129714b48fff422dd13c81/attachments/6b14ac05d7399ed5d49b1c2e/previews/6b14ac07d7399ed5d49b1c8b/download/throow.gif)\n\n## Rip-out:\n\n![rip.gif](https://trello.com/1/cards/6b129714b48fff422dd13c81/attachments/6b14ac40873613be5a76f551/previews/6b14ac43873613be5a76f838/download/rip.gif)",
     "id": "6b129714b48fff422dd13c81",
     "idBoard": "6af25325efcf475a0337cd60",
@@ -87,7 +87,7 @@
         "idOrganization": "6af251bf1cc1611c25bfbeb4",
         "name": "Item",
         "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d7f8",
-        "uses": 134
+        "uses": 136
       }
     ],
     "name": "Ihe",
