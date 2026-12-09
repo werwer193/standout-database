@@ -13,8 +13,8 @@
   ],
   "card": {
     "closed": false,
-    "dateLastActivity": "2026-11-09T23:11:59.848Z",
-    "desc": "",
+    "dateLastActivity": "2026-12-09T09:58:14.200Z",
+    "desc": "Stored energy from feeding.\n\nBuild nutrients: Stand attacks and draining enemies, up to 100, fading after 6 seconds without feeding.\n\nWhile summoned: Nutrients heal you over time, but below 60 you take 20% more damage and move 15% slower.\n\nAt 100, Scent Trap or Nutrient Siphon gains a stronger effect and reduces Nutrients to 60.\n\n[https://trello.com/c/NxjLyiMD/505-highway-star](https://trello.com/c/NxjLyiMD/505-highway-star \"smartCard-block\")",
     "id": "6af25326efcf475a0337d639",
     "idBoard": "6af25325efcf475a0337cd60",
     "idChecklists": [],

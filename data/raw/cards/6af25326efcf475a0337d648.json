@@ -13,8 +13,8 @@
   ],
   "card": {
     "closed": false,
-    "dateLastActivity": "2026-11-09T23:12:00.247Z",
-    "desc": "",
+    "dateLastActivity": "2026-12-09T10:03:42.819Z",
+    "desc": "Lost arms weaken punches, while lost legs slow movement.\n\nEach lost arm reduces body attack damage by 15% and extends swing time by 10%, while each lost leg reduces movement speed by 20% and jump power by 25%.\n\nOne leg still allows dashing, but losing both prevents dashes, climbing and double jumps, while losing both arms prevents body attacks without stopping your stand from fighting.\n\nEach limb regrows after 1 minute, or sooner through a doctor, injury restoring move or death.",
     "id": "6af25326efcf475a0337d648",
     "idBoard": "6af25325efcf475a0337cd60",
     "idChecklists": [],

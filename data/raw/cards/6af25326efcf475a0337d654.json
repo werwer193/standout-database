@@ -13,8 +13,8 @@
   ],
   "card": {
     "closed": false,
-    "dateLastActivity": "2026-11-09T23:12:00.189Z",
-    "desc": "",
+    "dateLastActivity": "2026-12-09T10:08:54.648Z",
+    "desc": "Hamon lingers in your body, burning vampires and preventing their passive recovery.\n\nApply 3 seconds of Ripple through successful Hamon attacks or basic attacks during Hamonic Breath, with repeated hits refreshing duration and building up to 5 stacks. Infused M1s add half as much Ripple with a stand equipped.\n\nFive stacks of Ripple deal 6 damage over 3 seconds at base stats, 12 at full Strength investment, or 8 at full Ability investment. The other stat is at 1 in each example. Damage ticks every half second. Vampires take 20% more (7.2, 14.4 or 9.6 total) and their passive regeneration stops while it lasts and runs at half speed for 2 seconds after it wears off.\n\nCleansing Ripple removes the slowdown too.",
     "id": "6af25326efcf475a0337d654",
     "idBoard": "6af25325efcf475a0337cd60",
     "idChecklists": [],

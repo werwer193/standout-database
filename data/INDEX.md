@@ -152,7 +152,7 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - Blur | data/cards/6af25326efcf475a0337d603.md | https://trello.com/c/8rlHb0UI
 - Broken Limb | data/cards/6af25326efcf475a0337d606.md | https://trello.com/c/XRB1sRZv
 - Bunch Of Me | data/cards/6af25326efcf475a0337d609.md | https://trello.com/c/ckG7TkVH
-- Cackling | data/cards/6af25326efcf475a0337d60c.md | https://trello.com/c/24QuHFIX
+- Crackling | data/cards/6af25326efcf475a0337d60c.md | https://trello.com/c/24QuHFIX
 - Crippled | data/cards/6af25326efcf475a0337d60f.md | https://trello.com/c/We2VNomt
 - Damage Up | data/cards/6af25326efcf475a0337d612.md | https://trello.com/c/nfpyD6R5
 - Doused | data/cards/6af25326efcf475a0337d615.md | https://trello.com/c/XJZ3IK0U
@@ -192,7 +192,7 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - Charged | data/cards/6b17cdf3bf187e12c4abc0e6.md | https://trello.com/c/1DYQSSDc
 - Chilled | data/cards/6b17ceb1685d6cfbe0084a6c.md | https://trello.com/c/MbwIIGvX
 - Concussion | data/cards/6b17cff9b5e1df7b5406daca.md | https://trello.com/c/LKtgNdaz
-- Crackling | data/cards/6b17d07b91e0c4416c7cf708.md | https://trello.com/c/1WI43Awz
+- Crackling (archived) | data/cards/6b17d07b91e0c4416c7cf708.md | https://trello.com/c/1WI43Awz
 - Crushing Guilt | data/cards/6b17d10813497fe040e0c4bb.md | https://trello.com/c/Sr6Lqiyc
 - Deafen | data/cards/6b17d1a627a107074945f9f0.md | https://trello.com/c/b8fZLjK3
 - Stunned | data/cards/6b17d2e5b36e91781fea0e83.md | https://trello.com/c/BczjFpOk
@@ -735,7 +735,7 @@ Read original cards and later patch notes; archived cards may be obsolete.
 
 - Blackmore's Jacket | data/cards/6af25326efcf475a0337d252.md | https://trello.com/c/x9curSts
 - Blackmore's Pants | data/cards/6af25326efcf475a0337d255.md | https://trello.com/c/y03JfbQo
-- Blackmore's Mask | data/cards/6af25326efcf475a0337d258.md | https://trello.com/c/ehS6mkOo
+- Blackmore's Mask (archived) | data/cards/6af25326efcf475a0337d258.md | https://trello.com/c/ehS6mkOo
 - Bobby Jean's Hat | data/cards/6af25326efcf475a0337d25b.md | https://trello.com/c/LiCgROZt
 - Charming Man's Jacket | data/cards/6af25326efcf475a0337d25e.md | https://trello.com/c/B7IFWcFM
 - Charming Man's Pants | data/cards/6af25326efcf475a0337d261.md | https://trello.com/c/xRaaeoEp

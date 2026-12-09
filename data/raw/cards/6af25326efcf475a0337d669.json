@@ -9,12 +9,22 @@
       "name": "image.png",
       "pos": 140737488355328,
       "url": "https://trello.com/1/cards/6af25326efcf475a0337d669/attachments/6af25330efcf475a033889f3/download/image.png"
+    },
+    {
+      "bytes": 9788126,
+      "date": "2026-12-09T10:26:36.247Z",
+      "id": "6b192cdcb5535f9b7533db5a",
+      "isUpload": true,
+      "mimeType": "image/gif",
+      "name": "sourpuss.gif",
+      "pos": 140737488371712,
+      "url": "https://trello.com/1/cards/6af25326efcf475a0337d669/attachments/6b192cdcb5535f9b7533db5a/download/sourpuss.gif"
     }
   ],
   "card": {
     "closed": false,
-    "dateLastActivity": "2026-11-09T23:11:59.994Z",
-    "desc": "",
+    "dateLastActivity": "2026-12-09T10:27:29.671Z",
+    "desc": "Getting hit releases a sour yellow puff that nudges nearby attackers away.\n\nObtained through eating a Lemon, and lasts 35 seconds.\n\n---\n\n![sourpuss.gif](https://trello.com/1/cards/6af25326efcf475a0337d669/attachments/6b192cdcb5535f9b7533db5a/previews/6b192d08b5535f9b75342081/download/sourpuss.gif)",
     "id": "6af25326efcf475a0337d669",
     "idBoard": "6af25325efcf475a0337cd60",
     "idChecklists": [],

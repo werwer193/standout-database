@@ -13,8 +13,8 @@
   ],
   "card": {
     "closed": false,
-    "dateLastActivity": "2026-11-09T23:11:59.720Z",
-    "desc": "",
+    "dateLastActivity": "2026-12-09T09:36:27.813Z",
+    "desc": "You cannot dash.\n\nCrippled prevents dashing while allowing walking, jumping and fighting until its move-specific duration expires or cleansing removes it.",
     "id": "6af25326efcf475a0337d60f",
     "idBoard": "6af25325efcf475a0337cd60",
     "idChecklists": [],

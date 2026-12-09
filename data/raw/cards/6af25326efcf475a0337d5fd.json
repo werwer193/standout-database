@@ -13,8 +13,8 @@
   ],
   "card": {
     "closed": false,
-    "dateLastActivity": "2026-11-09T23:11:59.740Z",
-    "desc": "",
+    "dateLastActivity": "2026-12-09T09:21:59.735Z",
+    "desc": "Your sight is briefly obscured.\n\nBlood Blind covers your eyes for 1.5 seconds before fading, taking effect after Time Erase if thrown during it, with cleansing removing blindness but disabling visual effects leaving it active.\n\n[https://trello.com/c/PuCb64p0/344-king-crimson-full](https://trello.com/c/PuCb64p0/344-king-crimson-full \"smartCard-block\")",
     "id": "6af25326efcf475a0337d5fd",
     "idBoard": "6af25325efcf475a0337cd60",
     "idChecklists": [],

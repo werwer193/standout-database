@@ -13,8 +13,8 @@
   ],
   "card": {
     "closed": false,
-    "dateLastActivity": "2026-11-09T23:11:59.686Z",
-    "desc": "",
+    "dateLastActivity": "2026-12-09T09:19:35.870Z",
+    "desc": "Your basic attacks swing faster.\n\nSpeeds up light and heavy attack animations and hit timing without changing movement speed or skill cooldowns, with overlapping sources continuing independently when one ends.",
     "id": "6af25326efcf475a0337d5f7",
     "idBoard": "6af25325efcf475a0337cd60",
     "idChecklists": [],

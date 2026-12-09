@@ -13,8 +13,8 @@
   ],
   "card": {
     "closed": false,
-    "dateLastActivity": "2026-11-09T23:11:59.873Z",
-    "desc": "",
+    "dateLastActivity": "2026-12-09T09:59:52.952Z",
+    "desc": "You lose the use of an arm, or a leg or your whole body.\n\nEach paralyzed arm reduces body attack damage by 15% and extends swings by 10%, while each paralyzed leg reduces movement speed by 20% and jump power by 25%.\n\nBoth arms missing or paralyzed prevents body attacks, both legs prevents dashes, climbing and double jumps, and whole body paralysis also stops walking and jumping, while your stand can still fight.\n\nCure paralysis through a doctor, injury healing move or death.",
     "id": "6af25326efcf475a0337d63c",
     "idBoard": "6af25325efcf475a0337cd60",
     "idChecklists": [],

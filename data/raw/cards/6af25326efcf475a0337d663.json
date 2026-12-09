@@ -13,8 +13,8 @@
   ],
   "card": {
     "closed": false,
-    "dateLastActivity": "2026-11-09T23:11:59.958Z",
-    "desc": "",
+    "dateLastActivity": "2026-12-09T10:19:09.323Z",
+    "desc": "Asleep and unable to act.\n\nDamage shortens sleep by 1 second at most once every quarter second, with damage over 4 waking you immediately and 3 seconds of Drowsiness and Slumber resistance after waking.\n\n[https://trello.com/c/BRgvRgiv/348-death-13](https://trello.com/c/BRgvRgiv/348-death-13 \"smartCard-block\")",
     "id": "6af25326efcf475a0337d663",
     "idBoard": "6af25325efcf475a0337cd60",
     "idChecklists": [],

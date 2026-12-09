@@ -13,8 +13,8 @@
   ],
   "card": {
     "closed": false,
-    "dateLastActivity": "2026-11-09T23:11:59.768Z",
-    "desc": "",
+    "dateLastActivity": "2026-12-09T09:39:49.671Z",
+    "desc": "Sleep builds with each hit.\n\nBecome Tired at 3 Drowsiness stacks, vulnerable to [https://trello.com/c/BRgvRgiv/348-death-13](https://trello.com/c/BRgvRgiv/348-death-13 \"smartCard-inline\")  at 8 and asleep for 6 to 12 seconds based on the attacker’s ability at 35, with stacks decaying by 1 per second after 12 seconds without another application.\n\n[https://trello.com/c/BRgvRgiv/348-death-13](https://trello.com/c/BRgvRgiv/348-death-13 \"smartCard-block\")",
     "id": "6af25326efcf475a0337d618",
     "idBoard": "6af25325efcf475a0337cd60",
     "idChecklists": [],

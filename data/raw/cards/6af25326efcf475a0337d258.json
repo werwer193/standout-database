@@ -12,8 +12,8 @@
     }
   ],
   "card": {
-    "closed": false,
-    "dateLastActivity": "2026-11-09T23:11:56.923Z",
+    "closed": true,
+    "dateLastActivity": "2026-12-09T07:41:42.937Z",
     "desc": "# No bonuses.",
     "id": "6af25326efcf475a0337d258",
     "idBoard": "6af25325efcf475a0337cd60",

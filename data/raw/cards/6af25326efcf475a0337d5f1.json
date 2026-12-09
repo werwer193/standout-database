@@ -13,8 +13,8 @@
   ],
   "card": {
     "closed": false,
-    "dateLastActivity": "2026-11-09T23:11:59.643Z",
-    "desc": "",
+    "dateLastActivity": "2026-12-09T09:17:26.777Z",
+    "desc": "Deal 30% more damage to the marked enemy for 20 seconds.\n\nFinish a Tuurururu call to mark the nearest fighter within 80 studs for 30% more attack damage against them for 20 seconds, showing their name and remaining time in the status, with another completed call selecting again and refreshing duration, ending if either fighter dies or leaves, you lose King Crimson or return to stage 0.\n\n[https://trello.com/c/l3v9Q5PS/355-king-crimson-doppio-moveset](https://trello.com/c/l3v9Q5PS/355-king-crimson-doppio-moveset \"smartCard-block\")",
     "id": "6af25326efcf475a0337d5f1",
     "idBoard": "6af25325efcf475a0337cd60",
     "idChecklists": [],

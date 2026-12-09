@@ -13,8 +13,8 @@
   ],
   "card": {
     "closed": false,
-    "dateLastActivity": "2026-11-09T23:11:59.701Z",
-    "desc": "",
+    "dateLastActivity": "2026-12-09T09:26:22.368Z",
+    "desc": "A broken limb still works, but it is weaker.\n\nEach broken arm reduces body-attack damage by 8% and extends swings by 5%. A broken leg reduces movement speed by 45%, jump power by 65% and dash power by 20%. Only one leg can be broken at a time.\n\nA broken leg heals and the cast comes off after 25 seconds. A doctor, An injury healing move or death also clears fractures. Stand attacks keep their normal damage.",
     "id": "6af25326efcf475a0337d606",
     "idBoard": "6af25325efcf475a0337cd60",
     "idChecklists": [],

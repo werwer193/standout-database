@@ -13,8 +13,8 @@
   ],
   "card": {
     "closed": false,
-    "dateLastActivity": "2026-11-09T23:12:00.011Z",
-    "desc": "",
+    "dateLastActivity": "2026-12-09T10:35:56.701Z",
+    "desc": "Can’t be moved around.\n\nPrevent pushing, grabbing, pinning and teleporting while still taking damage.",
     "id": "6af25326efcf475a0337d675",
     "idBoard": "6af25325efcf475a0337cd60",
     "idChecklists": [],

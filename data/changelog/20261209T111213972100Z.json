@@ -1,0 +1,432 @@
+[
+  {
+    "id": "6af25325efcf475a0337d0f3",
+    "name": "Cold",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d5f1",
+    "name": "Advised",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d5f4",
+    "name": "Attack Speed Down",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d5f7",
+    "name": "Attack Speed Up",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d5fa",
+    "name": "Bleed",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d5fd",
+    "name": "Blind",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d600",
+    "name": "Blindness",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d603",
+    "name": "Blur",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d606",
+    "name": "Broken Limb",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d609",
+    "name": "Bunch Of Me",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d60c",
+    "name": "Crackling",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d60f",
+    "name": "Crippled",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d612",
+    "name": "Damage Up",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d615",
+    "name": "Doused",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d618",
+    "name": "Drowsiness",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d61e",
+    "name": "Kineticized",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d621",
+    "name": "Krafted",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d624",
+    "name": "Last Hamon",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d627",
+    "name": "Miracle",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d62a",
+    "name": "Misfortune",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d630",
+    "name": "Movement Speed Up",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d633",
+    "name": "Mute",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d636",
+    "name": "Nightmare",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d639",
+    "name": "Nutrients",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d63c",
+    "name": "Paralysis",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d63f",
+    "name": "Poison",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d645",
+    "name": "Ragdoll",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d648",
+    "name": "Removed Limb",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d64b",
+    "name": "Researched",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d64e",
+    "name": "Resistance Down",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d651",
+    "name": "Resistance Up",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d654",
+    "name": "Ripple",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d65d",
+    "name": "Slippery",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d660",
+    "name": "Slowed",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d663",
+    "name": "Slumber",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d666",
+    "name": "Soaked",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d669",
+    "name": "Sourpuss",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d66c",
+    "name": "Squeaky Clean",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d66f",
+    "name": "Stress",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d672",
+    "name": "Ungraceful Aging",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d675",
+    "name": "Unstoppable",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d678",
+    "name": "Weakness",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d67b",
+    "name": "Withered",
+    "type": "updated"
+  },
+  {
+    "id": "6b17d07b91e0c4416c7cf708",
+    "name": "Crackling",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d252",
+    "name": "Blackmore's Jacket",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d255",
+    "name": "Blackmore's Pants",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d258",
+    "name": "Blackmore's Mask",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d25e",
+    "name": "Charming Man's Jacket",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d261",
+    "name": "Charming Man's Pants",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d264",
+    "name": "DIO's Jacket",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d267",
+    "name": "DIO's Pants",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d26a",
+    "name": "Dragona's Jacket",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d26d",
+    "name": "Dragona's Pants",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d276",
+    "name": "Hawaii Warrior's Jacket",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d279",
+    "name": "Howler's Jacket",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d27c",
+    "name": "Howler's Pants",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d27f",
+    "name": "Jodio's Earrings",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d288",
+    "name": "Jotaro's Jacket",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d28b",
+    "name": "Jotaro's Pants",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d297",
+    "name": "Laem Chabang's Jacket",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d29a",
+    "name": "Laem Chabang's Pants",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d29d",
+    "name": "Meryl Mei Qi's Jacket",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d2a3",
+    "name": "Meryl Mei Qi's Pants",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d2ac",
+    "name": "Ningbo's Jacket",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d2af",
+    "name": "Ningbo's Pants",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d2b2",
+    "name": "Paco's Hat",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d2b5",
+    "name": "Paco's Jacket",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d2b8",
+    "name": "Paco's Pants",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d2bb",
+    "name": "Rohan's Jacket",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d2be",
+    "name": "Rohan's Pants",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d2cd",
+    "name": "SWAT Pants",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d30f",
+    "name": "Ripple Training Mask",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d396",
+    "name": "D'Arby's Jacket",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d399",
+    "name": "D'Arby's Pants",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d39c",
+    "name": "Pesci's Jacket",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d5a0",
+    "name": "Coat of a Dedicated Bodyguard",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d5a3",
+    "name": "Treasure of the Lettuce Dealer",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d5e8",
+    "name": "Hand Of Fate",
+    "type": "updated"
+  },
+  {
+    "id": "6af25326efcf475a0337d5eb",
+    "name": "Slave Of Fate",
+    "type": "updated"
+  },
+  {
+    "id": "6af43b41176d91c1951d0987",
+    "name": "Record Keeper's Monocle",
+    "type": "updated"
+  },
+  {
+    "id": "6b0cbaa427b2efd3fcff1a6c",
+    "name": "Angelo’s Eye",
+    "type": "updated"
+  },
+  {
+    "id": "6b0cbabf2cc1491241422cdd",
+    "name": "Merchant Pants",
+    "type": "updated"
+  },
+  {
+    "id": "6b1574940a29cff22535f067",
+    "name": "Johngalli A Pants",
+    "type": "updated"
+  },
+  {
+    "id": "6b15749a81a9e3b2ec9c71b7",
+    "name": "Johngalli A Shirt",
+    "type": "updated"
+  },
+  {
+    "id": "6b15761d8647f62b2a7bfb12",
+    "name": "Magnus Lighter",
+    "type": "updated"
+  },
+  {
+    "id": "6af389766aaef067baca06a4",
+    "name": "Clean Business",
+    "type": "updated"
+  }
+]

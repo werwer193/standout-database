@@ -9,12 +9,32 @@
       "name": "image.png",
       "pos": 140737488355328,
       "url": "https://trello.com/1/cards/6af25326efcf475a0337d65d/attachments/6af25330efcf475a033889d7/download/image.png"
+    },
+    {
+      "bytes": 10321462,
+      "date": "2026-12-09T10:15:07.394Z",
+      "id": "6b192a2b6534bb446b9bc8c5",
+      "isUpload": true,
+      "mimeType": "image/gif",
+      "name": "slippery.gif",
+      "pos": 140737488371712,
+      "url": "https://trello.com/1/cards/6af25326efcf475a0337d65d/attachments/6b192a2b6534bb446b9bc8c5/download/slippery.gif"
+    },
+    {
+      "bytes": 10321462,
+      "date": "2026-12-09T10:15:24.006Z",
+      "id": "6b192a3c9f125bd01b02ae4d",
+      "isUpload": true,
+      "mimeType": "image/gif",
+      "name": "slippery.gif",
+      "pos": 140737488371712,
+      "url": "https://trello.com/1/cards/6af25326efcf475a0337d65d/attachments/6b192a3c9f125bd01b02ae4d/download/slippery.gif"
     }
   ],
   "card": {
     "closed": false,
-    "dateLastActivity": "2026-11-09T23:11:59.958Z",
-    "desc": "",
+    "dateLastActivity": "2026-12-09T10:16:35.565Z",
+    "desc": "Walking drops short-lived peels.\n\nObtained from eating a banana, and lasts 35 seconds.\n\n---\n\n![slippery.gif](https://trello.com/1/cards/6af25326efcf475a0337d65d/attachments/6b192a2b6534bb446b9bc8c5/download/slippery.gif)",
     "id": "6af25326efcf475a0337d65d",
     "idBoard": "6af25325efcf475a0337cd60",
     "idChecklists": [],

@@ -13,8 +13,8 @@
   ],
   "card": {
     "closed": false,
-    "dateLastActivity": "2026-11-09T23:11:59.873Z",
-    "desc": "",
+    "dateLastActivity": "2026-12-09T09:46:06.055Z",
+    "desc": "An ally’s final Hamon restores health and strengthens your punches.\n\nRecover 2% of maximum health each seconds for 10 seconds, or 1% per second if you have a Stand and a Hamon sub-ability. Apply Ripple through M1s and infuse character-carried objects with Hamon including already held objects, with throws retaining the infusion, healing reductions still applying and another blood bubble refreshing the effect.\n\n[https://trello.com/c/Tm4tLAqe/350-ceasar-hamon](https://trello.com/c/Tm4tLAqe/350-ceasar-hamon \"smartCard-block\")",
     "id": "6af25326efcf475a0337d624",
     "idBoard": "6af25325efcf475a0337cd60",
     "idChecklists": [],

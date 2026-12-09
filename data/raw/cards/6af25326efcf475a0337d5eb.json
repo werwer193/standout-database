@@ -13,8 +13,8 @@
   ],
   "card": {
     "closed": false,
-    "dateLastActivity": "2026-11-11T19:40:11.380Z",
-    "desc": "# **When equipped gives you:**\n\n**+5 Ability**\n\n**+3 Strength**\n\n**+5 Health**\n\n**Fate’s Chosen (**[https://trello.com/c/5ekINxOZ/86-rolling-stones](https://trello.com/c/5ekINxOZ/86-rolling-stones \"smartCard-inline\")  **is more likely to choose you as its target, and is faster while following you.)**\n\n**Crimson’s Mark (You take more damage from** [https://trello.com/c/PuCb64p0/344-king-crimson-full](https://trello.com/c/PuCb64p0/344-king-crimson-full \"smartCard-inline\")  **after the user uses Timeskip, Time Erase or Epitaph for 10 seconds.**\n\n**One-time Epitaph (After getting hit 10 times, you activate a one-time Epitaph effect, dodging the next attack.)**\n\n## **Obtained from:** [https://trello.com/c/5GhlPI4P/710-the-statue-of-sorrow](https://trello.com/c/5GhlPI4P/710-the-statue-of-sorrow \"smartCard-inline\")  (If caught by Rolling Stones)",
+    "dateLastActivity": "2026-12-09T08:06:42.258Z",
+    "desc": "# **When equipped gives you:**\n\n**+5 Ability**\n\n**+3 Strength**\n\n**+5 Health**\n\n**Fate’s Chosen (**[https://trello.com/c/5ekINxOZ/86-rolling-stones](https://trello.com/c/5ekINxOZ/86-rolling-stones \"smartCard-inline\")  **is more likely to choose you as its target, and is faster while following you.)**\n\n**Crimson’s Mark +20% (For 10 seconds after a** [https://trello.com/c/PuCb64p0/344-king-crimson-full](https://trello.com/c/PuCb64p0/344-king-crimson-full \"smartCard-inline\")  **user uses Time Skip, Time Erase or Epitaph, you take more damage from them.**\n\n**Fate’s guard +10%: Every 10 hits you take grants damage resistance for 20 seconds. Another 10 hits refresh the timer.**\n\n## **Obtained from:** [https://trello.com/c/5GhlPI4P/710-the-statue-of-sorrow](https://trello.com/c/5GhlPI4P/710-the-statue-of-sorrow \"smartCard-inline\")  (If caught by Rolling Stones)",
     "id": "6af25326efcf475a0337d5eb",
     "idBoard": "6af25325efcf475a0337cd60",
     "idChecklists": [],

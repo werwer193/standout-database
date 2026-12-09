@@ -2,7 +2,7 @@
 
 Official source: https://trello.com/c/bXeogDEo
 List: Accessories
-Last activity: 2026-11-30T00:12:20.523Z
+Last activity: 2026-12-09T08:13:07.208Z
 Archived: False
 
 ## Original description
@@ -15,7 +15,7 @@ Archived: False
 **+5 Strength**
 **+3% Damage resistance**
 
-**Angelo's Mark (Heavy hits and stone-eye hits mark one enemy. Each stack lasts 25 seconds, up to 3. Reaching 3 petrifies a random arm or leg if the target survives. Gaining a stone limb or being executed clears all Angelo stacks on that target. Every tenth skill projectile sends a stone eye that slows for 5 seconds or executes below 10% health. A 3-stack execution petrifies the whole body. Changing targets clears your stacks. Gun Stands instead deal 5% more damage to the mark.)**
+**Angelo's Mark (Heavy hits mark one enemy and add a petrify stack. Every tenth skill projectile adds one stack to your marked enemy, with a continuous eye beam counting as one shot. Each target has a 1-second cooldown between new stacks. Each stack lasts 10 seconds and 5 active stack petrify a random arm or leg. Gaining a stone limb clears all Angelo stacks on that target. Changing targets clears your previous mark. Gun stands deal 5% more damage to the marked enemy instead of adding stacks with projectiles.**
 
 ## Attachments (metadata only)
 
