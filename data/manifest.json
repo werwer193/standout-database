@@ -1,14 +1,14 @@
 {
   "active_cards": 1232,
   "archived_cards": 31,
-  "attachments": 2612,
+  "attachments": 2613,
   "cards": 1263,
-  "changes": 86,
+  "changes": 1,
   "checklists": 0,
   "comments": 0,
   "coverage": "Card descriptions, lists, checklist items, attachment metadata and comments; not binary media/OCR/transcription or complete historical actions.",
   "lists": 42,
   "source": "https://trello.com/b/VDzjwDz2/stand-out-official-trello",
   "status": "success",
-  "synced_at_utc": "2026-12-09T11:12:13.972100+00:00"
+  "synced_at_utc": "2026-12-10T01:34:08.660505+00:00"
 }

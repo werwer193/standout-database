@@ -6106,6 +6106,17 @@
   },
   {
     "archived": false,
+    "id": "6af77ccbba0f54b61330555c",
+    "json": "data/raw/cards/6af77ccbba0f54b61330555c.json",
+    "last_activity": "2026-12-09T21:44:23.134Z",
+    "list": "Unfinished / In Testing / Reworking",
+    "list_id": "6af25325efcf475a0337cd46",
+    "markdown": "data/cards/6af77ccbba0f54b61330555c.md",
+    "name": "Metallica",
+    "url": "https://trello.com/c/116ZRId8"
+  },
+  {
+    "archived": false,
     "id": "6b12f5167c2f1ce36b30922e",
     "json": "data/raw/cards/6b12f5167c2f1ce36b30922e.json",
     "last_activity": "2026-12-07T23:21:52.597Z",
@@ -6169,17 +6180,6 @@
     "markdown": "data/cards/6b05c8f2d1edf7233a1a0aa5.md",
     "name": "Rock Human",
     "url": "https://trello.com/c/zW2GGMyk"
-  },
-  {
-    "archived": false,
-    "id": "6af77ccbba0f54b61330555c",
-    "json": "data/raw/cards/6af77ccbba0f54b61330555c.json",
-    "last_activity": "2026-11-13T21:10:51.028Z",
-    "list": "Unfinished / In Testing / Reworking",
-    "list_id": "6af25325efcf475a0337cd46",
-    "markdown": "data/cards/6af77ccbba0f54b61330555c.md",
-    "name": "Metallica",
-    "url": "https://trello.com/c/116ZRId8"
   },
   {
     "archived": true,

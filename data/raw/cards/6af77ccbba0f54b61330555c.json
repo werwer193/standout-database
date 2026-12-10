@@ -1,8 +1,19 @@
 {
-  "attachments": [],
+  "attachments": [
+    {
+      "bytes": 2173629,
+      "date": "2026-12-09T21:44:17.353Z",
+      "id": "6b19cbb1b4412dd5a6ee904f",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image_2026-12-09_224415528.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6af77ccbba0f54b61330555c/attachments/6b19cbb1b4412dd5a6ee904f/download/image_2026-12-09_224415528.png"
+    }
+  ],
   "card": {
     "closed": false,
-    "dateLastActivity": "2026-11-13T21:10:51.028Z",
+    "dateLastActivity": "2026-12-09T21:44:23.134Z",
     "desc": "",
     "id": "6af77ccbba0f54b61330555c",
     "idBoard": "6af25325efcf475a0337cd60",
@@ -20,7 +31,7 @@
       }
     ],
     "name": "Metallica",
-    "pos": 140737488318656,
+    "pos": 140737488171200,
     "shortLink": "116ZRId8",
     "shortUrl": "https://trello.com/c/116ZRId8",
     "url": "https://trello.com/c/116ZRId8/213-metallica"

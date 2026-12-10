@@ -613,13 +613,13 @@ Read original cards and later patch notes; archived cards may be obsolete.
 ## Unfinished / In Testing / Reworking
 
 - Mr. President Bankey Moves (archived) | data/cards/6b1340c393b2fefcbb5ab368.md | https://trello.com/c/1oD3T3kf
+- Metallica | data/cards/6af77ccbba0f54b61330555c.md | https://trello.com/c/116ZRId8
 - Steel Block Run | data/cards/6b12f5167c2f1ce36b30922e.md | https://trello.com/c/TUlNSyZg
 - Hierophant Green | data/cards/6b12ee5ac416a089fde29874.md | https://trello.com/c/jhqMntvU
 - Stand Homes (archived) | data/cards/6b1296eddbb6ee7edf8129b0.md | https://trello.com/c/37CrIECL
 - Hierophant Green (archived) | data/cards/6b0f23e76b8ec96db7116a70.md | https://trello.com/c/b2BUtJSE
 - Cyborg (archived) | data/cards/6b05c5b1b5b5b88d43a1f561.md | https://trello.com/c/xKGt7WBK
 - Rock Human | data/cards/6b05c8f2d1edf7233a1a0aa5.md | https://trello.com/c/zW2GGMyk
-- Metallica | data/cards/6af77ccbba0f54b61330555c.md | https://trello.com/c/116ZRId8
 - Zeppeli Hamon (archived) | data/cards/6af25326efcf475a0337d58e.md | https://trello.com/c/GhrRflye
 - Sticky Fingers | data/cards/6af25325efcf475a0337ce92.md | https://trello.com/c/8bBAdbzK
 - Cat Size | data/cards/6af25325efcf475a0337cdb7.md | https://trello.com/c/mHJgTCme
