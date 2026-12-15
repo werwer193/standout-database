@@ -1,0 +1,45 @@
+{
+  "attachments": [],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-14T16:06:34.752Z",
+    "desc": "",
+    "id": "6b20139492928127aa5a93f1",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd46",
+    "labels": [
+      {
+        "color": "black_dark",
+        "id": "6af25326efcf475a0337d80d",
+        "idBoard": "6af25325efcf475a0337cd60",
+        "idOrganization": "6af251bf1cc1611c25bfbeb4",
+        "name": "Pinnacle",
+        "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d80d",
+        "uses": 10
+      },
+      {
+        "color": "lime",
+        "id": "6af25326efcf475a0337d80f",
+        "idBoard": "6af25325efcf475a0337cd60",
+        "idOrganization": "6af251bf1cc1611c25bfbeb4",
+        "name": "Part 7",
+        "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d80f",
+        "uses": 10
+      }
+    ],
+    "name": "D4C",
+    "pos": 140737488199872,
+    "shortLink": "FKBqTJV6",
+    "shortUrl": "https://trello.com/c/FKBqTJV6",
+    "url": "https://trello.com/c/FKBqTJV6/481-d4c"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd46",
+    "name": "Unfinished / In Testing / Reworking",
+    "pos": 29696
+  }
+}

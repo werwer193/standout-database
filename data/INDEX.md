@@ -615,6 +615,10 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - Mr. President Bankey Moves (archived) | data/cards/6b1340c393b2fefcbb5ab368.md | https://trello.com/c/1oD3T3kf
 - Metallica | data/cards/6af77ccbba0f54b61330555c.md | https://trello.com/c/116ZRId8
 - Steel Block Run | data/cards/6b12f5167c2f1ce36b30922e.md | https://trello.com/c/TUlNSyZg
+- Spin | data/cards/6b2013959c8abbc15f45e555.md | https://trello.com/c/rQwR1udT
+- Wrecking Ball | data/cards/6b20139a66053a2d0599f030.md | https://trello.com/c/SJ5lzBBc
+- Tusk | data/cards/6b2013936492a4dcfd7a5d10.md | https://trello.com/c/QMTi2YGG
+- D4C | data/cards/6b20139492928127aa5a93f1.md | https://trello.com/c/FKBqTJV6
 - Hierophant Green | data/cards/6b12ee5ac416a089fde29874.md | https://trello.com/c/jhqMntvU
 - Stand Homes (archived) | data/cards/6b1296eddbb6ee7edf8129b0.md | https://trello.com/c/37CrIECL
 - Hierophant Green (archived) | data/cards/6b0f23e76b8ec96db7116a70.md | https://trello.com/c/b2BUtJSE
