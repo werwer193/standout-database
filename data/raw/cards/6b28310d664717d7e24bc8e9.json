@@ -1,0 +1,26 @@
+{
+  "attachments": [],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-20T19:49:20.252Z",
+    "desc": "",
+    "id": "6b28310d664717d7e24bc8e9",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd46",
+    "labels": [],
+    "name": "Yellow Temperance Revamp",
+    "pos": 140737488154816,
+    "shortLink": "wMUCXd3t",
+    "shortUrl": "https://trello.com/c/wMUCXd3t",
+    "url": "https://trello.com/c/wMUCXd3t/484-yellow-temperance-revamp"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd46",
+    "name": "Unfinished / In Testing / Reworking",
+    "pos": 29696
+  }
+}

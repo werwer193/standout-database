@@ -1,0 +1,26 @@
+{
+  "attachments": [],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-20T19:49:14.947Z",
+    "desc": "",
+    "id": "6b28312f6f3aea0480d7f95f",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd46",
+    "labels": [],
+    "name": "200 Balloons Revamp (Maybe)",
+    "pos": 140737488138432,
+    "shortLink": "ZazuGEAL",
+    "shortUrl": "https://trello.com/c/ZazuGEAL",
+    "url": "https://trello.com/c/ZazuGEAL/485-200-balloons-revamp-maybe"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd46",
+    "name": "Unfinished / In Testing / Reworking",
+    "pos": 29696
+  }
+}

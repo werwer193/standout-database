@@ -1,0 +1,47 @@
+{
+  "attachments": [
+    {
+      "bytes": 220819,
+      "date": "2026-12-20T19:50:35.184Z",
+      "id": "6b28318b9eb1f89f863a5580",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image_2026-12-20_205034689.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b28316e53d197113b11a750/attachments/6b28318b9eb1f89f863a5580/download/image_2026-12-20_205034689.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-20T19:50:48.745Z",
+    "desc": "",
+    "id": "6b28316e53d197113b11a750",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd46",
+    "labels": [
+      {
+        "color": "lime",
+        "id": "6af25326efcf475a0337d80f",
+        "idBoard": "6af25325efcf475a0337cd60",
+        "idOrganization": "6af251bf1cc1611c25bfbeb4",
+        "name": "Part 7",
+        "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d80f",
+        "uses": 11
+      }
+    ],
+    "name": "20th Century Boy",
+    "pos": 140737488122048,
+    "shortLink": "ZnfHCpy1",
+    "shortUrl": "https://trello.com/c/ZnfHCpy1",
+    "url": "https://trello.com/c/ZnfHCpy1/486-20th-century-boy"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd46",
+    "name": "Unfinished / In Testing / Reworking",
+    "pos": 29696
+  }
+}
