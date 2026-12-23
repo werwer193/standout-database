@@ -612,6 +612,7 @@ Read original cards and later patch notes; archived cards may be obsolete.
 
 ## Unfinished / In Testing / Reworking
 
+- Scary Monsters | data/cards/6b2b8f6bd425273d77f060ad.md | https://trello.com/c/XSWDhBD8
 - 20th Century Boy | data/cards/6b28316e53d197113b11a750.md | https://trello.com/c/ZnfHCpy1
 - 200 Balloons Revamp (Maybe) | data/cards/6b28312f6f3aea0480d7f95f.md | https://trello.com/c/ZazuGEAL
 - Mr. President Bankey Moves (archived) | data/cards/6b1340c393b2fefcbb5ab368.md | https://trello.com/c/1oD3T3kf
