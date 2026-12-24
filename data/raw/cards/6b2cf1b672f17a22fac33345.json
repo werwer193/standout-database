@@ -1,0 +1,47 @@
+{
+  "attachments": [
+    {
+      "bytes": 279595,
+      "date": "2026-12-24T10:19:55.465Z",
+      "id": "6b2cf1cb6556d3784f92728c",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image_2026-12-24_111955021.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b2cf1b672f17a22fac33345/attachments/6b2cf1cb6556d3784f92728c/download/image_2026-12-24_111955021.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-24T10:19:59.168Z",
+    "desc": "",
+    "id": "6b2cf1b672f17a22fac33345",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd46",
+    "labels": [
+      {
+        "color": "lime",
+        "id": "6af25326efcf475a0337d80f",
+        "idBoard": "6af25325efcf475a0337cd60",
+        "idOrganization": "6af251bf1cc1611c25bfbeb4",
+        "name": "Part 7",
+        "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d80f",
+        "uses": 13
+      }
+    ],
+    "name": "Civil War",
+    "pos": 140737488089280,
+    "shortLink": "tTMNSoNO",
+    "shortUrl": "https://trello.com/c/tTMNSoNO",
+    "url": "https://trello.com/c/tTMNSoNO/488-civil-war"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd46",
+    "name": "Unfinished / In Testing / Reworking",
+    "pos": 29696
+  }
+}
