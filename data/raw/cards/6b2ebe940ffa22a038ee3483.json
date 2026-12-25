@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 291603,
+      "date": "2026-12-25T19:06:08.184Z",
+      "id": "6b2ebea0d6c475b231405e0c",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b2ebe940ffa22a038ee3483/attachments/6b2ebea0d6c475b231405e0c/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-25T19:06:56.301Z",
+    "desc": "DM me or ping \\@kairiblossom in the Discord if there’s any mistakes",
+    "id": "6b2ebe940ffa22a038ee3483",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd42",
+    "labels": [],
+    "name": "Kairi / kairiblossom",
+    "pos": 140737488502784,
+    "shortLink": "EFh4EIfE",
+    "shortUrl": "https://trello.com/c/EFh4EIfE",
+    "url": "https://trello.com/c/EFh4EIfE/500-kairi-kairiblossom"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd42",
+    "name": "STAND OUT",
+    "pos": 8192
+  }
+}

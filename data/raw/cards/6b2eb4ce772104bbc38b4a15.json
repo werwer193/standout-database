@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 223857,
+      "date": "2026-12-25T18:24:17.882Z",
+      "id": "6b2eb4d1226dfc9269591d66",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b2eb4ce772104bbc38b4a15/attachments/6b2eb4d1226dfc9269591d66/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-25T18:36:29.616Z",
+    "desc": "# Pay 1000 dolas to learn the [https://trello.com/c/rQwR1udT/482-spin](https://trello.com/c/rQwR1udT/482-spin \"smartCard-inline\")technique.\n\n# If you have Tusk: Act 1 equipped in main game, he will offer to give you lessons to evolve Tusk from Act 1 to Act 4\n\n---\n\n# Spin Questline:\n\n### Spin Training: The Block\n\n- Touch Gyro’s spinning block in San Diego, the town of the Steel Block Run, and hit 5 key strikes in a row. A miss starts the count again.\n\n### Spin Training: The Cork\n\n- Keep a cork spinning in your palm in San Diego for 3 minutes and answer a prompt every 6 seconds, because a single miss starts the 3 minutes over.\n\n### Spin Training: Don’t Tell The Muscles\n\n- Gyro’s horse charges you 10 times in San Diego, so draw a square each time and close it before he is past you, but leave it open on the 2 fakes, because a single miss starts all 10 over.\n\n### Spin Training: Final Test\n\n- Finish one bounty from the Bounty Board and knock out one rider in a Steel Block Run race with only Gyro’s steel blocks and a prompt every 30 seconds, because a miss starts the whole test over.\n\n### Return to Gyro after the final test to open his path.\n\n---\n\n# Tusk Questline:\n\n### Tusk Act 1: The Boom Boom Family\n\n- Talk to Gyro in San Diego, then merge a Corpse Part in a race to call Tusk: Act 1, and help defeat Andre, Benjamin, and L.A Boom Boom in the desert.\n\n### Tusk Act 2: The Corpse Part\n\n- Merge any Corpse Part during a Steel Block Run race, and it is yours to wear.\n\n### Tusk Act 2: Stay Alive\n\n- Stay alive for 5 minutes in Steel Block Run races with any Corpse Part merged, because a death starts the time over.\n\n### Tusk Act 2: Miss on Purpose\n\n- Borrow Act 2 in a Steel Block Run race, get off your horse and deal 15 damage with the holes that missed nails leave.\n\n### Tusk Act 2: Golden Shapes\n\n- Trace the golden shape in 5 animals or cacti during a Steel Block Run race, with at least 2 different kinds among them.\n\n### Tusk Act 3: Do Not Shoot\n\n- Ride the Steel Block Run with a merged Corpse Part and Tusk Act 2 until “somebody” speaks behind you, then fire a nail at your own feet.\n\n### Tusk Act 4: Funny Valentine\n\n- Defeat Funny Valentine, who waits off the course in New York, the last stage of the Steel Block Run.\n\n### The final quest for each Act allows you to use said Act in the main-game freely.",
+    "id": "6b2eb4ce772104bbc38b4a15",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd4a",
+    "labels": [],
+    "name": "Gyro Zeppeli",
+    "pos": 140737488764928,
+    "shortLink": "qWAkMJg7",
+    "shortUrl": "https://trello.com/c/qWAkMJg7",
+    "url": "https://trello.com/c/qWAkMJg7/499-gyro-zeppeli"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd4a",
+    "name": "NPCs",
+    "pos": 98304
+  }
+}

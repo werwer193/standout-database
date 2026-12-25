@@ -13,15 +13,15 @@
   ],
   "card": {
     "closed": false,
-    "dateLastActivity": "2026-12-07T23:21:52.597Z",
+    "dateLastActivity": "2026-12-25T18:09:20.059Z",
     "desc": "",
     "id": "6b12f5167c2f1ce36b30922e",
     "idBoard": "6af25325efcf475a0337cd60",
     "idChecklists": [],
-    "idList": "6af25325efcf475a0337cd46",
+    "idList": "6b2eb119bfe57e61fd6f1a5c",
     "labels": [],
     "name": "Steel Block Run",
-    "pos": 140737488187584,
+    "pos": 140737488355328,
     "shortLink": "TUlNSyZg",
     "shortUrl": "https://trello.com/c/TUlNSyZg",
     "url": "https://trello.com/c/TUlNSyZg/345-steel-block-run"
@@ -30,8 +30,8 @@
   "comments": [],
   "list": {
     "closed": false,
-    "id": "6af25325efcf475a0337cd46",
-    "name": "Unfinished / In Testing / Reworking",
-    "pos": 29696
+    "id": "6b2eb119bfe57e61fd6f1a5c",
+    "name": "Steel Block Run",
+    "pos": 38912
   }
 }

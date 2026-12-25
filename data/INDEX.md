@@ -20,6 +20,7 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - Eviyre / Evilyre, #1 Lyin' Eyes Main | data/cards/6b16d07ab51f55b340dda374.md | https://trello.com/c/jxAuIijd
 - Sena the bum / Senaa_dw | data/cards/6af25326efcf475a0337d69c.md | https://trello.com/c/36gyuIkT
 - so va / sovastt | data/cards/6b16e6d08f484cfff93fbe82.md | https://trello.com/c/7n6ss2rf
+- Kairi / kairiblossom | data/cards/6b2ebe940ffa22a038ee3483.md | https://trello.com/c/EFh4EIfE
 
 ## FAQ (Frequently Asked Questions)
 
@@ -336,6 +337,7 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - The World | data/cards/6af25325efcf475a0337cd96.md | https://trello.com/c/dsoFWZ5b
 - Star Platinum | data/cards/6af25325efcf475a0337cd93.md | https://trello.com/c/MMUX7vzF
 - Weather Report | data/cards/6b0df7ac94b3a8e59a401510.md | https://trello.com/c/or7on8Hf
+- Tusk | data/cards/6b2013936492a4dcfd7a5d10.md | https://trello.com/c/QMTi2YGG
 
 ## placeholder
 
@@ -627,9 +629,7 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - Mr. President Bankey Moves (archived) | data/cards/6b1340c393b2fefcbb5ab368.md | https://trello.com/c/1oD3T3kf
 - Yellow Temperance Revamp | data/cards/6b28310d664717d7e24bc8e9.md | https://trello.com/c/wMUCXd3t
 - Metallica | data/cards/6af77ccbba0f54b61330555c.md | https://trello.com/c/116ZRId8
-- Steel Block Run | data/cards/6b12f5167c2f1ce36b30922e.md | https://trello.com/c/TUlNSyZg
 - Wrecking Ball | data/cards/6b20139a66053a2d0599f030.md | https://trello.com/c/SJ5lzBBc
-- Tusk | data/cards/6b2013936492a4dcfd7a5d10.md | https://trello.com/c/QMTi2YGG
 - D4C | data/cards/6b20139492928127aa5a93f1.md | https://trello.com/c/FKBqTJV6
 - Hierophant Green | data/cards/6b12ee5ac416a089fde29874.md | https://trello.com/c/jhqMntvU
 - Stand Homes (archived) | data/cards/6b1296eddbb6ee7edf8129b0.md | https://trello.com/c/37CrIECL
@@ -708,6 +708,13 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - Howler on the Upper Deck (Storyline #47.) | data/cards/6af25326efcf475a0337d186.md | https://trello.com/c/adpiO7VQ
 - The Last of the Lava Rock (Storyline #48) | data/cards/6af25326efcf475a0337d189.md | https://trello.com/c/KibPZ7l8
 - Thank YOU For Playing! (WIP) | data/cards/6af25326efcf475a0337d18c.md | https://trello.com/c/l0EbH7eq
+
+## Steel Block Run
+
+- Steel Block Run | data/cards/6b12f5167c2f1ce36b30922e.md | https://trello.com/c/TUlNSyZg
+- Stages | data/cards/6b2eb39d671a1878f804bf22.md | https://trello.com/c/SjxBNIZD
+- Shops (archived) | data/cards/6b2eb3a09c29b538758fba68.md | https://trello.com/c/QU3ds987
+- Mounts | data/cards/6b2eb3a3498bf140bf3fdd58.md | https://trello.com/c/GiaNvlm2
 
 ## Items
 
@@ -1132,6 +1139,7 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - Homeless Magician | data/cards/6b11812fec6ac0b110a4c342.md | https://trello.com/c/D1yOwnTS
 - Crazy Theorist | data/cards/6b1182d012e6235cb427bfad.md | https://trello.com/c/rdbIMcoF
 - Valentine | data/cards/6b14a91d4999c1629bdacc56.md | https://trello.com/c/1L3yLdh6
+- Gyro Zeppeli | data/cards/6b2eb4ce772104bbc38b4a15.md | https://trello.com/c/qWAkMJg7
 
 ## Enemies/Bosses
 

@@ -9,16 +9,416 @@
       "name": "image_2026-12-14_170621729.png",
       "pos": 140737488355328,
       "url": "https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2013fd32fbc7ebe5ab2ebb/download/image_2026-12-14_170621729.png"
+    },
+    {
+      "bytes": 70364,
+      "date": "2026-12-25T15:36:52.797Z",
+      "id": "6b2e8d94e27106561f7198d6",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488388096,
+      "url": "https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2e8d94e27106561f7198d6/download/image.png"
+    },
+    {
+      "bytes": 580119,
+      "date": "2026-12-25T15:42:38.374Z",
+      "id": "6b2e8eee4dddee891aa356a1",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488404480,
+      "url": "https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2e8eee4dddee891aa356a1/download/image.png"
+    },
+    {
+      "bytes": 699088,
+      "date": "2026-12-25T15:47:33.820Z",
+      "id": "6b2e90155bb4afb44c109985",
+      "isUpload": true,
+      "mimeType": "image/gif",
+      "name": "00f0369cd493d6805939adc291c1b065.gif",
+      "pos": 140737488420864,
+      "url": "https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2e90155bb4afb44c109985/download/00f0369cd493d6805939adc291c1b065.gif"
+    },
+    {
+      "bytes": 35422,
+      "date": "2026-12-25T16:06:22.131Z",
+      "id": "6b2e947e7ee8a3eda9a4d867",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image_2026-12-25_110621865.png",
+      "pos": 140737488470016,
+      "url": "https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2e947e7ee8a3eda9a4d867/download/image_2026-12-25_110621865.png"
+    },
+    {
+      "bytes": 4226843,
+      "date": "2026-12-25T16:09:26.017Z",
+      "id": "6b2e9536e38230a884d2d11f",
+      "isUpload": true,
+      "mimeType": "image/gif",
+      "name": "5ed6dd42f0e582742cf54669d1bf0611.gif",
+      "pos": 140737488486400,
+      "url": "https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2e9536e38230a884d2d11f/download/5ed6dd42f0e582742cf54669d1bf0611.gif"
+    },
+    {
+      "bytes": 4205925,
+      "date": "2026-12-25T16:10:12.182Z",
+      "id": "6b2e95649bf111a285ee930a",
+      "isUpload": true,
+      "mimeType": "image/gif",
+      "name": "cb95639258cac50873eae70093f05369.gif",
+      "pos": 140737488502784,
+      "url": "https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2e95649bf111a285ee930a/download/cb95639258cac50873eae70093f05369.gif"
+    },
+    {
+      "bytes": 5927711,
+      "date": "2026-12-25T16:14:28.737Z",
+      "id": "6b2e9664996419c83aedb88a",
+      "isUpload": true,
+      "mimeType": "image/gif",
+      "name": "90765d463cf2b619481cd3ef73dc5d0e.gif",
+      "pos": 140737488519168,
+      "url": "https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2e9664996419c83aedb88a/download/90765d463cf2b619481cd3ef73dc5d0e.gif"
+    },
+    {
+      "bytes": 6318767,
+      "date": "2026-12-25T16:17:51.352Z",
+      "id": "6b2e972f868942e8513b8b03",
+      "isUpload": true,
+      "mimeType": "image/gif",
+      "name": "8b0701a71c4d86720354f43d5908de50.gif",
+      "pos": 140737488535552,
+      "url": "https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2e972f868942e8513b8b03/download/8b0701a71c4d86720354f43d5908de50.gif"
+    },
+    {
+      "bytes": 6604217,
+      "date": "2026-12-25T16:34:35.026Z",
+      "id": "6b2e9b1b418360159efa8bfc",
+      "isUpload": true,
+      "mimeType": "image/gif",
+      "name": "8f7d21e24a990a6ff46c4fa04e9bd497.gif",
+      "pos": 140737488551936,
+      "url": "https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2e9b1b418360159efa8bfc/download/8f7d21e24a990a6ff46c4fa04e9bd497.gif"
+    },
+    {
+      "bytes": 3695065,
+      "date": "2026-12-25T16:35:06.292Z",
+      "id": "6b2e9b3a40118c48747c1c72",
+      "isUpload": true,
+      "mimeType": "image/gif",
+      "name": "3b8bd067f19490d871760579a293fd1f.gif",
+      "pos": 140737488568320,
+      "url": "https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2e9b3a40118c48747c1c72/download/3b8bd067f19490d871760579a293fd1f.gif"
+    },
+    {
+      "bytes": 6212384,
+      "date": "2026-12-25T16:35:54.604Z",
+      "id": "6b2e9b6adda86f1a22c8c20a",
+      "isUpload": true,
+      "mimeType": "image/gif",
+      "name": "b7ab23562fa36dcb76af8888d23884ec.gif",
+      "pos": 140737488584704,
+      "url": "https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2e9b6adda86f1a22c8c20a/download/b7ab23562fa36dcb76af8888d23884ec.gif"
+    },
+    {
+      "bytes": 8704838,
+      "date": "2026-12-25T16:37:21.207Z",
+      "id": "6b2e9bc1b805f5fbfe1a8cb9",
+      "isUpload": true,
+      "mimeType": "image/gif",
+      "name": "1d0320c2fc7e287a9ad3e1f7e91b8e1d.gif",
+      "pos": 140737488601088,
+      "url": "https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2e9bc1b805f5fbfe1a8cb9/download/1d0320c2fc7e287a9ad3e1f7e91b8e1d.gif"
+    },
+    {
+      "bytes": 6411196,
+      "date": "2026-12-25T16:38:24.828Z",
+      "id": "6b2e9c004f7784a3fd4d70ce",
+      "isUpload": true,
+      "mimeType": "image/gif",
+      "name": "ec6e4875825663f788326314546b6067.gif",
+      "pos": 140737488617472,
+      "url": "https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2e9c004f7784a3fd4d70ce/download/ec6e4875825663f788326314546b6067.gif"
+    },
+    {
+      "bytes": 6001680,
+      "date": "2026-12-25T16:39:27.369Z",
+      "id": "6b2e9c3fe939e2da3652df50",
+      "isUpload": true,
+      "mimeType": "image/gif",
+      "name": "fa040bd2a0bb22b1d37057c0ba0ff92b.gif",
+      "pos": 140737488633856,
+      "url": "https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2e9c3fe939e2da3652df50/download/fa040bd2a0bb22b1d37057c0ba0ff92b.gif"
+    },
+    {
+      "bytes": 6361178,
+      "date": "2026-12-25T16:44:22.458Z",
+      "id": "6b2e9d661441b0cec1e87657",
+      "isUpload": true,
+      "mimeType": "image/gif",
+      "name": "54f202b76d0c701c4c573531bb9d5795.gif",
+      "pos": 140737488650240,
+      "url": "https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2e9d661441b0cec1e87657/download/54f202b76d0c701c4c573531bb9d5795.gif"
+    },
+    {
+      "bytes": 6061605,
+      "date": "2026-12-25T16:44:57.587Z",
+      "id": "6b2e9d89f98ad7fb1c5a0d29",
+      "isUpload": true,
+      "mimeType": "image/gif",
+      "name": "5a03d3a3d55e62bb8620ce8c94be0034.gif",
+      "pos": 140737488666624,
+      "url": "https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2e9d89f98ad7fb1c5a0d29/download/5a03d3a3d55e62bb8620ce8c94be0034.gif"
+    },
+    {
+      "bytes": 8170825,
+      "date": "2026-12-25T16:45:54.054Z",
+      "id": "6b2e9dc2ef53f238c392e857",
+      "isUpload": true,
+      "mimeType": "image/gif",
+      "name": "8e1364da92c45acf6d72746fe264b236.gif",
+      "pos": 140737488683008,
+      "url": "https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2e9dc2ef53f238c392e857/download/8e1364da92c45acf6d72746fe264b236.gif"
+    },
+    {
+      "bytes": 10114147,
+      "date": "2026-12-25T16:48:43.650Z",
+      "id": "6b2e9e6b9a3af94e498b08d0",
+      "isUpload": true,
+      "mimeType": "image/gif",
+      "name": "486ec933bb15c5043ed2deebff1e61d5.gif",
+      "pos": 140737488699392,
+      "url": "https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2e9e6b9a3af94e498b08d0/download/486ec933bb15c5043ed2deebff1e61d5.gif"
+    },
+    {
+      "bytes": 4570920,
+      "date": "2026-12-25T16:51:07.864Z",
+      "id": "6b2e9efb57fc0f5a7cf3ad17",
+      "isUpload": true,
+      "mimeType": "image/gif",
+      "name": "398398ad-aee8-4c9b-af4e-f718ee80d9f2.gif",
+      "pos": 140737488715776,
+      "url": "https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2e9efb57fc0f5a7cf3ad17/download/398398ad-aee8-4c9b-af4e-f718ee80d9f2.gif"
+    },
+    {
+      "bytes": 8527277,
+      "date": "2026-12-25T16:51:46.899Z",
+      "id": "6b2e9f226ca2bdf7ce36a018",
+      "isUpload": true,
+      "mimeType": "image/gif",
+      "name": "d88efc2707bca243360c90cb9b521ea6.gif",
+      "pos": 140737488732160,
+      "url": "https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2e9f226ca2bdf7ce36a018/download/d88efc2707bca243360c90cb9b521ea6.gif"
+    },
+    {
+      "bytes": 9956710,
+      "date": "2026-12-25T17:04:38.347Z",
+      "id": "6b2ea226ba7268e460ad4790",
+      "isUpload": true,
+      "mimeType": "image/gif",
+      "name": "2eec18ce-fd55-476b-a87c-6998ac3bb824.gif",
+      "pos": 140737488748544,
+      "url": "https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2ea226ba7268e460ad4790/download/2eec18ce-fd55-476b-a87c-6998ac3bb824.gif"
+    },
+    {
+      "bytes": 4140305,
+      "date": "2026-12-25T17:20:57.458Z",
+      "id": "6b2ea5f97ca636bc1bf0aabf",
+      "isUpload": true,
+      "mimeType": "image/gif",
+      "name": "99c6d05c-957d-4f6a-9363-143e65340d37.gif",
+      "pos": 140737488764928,
+      "url": "https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2ea5f97ca636bc1bf0aabf/download/99c6d05c-957d-4f6a-9363-143e65340d37.gif"
+    },
+    {
+      "bytes": 739077,
+      "date": "2026-12-25T17:24:02.229Z",
+      "id": "6b2ea6b22e6d8280b9afa833",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488781312,
+      "url": "https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2ea6b22e6d8280b9afa833/download/image.png"
+    },
+    {
+      "bytes": 2883160,
+      "date": "2026-12-25T17:25:52.381Z",
+      "id": "6b2ea72030ff3ce0960741fd",
+      "isUpload": true,
+      "mimeType": "image/gif",
+      "name": "920ec2e5f6dd055a9a3f62bc9dc1b0d4.gif",
+      "pos": 140737488797696,
+      "url": "https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2ea72030ff3ce0960741fd/download/920ec2e5f6dd055a9a3f62bc9dc1b0d4.gif"
+    },
+    {
+      "bytes": 7097161,
+      "date": "2026-12-25T17:29:31.487Z",
+      "id": "6b2ea7fba98025916aa58f5e",
+      "isUpload": true,
+      "mimeType": "image/gif",
+      "name": "7af5da8cdfa60b182bb2387c6cd76eb9.gif",
+      "pos": 140737488814080,
+      "url": "https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2ea7fba98025916aa58f5e/download/7af5da8cdfa60b182bb2387c6cd76eb9.gif"
+    },
+    {
+      "bytes": 8300197,
+      "date": "2026-12-25T17:30:03.707Z",
+      "id": "6b2ea81b933bbe3994a926cb",
+      "isUpload": true,
+      "mimeType": "image/gif",
+      "name": "5747ce973c919f365da5004a25ac416d.gif",
+      "pos": 140737488830464,
+      "url": "https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2ea81b933bbe3994a926cb/download/5747ce973c919f365da5004a25ac416d.gif"
+    },
+    {
+      "bytes": 5791496,
+      "date": "2026-12-25T17:33:45.210Z",
+      "id": "6b2ea8f9b7efcf591c70e617",
+      "isUpload": true,
+      "mimeType": "image/gif",
+      "name": "42a03b56f263b6eb5b6df0f7d1e63111.gif",
+      "pos": 140737488846848,
+      "url": "https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2ea8f9b7efcf591c70e617/download/42a03b56f263b6eb5b6df0f7d1e63111.gif"
+    },
+    {
+      "bytes": 5009779,
+      "date": "2026-12-25T17:39:38.817Z",
+      "id": "6b2eaa5a5fa76ebed110bce5",
+      "isUpload": true,
+      "mimeType": "image/gif",
+      "name": "d4f827f0-ffc6-4f65-8943-f04d740ed4c2.gif",
+      "pos": 140737488863232,
+      "url": "https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2eaa5a5fa76ebed110bce5/download/d4f827f0-ffc6-4f65-8943-f04d740ed4c2.gif"
+    },
+    {
+      "bytes": 4585599,
+      "date": "2026-12-25T17:40:30.355Z",
+      "id": "6b2eaa8e3093d8e515151107",
+      "isUpload": true,
+      "mimeType": "image/gif",
+      "name": "fb0677c8ad95887040a8a6b46603dd71.gif",
+      "pos": 140737488879616,
+      "url": "https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2eaa8e3093d8e515151107/download/fb0677c8ad95887040a8a6b46603dd71.gif"
+    },
+    {
+      "bytes": 6942336,
+      "date": "2026-12-25T17:40:56.227Z",
+      "id": "6b2eaaa882828cb025fff6a5",
+      "isUpload": true,
+      "mimeType": "image/gif",
+      "name": "369330c5d600beb460beb8694b4c9ee6.gif",
+      "pos": 140737488896000,
+      "url": "https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2eaaa882828cb025fff6a5/download/369330c5d600beb460beb8694b4c9ee6.gif"
+    },
+    {
+      "bytes": 6725169,
+      "date": "2026-12-25T17:42:47.681Z",
+      "id": "6b2eab171613d86d593f8ecd",
+      "isUpload": true,
+      "mimeType": "image/gif",
+      "name": "17812e77bd4f79d283ab00e93b3d41cb.gif",
+      "pos": 140737488912384,
+      "url": "https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2eab171613d86d593f8ecd/download/17812e77bd4f79d283ab00e93b3d41cb.gif"
+    },
+    {
+      "bytes": 1606524,
+      "date": "2026-12-25T17:44:25.940Z",
+      "id": "6b2eab79612ea95fd949f32b",
+      "isUpload": true,
+      "mimeType": "image/gif",
+      "name": "4c21b4da-2290-4a10-b0cd-f4edfea27cfd.gif",
+      "pos": 140737488928768,
+      "url": "https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2eab79612ea95fd949f32b/download/4c21b4da-2290-4a10-b0cd-f4edfea27cfd.gif"
+    },
+    {
+      "bytes": 6301441,
+      "date": "2026-12-25T17:55:05.611Z",
+      "id": "6b2eadf9a8f2f4ae18d14e58",
+      "isUpload": true,
+      "mimeType": "image/gif",
+      "name": "4023f2e7893a96a592dbd8660394f4a4.gif",
+      "pos": 140737488945152,
+      "url": "https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2eadf9a8f2f4ae18d14e58/download/4023f2e7893a96a592dbd8660394f4a4.gif"
+    },
+    {
+      "bytes": 6956616,
+      "date": "2026-12-25T17:58:34.465Z",
+      "id": "6b2eaecaf1299cf9b8a2108a",
+      "isUpload": true,
+      "mimeType": "image/gif",
+      "name": "097b6d8e-4575-488b-a56e-1e05d8db8fcb.gif",
+      "pos": 140737488961536,
+      "url": "https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2eaecaf1299cf9b8a2108a/download/097b6d8e-4575-488b-a56e-1e05d8db8fcb.gif"
+    },
+    {
+      "bytes": 8902942,
+      "date": "2026-12-25T17:59:02.857Z",
+      "id": "6b2eaee6aeaefad4ad7ed880",
+      "isUpload": true,
+      "mimeType": "image/gif",
+      "name": "d3b6dec5-a6cb-4304-98b6-07c8d5f5e5eb.gif",
+      "pos": 140737488977920,
+      "url": "https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2eaee6aeaefad4ad7ed880/download/d3b6dec5-a6cb-4304-98b6-07c8d5f5e5eb.gif"
+    },
+    {
+      "bytes": 458209,
+      "date": "2026-12-25T18:12:39.719Z",
+      "id": "6b2eb217a552fcbdd28123fb",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488994304,
+      "url": "https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2eb217a552fcbdd28123fb/download/image.png"
+    },
+    {
+      "bytes": 502951,
+      "date": "2026-12-25T18:12:58.468Z",
+      "id": "6b2eb22af019d7e94e4b5a70",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737489010688,
+      "url": "https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2eb22af019d7e94e4b5a70/download/image.png"
+    },
+    {
+      "bytes": 451728,
+      "date": "2026-12-25T18:13:37.294Z",
+      "id": "6b2eb25155cc844825b0b4df",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737489027072,
+      "url": "https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2eb25155cc844825b0b4df/download/image.png"
+    },
+    {
+      "bytes": 640768,
+      "date": "2026-12-25T18:14:19.681Z",
+      "id": "6b2eb27bb47911b0eb3aa77d",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737489043456,
+      "url": "https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2eb27bb47911b0eb3aa77d/download/image.png"
+    },
+    {
+      "bytes": 248269,
+      "date": "2026-12-25T18:56:40.863Z",
+      "id": "6b2ebc688d33a30c82d14a99",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737489059840,
+      "url": "https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2ebc688d33a30c82d14a99/download/image.png"
     }
   ],
   "card": {
     "closed": false,
-    "dateLastActivity": "2026-12-14T16:06:30.209Z",
-    "desc": "",
+    "dateLastActivity": "2026-12-25T19:00:56.649Z",
+    "desc": "## Lore:\n\n## “Movere crus.”\n\n**Tusk is the Stand of Johnny Joestar. In its first act, it gives Johnny the ability to spin his nails and fire them like bullets. The nails grow back soon after he shoots them.**\n\n### **To evolve Tusk past Act 1:** [https://trello.com/c/qWAkMJg7/499-gyro-zeppeli](https://trello.com/c/qWAkMJg7/499-gyro-zeppeli \"smartCard-inline\")\n\n---\n\n![image.webp](https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2e8d94e27106561f7198d6/previews/6b2e8d96e27106561f7198f7/download/image.webp)\n\n### **Pose(s):**\n\n![image.webp](https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2eb217a552fcbdd28123fb/previews/6b2eb218a552fcbdd28125b1/download/image.webp)\n\n![image.webp](https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2eb22af019d7e94e4b5a70/previews/6b2eb22af019d7e94e4b5c8c/download/image.webp)\n\n![image.webp](https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2eb25155cc844825b0b4df/previews/6b2eb25255cc844825b0b6ae/download/image.webp)\n\n![image.webp](https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2eb27bb47911b0eb3aa77d/previews/6b2eb27cb47911b0eb3aa96a/download/image.webp)\n\n---\n\n### **Wheelchair**\n\nYou start each life unable to walk. Until you recover, you only jump low and can’t crouch/swim. Find the wheelchair in your inventory, and while you can’t use skills on the wheelchair, you can on horseback.\n\nTo walk again, have a Stand that heals injuries restore half your max HP in one life; or filling your blood bar to 100+ as a vampire.\n\nAfter you recover, each unblocked gunshot that damages you has a 5% chance to bring back Paraplegia. A shotgun blast counts once. You’ll need to heal again, but you can still walk while the Act 4 timer is running.\n\n![image.webp](https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2e8eee4dddee891aa356a1/previews/6b2e8eef4dddee891aa356c2/download/image.webp)\n\n### **Fingernails**\n\nCheck the bar under Nail Shot to see how many nails are left. After 1.9s without spending a nail, you get one back. The rest grow back every 1.3 seconds. Changing Acts do not reset the timer.\n\n![00f0369cd493d6805939adc291c1b065.gif](https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2e90155bb4afb44c109985/previews/6b2e901b5bb4afb44c109bd2/download/00f0369cd493d6805939adc291c1b065.gif)\n\n### **Act Change**\n\nSwitch between the four acts of Tusk. Each act past Act 1 requires a quest to be completed, to be used in main-game.\n\n![image.webp](https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2ebc688d33a30c82d14a99/previews/6b2ebc698d33a30c82d14d2e/download/image.webp)\n\n## **Moveset:**\n\n### **Nail Shot**\n\nIn Act 1, raise your arm and fire spinning nails with your light attack. Tap again to lower it. Hold the skill/your light attack to shoot up to five nails in a spread. The longer you hold, the more nails you fire.\n\n![5ed6dd42f0e582742cf54669d1bf0611.gif](https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2e9536e38230a884d2d11f/previews/6b2e9545e38230a884d2df41/download/5ed6dd42f0e582742cf54669d1bf0611.gif)\n\n###### Tapping\n\n![cb95639258cac50873eae70093f05369.gif](https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2e95649bf111a285ee930a/previews/6b2e95729bf111a285ee9ea6/download/cb95639258cac50873eae70093f05369.gif)\n\n###### Holding\n\n### **Nail Shot** (Act 2 & 3)\n\nIn Act 2 (or 3), raise your arm and fire spinning nails with your light attack. Hold the skill/your light attack for up to 10s to charge the Golden Rectangle. The longer you charge, the harder it hits. It goes through block and keeps flying through walls it breaks. You can shoot again after 5 seconds. Nails mark for 4s\n\n![90765d463cf2b619481cd3ef73dc5d0e.gif](https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2e9664996419c83aedb88a/previews/6b2e966f996419c83aedc2b2/download/90765d463cf2b619481cd3ef73dc5d0e.gif)\n\nFrom here on out, nail shots that hit surfaces will turn into wormholes. They slide along whatever they’re on and last up to 5 seconds, hitting three times. Blocking stops the stun but these wormholes' damage bypass block.\nWormholes chase marked enemies first.\nWormholes swallow lose objects, and has a special execution.\n\n![8b0701a71c4d86720354f43d5908de50.gif](https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2e972f868942e8513b8b03/previews/6b2e9741868942e8513b9e59/download/8b0701a71c4d86720354f43d5908de50.gif)\n\n### **Nail Sever**\n\nExpend one nail on a heavy slash that breaks block. You gain superarmor throughout the swing, while the strike launches away, inflicts bleed, and may break a leg.\n\n![8f7d21e24a990a6ff46c4fa04e9bd497.gif](https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2e9b1b418360159efa8bfc/previews/6b2e9b29418360159efa9d00/download/8f7d21e24a990a6ff46c4fa04e9bd497.gif)\n\n### **Nail Slicers (Act 2)**\n\nSlash eight times in front of you, even with no nails left. The last hit marks your opponent for four seconds.\n\n![3b8bd067f19490d871760579a293fd1f.gif](https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2e9b3a40118c48747c1c72/previews/6b2e9b4140118c48747c2812/download/3b8bd067f19490d871760579a293fd1f.gif)\n\n### **Wormhole Ambush (Act 3)**\n\nOpen a wormhole underfoot and emerge where you aim. Hold to preview the exit. One enemy caught at the entrance travels with you, taking heavy damage with 5s of bleed and a 5% chance to lose a limb; this costs 1 nail.\n\n![b7ab23562fa36dcb76af8888d23884ec.gif](https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2e9b6adda86f1a22c8c20a/previews/6b2e9b7bdda86f1a22c8de9f/download/b7ab23562fa36dcb76af8888d23884ec.gif)\n\n###### Teleport\n\n![1d0320c2fc7e287a9ad3e1f7e91b8e1d.gif](https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2e9bc1b805f5fbfe1a8cb9/previews/6b2e9bd1b805f5fbfe1a9a8c/download/1d0320c2fc7e287a9ad3e1f7e91b8e1d.gif)\n\n###### Hitting another entity\n\n### **Nail Ripple**\n\nDrive your hand into the ground and send three ripples slashing out in a fan. They go through block (can be perfect blocked) and inflict 3s of bleed while knocking enemies into the air. The ripples travel up to 40 studs, and cost no nails to initiate.\n\n![ec6e4875825663f788326314546b6067.gif](https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2e9c004f7784a3fd4d70ce/previews/6b2e9c114f7784a3fd4d7f52/download/ec6e4875825663f788326314546b6067.gif)\n\n### **Nail Barrage (Act 2)**\n\nTap to fire all remaining nails rapidly. Opponents can block the shots, and no wormholes are made.\n\n![fa040bd2a0bb22b1d37057c0ba0ff92b.gif](https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2e9c3fe939e2da3652df50/previews/6b2e9c4de939e2da3652ecf1/download/fa040bd2a0bb22b1d37057c0ba0ff92b.gif)\n\n### **Wormhole Arm (Act 3)**\n\nShoot the ground or wall to send your arm through a wormhole for up to 6 seconds. Use Nail Shot or a light attack to fire from the arm, and you can shoot your own body to come out where the arm is or tap again to recall it.\n\nA direct hit punches the enemy three times, but enemies can hit the arm back to hurt you and force it back. You require a nail to open the hole, but only shots from the arm spends nail.\n\n![5a03d3a3d55e62bb8620ce8c94be0034.gif](https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2e9d89f98ad7fb1c5a0d29/previews/6b2e9d9af98ad7fb1c5a1d01/download/5a03d3a3d55e62bb8620ce8c94be0034.gif)\n\n###### Shooting at ground\n\n![8e1364da92c45acf6d72746fe264b236.gif](https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2e9dc2ef53f238c392e857/previews/6b2e9dd8ef53f238c3930363/download/8e1364da92c45acf6d72746fe264b236.gif)\n\n###### Shooting self\n\n![54f202b76d0c701c4c573531bb9d5795.gif](https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2e9d661441b0cec1e87657/previews/6b2e9d761441b0cec1e87ff5/download/54f202b76d0c701c4c573531bb9d5795.gif)\n\n###### Shooting enemy directly\n\n### **Nail Glide (Acts 1 & 2)**\n\nGlide across the ground in the direction you’re moving, requiring at least one nail. You can fire Nail Shot as you glide, you can cross over wormholes to boost your own speed.\n\n![486ec933bb15c5043ed2deebff1e61d5.gif](https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2e9e6b9a3af94e498b08d0/previews/6b2e9e7e9a3af94e498b1af6/download/486ec933bb15c5043ed2deebff1e61d5.gif)\n\n### **Wormhole Travel (Act 3)**\n\nWhile on the ground, spend one nail to sink into a wormhole. Move freely for up to 5 seconds, safe from attacks; you can push onto a wall to climb it. Enemies standing on the hole are whirled around and cut. You can climb up to 60 studs, and can pull in loose objects and dead bodies.\n\n![398398ad-aee8-4c9b-af4e-f718ee80d9f2.gif](https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2e9efb57fc0f5a7cf3ad17/previews/6b2e9f0c57fc0f5a7cf3c56c/download/398398ad-aee8-4c9b-af4e-f718ee80d9f2.gif)\n\n###### Climbing up walls\n\n![d88efc2707bca243360c90cb9b521ea6.gif](https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2e9f226ca2bdf7ce36a018/previews/6b2e9f356ca2bdf7ce36b286/download/d88efc2707bca243360c90cb9b521ea6.gif)\n\n###### Damaging players\n\n### **Act 4**\n\nHave your horse reach maximum momentum, indicated by golden rectangles, and have Act 3 equipped; from there, you can unleash Act 4 presuming you completed the quests prior.\n\nFor 60 seconds you can walk with any Act and switch back to Act 4 without any limits. If you’re still in Act 4 when the timer runs dry, you’ll return to Act 3. Act 4 ignores damage resistance.\n\nWhile in Act 4, you can pilot Tusk to move within timestop for 2 seconds—increasing to 3 seconds at 301 Ability. A hit on your body stops it early.\n\n![2eec18ce-fd55-476b-a87c-6998ac3bb824.gif](https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2ea226ba7268e460ad4790/previews/6b2ea232ba7268e460ad5c9c/download/2eec18ce-fd55-476b-a87c-6998ac3bb824.gif)\n\n###### Awakening Tusk: Act 4\n\n![5747ce973c919f365da5004a25ac416d.gif](https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2ea81b933bbe3994a926cb/previews/6b2ea835933bbe3994a95a00/download/5747ce973c919f365da5004a25ac416d.gif)\n\n###### Tusk moving in Timestop\n\n### **Nail Shot (Act 4)**\n\nRaise your arm, firing Golden Rectangle nails without charging by simply tapping light attack. Each nail deals 15 base damage, travels 35% faster, and goes through block. If you’re piloting Tusk, it fires one from its own hand with each tap.\n\n![fb0677c8ad95887040a8a6b46603dd71.gif](https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2eaa8e3093d8e515151107/previews/6b2eaa993093d8e515152c19/download/fb0677c8ad95887040a8a6b46603dd71.gif)\n\n### **ORA Barrage**\n\nSend Tusk at an enemy you aim at within 60 studs, as it beats them with a barrage and ends with an uppercut which launches them. You can move and fight once set off. A guard held toward Tusk stops it, and if you’re piloting, it punches whoever is in front of the Stand.\n\n![d4f827f0-ffc6-4f65-8943-f04d740ed4c2.gif](https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2eaa5a5fa76ebed110bce5/previews/6b2eaa715fa76ebed110dd04/download/d4f827f0-ffc6-4f65-8943-f04d740ed4c2.gif)\n\n### **Dimension Breaker**\n\nTusk drops into a wormhole and comes behind an enemy within 35 studs, spinning right through the enemy and leaves them spinning for 2.5s. Running won’t shake him off, but an enemy who turns around cuts that stun into 1.25s with a block or stop him with a perfect block. Tusk tears right through Love Train, ending it, and ignores counters, dodges, and Fixation. By piloting, Tusk grabs right in front of itself.\n\nHit King Crimson’s double to end TE and grab the user. Aim at Mr. President’s turtle to eject everyone within. Aim at an open Ghost Room door to grab someone inside.\n\n![17812e77bd4f79d283ab00e93b3d41cb.gif](https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2eab171613d86d593f8ecd/previews/6b2eab2c1613d86d593fa319/download/17812e77bd4f79d283ab00e93b3d41cb.gif)\n\n### **Infinite Spin**\n\nTusk winds up for a grab, and if catching someone, spins right through them and inflicts the _INFINITE SPIN_ for 30 seconds. It takes more health the longer it turns and finishes anyone below 8% HP. Cleansing won’t stop it, but Spin Rejuvenation winds it back by 10s. It goes through block but can be perfect blocked. While piloting, Tusk grabs from where it is.\n\n![369330c5d600beb460beb8694b4c9ee6.gif](https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2eaaa882828cb025fff6a5/previews/6b2eaab982828cb0250032e2/download/369330c5d600beb460beb8694b4c9ee6.gif)\n\n###### Inflicting the debuff\n\n![4c21b4da-2290-4a10-b0cd-f4edfea27cfd.gif](https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2eab79612ea95fd949f32b/previews/6b2eab85612ea95fd949ff58/download/4c21b4da-2290-4a10-b0cd-f4edfea27cfd.gif)\n\n###### Infinite Spin execute\n\n---\n\n## **EX Moves**\n\n### **Herbal Tea [2 EX]**\n\nConsume herbal tea, regrowing all five nails and recovering 15 HP over 8 seconds. Your nails grow back twice as fast for 6 seconds. Taking damage equal to 5% max HP ends the healing.\n\n![920ec2e5f6dd055a9a3f62bc9dc1b0d4.gif](https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2ea72030ff3ce0960741fd/previews/6b2ea72b30ff3ce096075695/download/920ec2e5f6dd055a9a3f62bc9dc1b0d4.gif)\n\n### **Slow Dancer [1 EX]**\n\nWhistle for Slow Dancer, your horse. If you’re close when the horse arrives, you climb on automatically; otherwise, you can get next to the horse and ride it manually. Press this again to send your horse away.\n\n![99c6d05c-957d-4f6a-9363-143e65340d37.gif](https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2ea5f97ca636bc1bf0aabf/previews/6b2ea6107ca636bc1bf0d644/download/99c6d05c-957d-4f6a-9363-143e65340d37.gif)\n\n###### The horse takes on the appearance of your slot 1 SBR horse.\n\n#### **Equine Memory**\n\nOpen the map and pick a spot. Your horse gallops there through the streets by itself. If it can’t get there, it goes as near as it can. This takes up the second EX slot.\n\n![image.webp](https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2ea6b22e6d8280b9afa833/previews/6b2ea6b22e6d8280b9afa9c2/download/image.webp)\n\n### **Nail Fissure [3 EX] (Act 1)**\n\nRaise your hand slowly, then slam it into the ground. One huge ripple tears the floor open for 120 studs in front of you, breaking through block. This throws enemies into the air and inflicts 5 seconds of bleed. The ripple ends at a wall or edge.\n\n![7af5da8cdfa60b182bb2387c6cd76eb9.gif](https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2ea7fba98025916aa58f5e/previews/6b2ea80ca98025916aa5b5ce/download/7af5da8cdfa60b182bb2387c6cd76eb9.gif)\n\n### **Wormhole Bullets [1 EX] (Act 3)**\n\nFire a nail to open a wormhole on the wall/floor beside an enemy. Tap and the second shot tracks the enemy you hit, your mark, or whoever is closest. Hold and release to aim it yourself. You require two nails to use and spend one for each shot. If the first is blocked, the follow-up does not occur.\n\n![42a03b56f263b6eb5b6df0f7d1e63111.gif](https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2ea8f9b7efcf591c70e617/previews/6b2ea908b7efcf591c710506/download/42a03b56f263b6eb5b6df0f7d1e63111.gif)\n\n### **Wormhole Ambush [1 EX] (Act 4)**\n\nSame as Act 3’s ambush, just costs EX.\n\n![4023f2e7893a96a592dbd8660394f4a4.gif](https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2eadf9a8f2f4ae18d14e58/previews/6b2eae05a8f2f4ae18d15db1/download/4023f2e7893a96a592dbd8660394f4a4.gif)\n\n### **Nail of Destiny [4 EX] (Act 4)**\n\nHold to rise and aim. Release before ACT 4 ends to fire a golden nail that drills through breakable walls/props. On hit, Tusk flies out and beats your opponent through the air and smashes them into the ground. You can rise up to 15 studs and only have i-frames at the beginning of the move. The nail travels up to 100 studs and ignores blocks entirely.\n\n![097b6d8e-4575-488b-a56e-1e05d8db8fcb.gif](https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2eaecaf1299cf9b8a2108a/previews/6b2eaee0f1299cf9b8a22b47/download/097b6d8e-4575-488b-a56e-1e05d8db8fcb.gif)\n\n###### Rising startup\n\n![d3b6dec5-a6cb-4304-98b6-07c8d5f5e5eb.gif](https://trello.com/1/cards/6b2013936492a4dcfd7a5d10/attachments/6b2eaee6aeaefad4ad7ed880/previews/6b2eaef6aeaefad4ad7eeae3/download/d3b6dec5-a6cb-4304-98b6-07c8d5f5e5eb.gif)\n\n###### Continued beatdown",
     "id": "6b2013936492a4dcfd7a5d10",
     "idBoard": "6af25325efcf475a0337cd60",
     "idChecklists": [],
-    "idList": "6af25325efcf475a0337cd46",
+    "idList": "6af25325efcf475a0337cd3f",
     "labels": [
       {
         "color": "black_dark",
@@ -37,10 +437,19 @@
         "name": "Part 7",
         "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d80f",
         "uses": 14
+      },
+      {
+        "color": "red",
+        "id": "6af25326efcf475a0337d7fc",
+        "idBoard": "6af25325efcf475a0337cd60",
+        "idOrganization": "6af251bf1cc1611c25bfbeb4",
+        "name": "PHYSICAL",
+        "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d7fc",
+        "uses": 45
       }
     ],
     "name": "Tusk",
-    "pos": 140737488195776,
+    "pos": 140737488388096,
     "shortLink": "QMTi2YGG",
     "shortUrl": "https://trello.com/c/QMTi2YGG",
     "url": "https://trello.com/c/QMTi2YGG/480-tusk"
@@ -49,8 +458,8 @@
   "comments": [],
   "list": {
     "closed": false,
-    "id": "6af25325efcf475a0337cd46",
-    "name": "Unfinished / In Testing / Reworking",
-    "pos": 29696
+    "id": "6af25325efcf475a0337cd3f",
+    "name": "Stands (Arrow)",
+    "pos": 16384
   }
 }
