@@ -1,0 +1,26 @@
+{
+  "attachments": [],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-25T07:12:50.018Z",
+    "desc": "",
+    "id": "6b2e17516616fc4d25850d10",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6b089f95c85a7b838db709bd",
+    "labels": [],
+    "name": "Santa's Mayhem (Christmas Event)",
+    "pos": 140737488338944,
+    "shortLink": "0rSoIF6S",
+    "shortUrl": "https://trello.com/c/0rSoIF6S",
+    "url": "https://trello.com/c/0rSoIF6S/494-santas-mayhem-christmas-event"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6b089f95c85a7b838db709bd",
+    "name": "Seasonal Events",
+    "pos": 9024
+  }
+}

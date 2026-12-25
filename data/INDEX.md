@@ -37,9 +37,11 @@ Read original cards and later patch notes; archived cards may be obsolete.
 ## Codes
 
 - Active Codes | data/cards/6af25326efcf475a0337d6ae.md | https://trello.com/c/eAsaM8Jm
+- ITSCHRISTMAS (5 Bizarre Arrows, 5000 Dalas) | data/cards/6b2e166c35f880ba26cb1c9d.md | https://trello.com/c/JXs5elVM
+- STEELBLOCKRUN (1 Corpse Part, 50 SBR Bucks) | data/cards/6b2e1698344699ec5c751e69.md | https://trello.com/c/GHKkdtJF
+- Expired Codes | data/cards/6af741a4f333c5f0035a3386.md | https://trello.com/c/vh0pUe3m
 - WEATHERREPORT (2 Bizarre Arrows, 30 minutes of 2x EXP) | data/cards/6b149efc87b49a315cb9715b.md | https://trello.com/c/W0gLAzFs
 - 300KLIKESWOW (4 Lucky Arrows, 2500 Dalas, 30 Minutes of 2x Dalas) | data/cards/6b149f3089261ad8a8ecd628.md | https://trello.com/c/x97VnsIn
-- Expired Codes | data/cards/6af741a4f333c5f0035a3386.md | https://trello.com/c/vh0pUe3m
 - IMSORRYBANDITS (1 Bizarre Arrow) | data/cards/6b0cab5bea889bc8106f90f3.md | https://trello.com/c/ugZwmDTH
 - COOLPATCHBRO (10 Mysterious Arrows) | data/cards/6b0cab0b22320d71bc572782.md | https://trello.com/c/OZGcSJzi
 - 300KMEMBERS! (1 Bizarre Arrow, 1 Lucky Arrow, 3000 Dalas, 30 minutes of 2x Dalas, 30 minutes of 2x EXP) | data/cards/6b0cab420819e2b0e4f74170.md | https://trello.com/c/1anub6qS
@@ -59,6 +61,7 @@ Read original cards and later patch notes; archived cards may be obsolete.
 
 ## Seasonal Events
 
+- Santa's Mayhem (Christmas Event) | data/cards/6b2e17516616fc4d25850d10.md | https://trello.com/c/0rSoIF6S
 - Turkey Tendency (Thanksgiving) | data/cards/6b089fe0f4661f5c0402af11.md | https://trello.com/c/fB0eYZK6
 - Turkey Overdrive (World Event) | data/cards/6b08a0420715d532e072477a.md | https://trello.com/c/VboT8MiH
 - Normal Turkey | data/cards/6b089ffd3dffb030953e8297.md | https://trello.com/c/dLkm3AxA
@@ -222,7 +225,7 @@ Read original cards and later patch notes; archived cards may be obsolete.
 
 ## Updates/Changelogs
 
-- 12/24/26 (SBR UPD) | data/cards/6b2e0b9d73b2249d09788ae8.md | https://trello.com/c/xuJzlBuM
+- 12/24/26 (SBR UPDATE) | data/cards/6b2e0b9d73b2249d09788ae8.md | https://trello.com/c/xuJzlBuM
 - 06/12/2026 (UPDATE 2) | data/cards/6b149eaa9a7688f2148ec8af.md | https://trello.com/c/JaQ80dB3
 - 29/11/2026 (UPDATE 1.5) | data/cards/6b0c9f39431eb0189277882b.md | https://trello.com/c/daEPHDwW
 - 26/11/2026 (Thanksgiving Update) | data/cards/6b089f891d5ff03928e4a3f0.md | https://trello.com/c/Blv2uX9N
@@ -288,6 +291,7 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - The MATTEKUDASAI | data/cards/6af25326efcf475a0337d5d0.md | https://trello.com/c/StpHLbyc
 - Hermit Purple | data/cards/6af25325efcf475a0337cdd2.md | https://trello.com/c/tBcHYdKL
 - Epic | data/cards/6af25325efcf475a0337cde7.md | https://trello.com/c/YvSKFeF8
+- 20th Century Boy | data/cards/6b28316e53d197113b11a750.md | https://trello.com/c/ZnfHCpy1
 - Six Pistols | data/cards/6b0af6a3b592056d7d54f277.md | https://trello.com/c/Enz21Smp
 - Mr. President | data/cards/6af25325efcf475a0337cdba.md | https://trello.com/c/cr0tMeyH
 - Cheap Trick | data/cards/6b02f4f746773929d351c88d.md | https://trello.com/c/rsfJCMQr
@@ -316,6 +320,7 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - Silver Chariot | data/cards/6af25325efcf475a0337cd99.md | https://trello.com/c/agJX3yGY
 - Strength | data/cards/6af25325efcf475a0337cdcc.md | https://trello.com/c/BU3CoI2S
 - Mythical | data/cards/6af25325efcf475a0337cded.md | https://trello.com/c/OPvp7tBE
+- Scary Monsters: Super Creeps | data/cards/6b2df943251918b8bf7e734a.md | https://trello.com/c/x3u2uTSg
 - White Album | data/cards/6b0ca12e22841e0e812a4e6f.md | https://trello.com/c/89pPIbQl
 - The Hand | data/cards/6af77ccc6ab12a7a58a10c9a.md | https://trello.com/c/tHowaNlV
 - Mandom | data/cards/6af25325efcf475a0337cdc9.md | https://trello.com/c/55WCbJyU
@@ -618,7 +623,6 @@ Read original cards and later patch notes; archived cards may be obsolete.
 
 - Civil War | data/cards/6b2cf1b672f17a22fac33345.md | https://trello.com/c/tTMNSoNO
 - Scary Monsters | data/cards/6b2b8f6bd425273d77f060ad.md | https://trello.com/c/XSWDhBD8
-- 20th Century Boy | data/cards/6b28316e53d197113b11a750.md | https://trello.com/c/ZnfHCpy1
 - 200 Balloons Revamp (Maybe) | data/cards/6b28312f6f3aea0480d7f95f.md | https://trello.com/c/ZazuGEAL
 - Mr. President Bankey Moves (archived) | data/cards/6b1340c393b2fefcbb5ab368.md | https://trello.com/c/1oD3T3kf
 - Yellow Temperance Revamp | data/cards/6b28310d664717d7e24bc8e9.md | https://trello.com/c/wMUCXd3t

@@ -9,16 +9,26 @@
       "name": "image_2026-12-20_205034689.png",
       "pos": 140737488355328,
       "url": "https://trello.com/1/cards/6b28316e53d197113b11a750/attachments/6b28318b9eb1f89f863a5580/download/image_2026-12-20_205034689.png"
+    },
+    {
+      "bytes": 179137,
+      "date": "2026-12-25T07:05:07.648Z",
+      "id": "6b2e15a3fbbb36971bfe16ec",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488371712,
+      "url": "https://trello.com/1/cards/6b28316e53d197113b11a750/attachments/6b2e15a3fbbb36971bfe16ec/download/image.png"
     }
   ],
   "card": {
     "closed": false,
-    "dateLastActivity": "2026-12-20T19:50:48.745Z",
-    "desc": "",
+    "dateLastActivity": "2026-12-25T07:06:43.973Z",
+    "desc": "## LORE\n\n#### “Once I decide to settle a grudge, I make sure it’s settled.”\n\n”The Stand of Magent Magent, an assassin working for President Funny Valentine. When Magent kneels and plants his hands on the ground, his suit diverts the force of attacks into the earth or air. He once lit a belt of dynamite under his own coat, counting on 20th Century Boy to protect him from the blast.”\n\n---\n\n## POSE\n\n![image.webp](https://trello.com/1/cards/6b28316e53d197113b11a750/attachments/6b2e15a3fbbb36971bfe16ec/previews/6b2e15a4fbbb36971bfe17a5/download/image.webp)\n\n---\n\n## Hit Me!\n\n#### “Kneel and take no damage from hits without spending EX. Use again to stand. Absorbed hits give EX. Rapid hits like a barrage keep you down longer, except in Knockback. Catch a direct hit as you kneel to counter it. Light attack finishers and guard breaks shorten it.”\n\n---\n\n## Dynamite\n\n#### “Throw a bundle that explodes four seconds after landing. Hold to scatter three with bigger blasts and five-second fuses. Shoot a bundle with Quickdraw or Too Reliable to set it off early. Your own blasts can send you flying.”\n\n## Hold Variant [SCATTER]\n\n####  “Each blast deals 12 to 24 damage, scaling 80% with Ability and 20% with Strength.\n\nA quick throw has a 10-stud blast radius. Hold for 0.16 seconds to scatter bundles in a loose triangle., each with a 15-stud radius. Each fuse starts when the bundle lands or sticks to a flat wall. Every blast can damage breakable terrain. Only your own shots can set off your bundles.”\n\n---\n\n## Quickdraw\n\n#### “Draw your pistol and fire once, pushing the target back. The shot tracks your dynamite in the air, on the ground or on a wall.\n\nDeals 8 top 16 damage, scaling 80% with Strength and 20% with Ability.\n\nAim at a bundle just behind an enemy to shoot through them and blast them toward you. You can aim throughout the draw. After Scatter, Quickdraw picks the visible bundle closest to your crosshair when you fire. Aim away from all three to fire normally.”\n\n---\n\n## Too Reliable\n\n#### “Draw a double-barrel shotgun while standing. Fire one shell at a time to push enemies back. Firing both together knocks them down and launches you backward. Both shots cause bleeding and hit harder up close. Turn to aim left or right and use your cursor to aim up or down. Crouch or use the skill again to put it away.\n\nOne shell deals 7 to 12 damage. Both deal 14 to 24. Shots deal 35% more damage within 9 studs. Damage scales 80% with Strength and 20% with Ability.\n\nTap M1 twice to fire both shells in succession. Up close, press M1 again to follow with a punch. Use R or M2 to fire both barrels at once. The farther down you aim, the higher the recoil launches you. Either shot can set off your dynamite. You put the gun away after 8 seconds.”\n\n---\n\n## Change Stance\n\n#### “Switch between Neutral,. the only stance that stores force, Ground and Knockback, even while kneeling.”\n\n---\n\n# EX Moves\n\nAbsolute Defense\n\n#### “Stay kneeling while you have EX. EX only drains in combat, never underwater. In ranked it always drains. Use again to stand. Catch a direct hit as you kneel to counter it. Absorbed hits give EX. Light attack finishers and guard breaks cost a quarter bar.\n\nVariation: [TOGGLE]\n\nWith full EX, Ability raises the time you can defend from 16 to 24 seconds before hits.”\n\n\n---\n\n## Force Release (Costs 1 EX)\n\n#### “While defending, spend all your stored Force to send out a shockwave. In Neutral, absorb enemy hits or your own dynamite blasts to build Force.\n\nStored Force raises damage from 8 to 30 and reach from 10 to 22 studs.\n\nOn the ground, the shockwave can leave a shallow crater and break nearby walls and props. You can also release it while someone carries you or after they throw you, even before you land.”\n\n---\n\n## Nothing to Lose (Costs 3 EX)\n\n#### “Light a belt of dynamite. Kneel within two seconds or take a quarter of the blast and get launched upward. Neutral hits hardest, Ground reaches farther and Knockback sends enemies flying.\n\nThe blast deals 25 to 45 damage in Neutral, scaling with Ability.\n\nThe blast reaches 20 studs in Neutral, 32 in Ground and 24 in Knockback. It can tear through tall walls and break props overhead. If the belt uses your last 3 EX bars, time Hit Me! just before the blast.”",
     "id": "6b28316e53d197113b11a750",
     "idBoard": "6af25325efcf475a0337cd60",
     "idChecklists": [],
-    "idList": "6af25325efcf475a0337cd46",
+    "idList": "6af25325efcf475a0337cd3f",
     "labels": [
       {
         "color": "lime",
@@ -27,11 +37,11 @@
         "idOrganization": "6af251bf1cc1611c25bfbeb4",
         "name": "Part 7",
         "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d80f",
-        "uses": 13
+        "uses": 14
       }
     ],
     "name": "20th Century Boy",
-    "pos": 140737488122048,
+    "pos": 140737488347240,
     "shortLink": "ZnfHCpy1",
     "shortUrl": "https://trello.com/c/ZnfHCpy1",
     "url": "https://trello.com/c/ZnfHCpy1/486-20th-century-boy"
@@ -40,8 +50,8 @@
   "comments": [],
   "list": {
     "closed": false,
-    "id": "6af25325efcf475a0337cd46",
-    "name": "Unfinished / In Testing / Reworking",
-    "pos": 29696
+    "id": "6af25325efcf475a0337cd3f",
+    "name": "Stands (Arrow)",
+    "pos": 16384
   }
 }

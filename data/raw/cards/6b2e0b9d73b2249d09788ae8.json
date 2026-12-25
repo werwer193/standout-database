@@ -13,18 +13,18 @@
   ],
   "card": {
     "closed": false,
-    "dateLastActivity": "2026-12-25T06:24:59.680Z",
+    "dateLastActivity": "2026-12-25T09:32:39.355Z",
     "desc": "## ADDED STEEL BLOCK RUN MODE!\n\nAccess via main menu, requires storyline completion\nLOTS OF NEW CONTENT IN THERE!! GO HAVE FUN\n\n## NEW STANDS\n\nTusk (Acts are quest locked)\nD4C (Love Train is quest locked)\n20th Century Boy\nCivil War\nScary Monsters: Prime\nScary Monsters: Super Creeps (Opal)\nYellow Temperance reworked\n\n## NEW SUB ABILITY\n\nSpin\n\n## CHRISTMAS EVENT!\n\nGain snowblocks be participating in world events, bosses, AND MORE!\nTrade them at Santa Hubert for BIG REWARDS!!\nYou can also gift people things at hubert.. send your friends some nice stuff.. or some naughty stuff\n\nGET A PICK ANY BETA STAND CHIP AT SANTA HUBERT ! MERRY CHRISTMAS ! (LIMITED TIME)\n\n## BALANCES/CHANGES\n\n## CRAZY DIAMOND\n\nReduced the scaling on holding down shining kick, base damage stays the same, just charged up damage lowered\nLowered rage M1 damage slightly\n\n## DOLLY DAGGER\n\nM1 damage reduced\nCounter is no longer frame 1\nCounter no longer has 0 endlag\nCounter cooldown now 25 seconds (before it was 15 on miss, 40 on hit, now its 25 even always)\n\n## JONATHAN HAMON\n\nScarlet Overdrive is now perfect blockable\nSunlight Yellow Overdrive now has to wait 0.3 seconds to get its armor, just like stand barrages\n\n## PLUCK\n\nFixed the guard break version of silver metal overdrive having more stun than it has ragdoll duration, allowing it to extend\nLowered base damage slightly on its abilities\n\n## THE HAND\n\nBring to me now costs 2 EX\nWhen bringing a throwable and a person in the same time, the throwable will go towards the person and damage them immediately, instead of going in your hand and making you get punished for holding it\n\n## TWAU\n\nYou can now perfect block barbed wire to remove it from the ground\n\n## IHE\n\nM2 given more endlag\n\n## THE HUSTLE\n\nEndlag increased on the path of violence slightly\nThroat grab damage slightly decreased\n\n## BANKEY\n\nThe M2 now has the shared sound and visual queue of other M2s in the game\nThe dash now reveals you when you use abilities/M2s etc inside of it, similar to the vampire dash logic\n\n## LYIN EYES\n\nYes Or No is no longer blockable, you MUST answer it correctly to counter it now\nIncreased the radius on Yes Or No\nYes Or No hitstun increased\nYou can now reload your gun without putting it back into your belt and taking it out\nIncreased the hitbox size on stress test\n\n## HEAVENS DOOR PRIME\n\nIncreased damage of fire command\nIncreased blindness duration\nIncreased cooldown reveal duration\nAdded universal cooldown for commands, with higher individual cooldowns based on command strength (No more spam healing every 15 seconds)\nManga is no longer 360, you now have to look at who you're using it on\nNerfed pen barrage damage slightly\n\n## MANDOM CHANGES\n\nMandom rewind is now instant (on the 'rewind' skill)\nMandom revolver now shoots faster (updated gun logic)\nTrue Man's World ex cost lowered to 4, can now activate automatically if you have the old 5 EX bars\nRemoved some endlag around ol' reliable and rewinding\nCaesar Hamon and True Mans World work together (kinda bug fix but i put here)\n\nMISC CHANGES\nVampire body steal should now work properly on dead corpses and reduced EX cost by 1\nAdded a bunch of new bundles in the shop\nMysterious Rock no longer craftable, drops from eliminations, daily quests, and bounties\nFixed some 'pilot techs'\nBruford got his sword, no more HUSTLING\n\n# CODES!!!\n\nITSCHRISTMAS\nSTEELBLOCKRUN\n\nINVENTORY CHANGES\nLoadouts added (for accessories/outfits)\nMade 'ON' vanity more obvious\n2 more (1 free 1 paid) stand storage slots at darby",
     "id": "6b2e0b9d73b2249d09788ae8",
     "idBoard": "6af25325efcf475a0337cd60",
     "idChecklists": [],
     "idList": "6af25325efcf475a0337cd45",
     "labels": [],
-    "name": "12/24/26 (SBR UPD)",
+    "name": "12/24/26 (SBR UPDATE)",
     "pos": 140737487667200,
     "shortLink": "xuJzlBuM",
     "shortUrl": "https://trello.com/c/xuJzlBuM",
-    "url": "https://trello.com/c/xuJzlBuM/490-12-24-26-sbr-upd"
+    "url": "https://trello.com/c/xuJzlBuM/490-12-24-26-sbr-update"
   },
   "checklists": [],
   "comments": [],
