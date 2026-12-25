@@ -222,6 +222,7 @@ Read original cards and later patch notes; archived cards may be obsolete.
 
 ## Updates/Changelogs
 
+- 12/24/26 (SBR UPD) | data/cards/6b2e0b9d73b2249d09788ae8.md | https://trello.com/c/xuJzlBuM
 - 06/12/2026 (UPDATE 2) | data/cards/6b149eaa9a7688f2148ec8af.md | https://trello.com/c/JaQ80dB3
 - 29/11/2026 (UPDATE 1.5) | data/cards/6b0c9f39431eb0189277882b.md | https://trello.com/c/daEPHDwW
 - 26/11/2026 (Thanksgiving Update) | data/cards/6b089f891d5ff03928e4a3f0.md | https://trello.com/c/Blv2uX9N
@@ -598,6 +599,8 @@ Read original cards and later patch notes; archived cards may be obsolete.
 ## Sub-Abilities
 
 - How do i remove my Sub-Ability? | data/cards/6af25325efcf475a0337d147.md | https://trello.com/c/Wo5wC7IP
+- --- | data/cards/6b2e11b297c2b9df77829383.md | https://trello.com/c/ID6mnQGI
+- Spin | data/cards/6b2013959c8abbc15f45e555.md | https://trello.com/c/rQwR1udT
 - ---- | data/cards/6af25325efcf475a0337d14a.md | https://trello.com/c/aVWdoJlR
 - Jonathan Hamon | data/cards/6af25326efcf475a0337d318.md | https://trello.com/c/kOBYzrf7
 - Ceasar Hamon | data/cards/6af25326efcf475a0337d1a7.md | https://trello.com/c/Tm4tLAqe
@@ -609,6 +612,7 @@ Read original cards and later patch notes; archived cards may be obsolete.
 
 - Ihe | data/cards/6b1770da5df784adca18c908.md | https://trello.com/c/P8u0LhTS
 - Pluck | data/cards/6b1775fbf112696c21431c72.md | https://trello.com/c/I6CJn24r
+- Candy Cane Hammer | data/cards/6b2e05a1764f90d801200b6c.md | https://trello.com/c/uS6uSziN
 
 ## Unfinished / In Testing / Reworking
 
@@ -620,7 +624,6 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - Yellow Temperance Revamp | data/cards/6b28310d664717d7e24bc8e9.md | https://trello.com/c/wMUCXd3t
 - Metallica | data/cards/6af77ccbba0f54b61330555c.md | https://trello.com/c/116ZRId8
 - Steel Block Run | data/cards/6b12f5167c2f1ce36b30922e.md | https://trello.com/c/TUlNSyZg
-- Spin | data/cards/6b2013959c8abbc15f45e555.md | https://trello.com/c/rQwR1udT
 - Wrecking Ball | data/cards/6b20139a66053a2d0599f030.md | https://trello.com/c/SJ5lzBBc
 - Tusk | data/cards/6b2013936492a4dcfd7a5d10.md | https://trello.com/c/QMTi2YGG
 - D4C | data/cards/6b20139492928127aa5a93f1.md | https://trello.com/c/FKBqTJV6
