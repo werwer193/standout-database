@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 10566,
+      "date": "2026-12-26T18:13:24.442Z",
+      "id": "6b3003c47ad660206f43a40d",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b3003b46a9e8949ee683b0d/attachments/6b3003c47ad660206f43a40d/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-26T18:15:11.466Z",
+    "desc": "# Obtainable from: [https://trello.com/c/0bt8QFbe/501-outfitter](https://trello.com/c/0bt8QFbe/501-outfitter \"smartCard-inline\")\n\n---\n\n### When worn:\n\n### +12 Ability\n\n### +3 Strength\n\n### +5 Health\n\n### +10% Spin damage\n\n### _Full Johnny Joestar Set (Jacket + Pants):_\n\n### +7 Ability\n\n### +10% Projectile damage",
+    "id": "6b3003b46a9e8949ee683b0d",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "Johnny Joestar Jacket",
+    "pos": 140737490616320,
+    "shortLink": "4eO6Iv6J",
+    "shortUrl": "https://trello.com/c/4eO6Iv6J",
+    "url": "https://trello.com/c/4eO6Iv6J/541-johnny-joestar-jacket"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

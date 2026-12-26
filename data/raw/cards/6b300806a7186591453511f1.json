@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 10397,
+      "date": "2026-12-26T18:33:25.002Z",
+      "id": "6b3008755d5ca0caa68091bb",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b300806a7186591453511f1/attachments/6b3008755d5ca0caa68091bb/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-26T18:38:19.947Z",
+    "desc": "# Obtainable from: [https://trello.com/c/0bt8QFbe/501-outfitter](https://trello.com/c/0bt8QFbe/501-outfitter \"smartCard-inline\")\n\n---\n\n### When worn:\n\n### +8 Ability\n\n### +2 Strength\n\n### +6% Gun damage\n\n### +Sheriff Honor: On foot, stagger nearby enemy horses and prevent riding within 15 studs",
+    "id": "6b300806a7186591453511f1",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "Mountain Tim Hat",
+    "pos": 140737490853888,
+    "shortLink": "V8C7AkFx",
+    "shortUrl": "https://trello.com/c/V8C7AkFx",
+    "url": "https://trello.com/c/V8C7AkFx/559-mountain-tim-hat"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

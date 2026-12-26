@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 9967,
+      "date": "2026-12-26T16:54:59.607Z",
+      "id": "6b2ff1634b637ee897fcbf66",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b2ff14d48322873ae736987/attachments/6b2ff1634b637ee897fcbf66/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-26T16:57:55.996Z",
+    "desc": "# Obtainable from: [https://trello.com/c/0bt8QFbe/501-outfitter](https://trello.com/c/0bt8QFbe/501-outfitter \"smartCard-inline\")\n\n---\n\n### When worn:\n\n### +9 Ability\n\n### +5 Health\n\n### _Full Benjamin Boom Boom Set (Jacket + Pants)_:\n\n### _+5% Bloodletter_: Hits have a chance to make enemies bleed",
+    "id": "6b2ff14d48322873ae736987",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "Benjamin Boom Boom Jacket",
+    "pos": 140737490141184,
+    "shortLink": "mdLOPHYK",
+    "shortUrl": "https://trello.com/c/mdLOPHYK",
+    "url": "https://trello.com/c/mdLOPHYK/509-benjamin-boom-boom-jacket"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

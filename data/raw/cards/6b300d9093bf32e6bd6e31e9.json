@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 9350,
+      "date": "2026-12-26T18:56:11.121Z",
+      "id": "6b300dcbc2914215da18021b",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b300d9093bf32e6bd6e31e9/attachments/6b300dcbc2914215da18021b/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-26T18:57:04.721Z",
+    "desc": "# Obtainable from: [https://trello.com/c/0bt8QFbe/501-outfitter](https://trello.com/c/0bt8QFbe/501-outfitter \"smartCard-inline\")\n\n---\n\n### When worn:\n\n### +5 Ability\n\n### +5% Explosion damage",
+    "id": "6b300d9093bf32e6bd6e31e9",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "Oyecomova Tattoos",
+    "pos": 140737491075072,
+    "shortLink": "mQe2o6FA",
+    "shortUrl": "https://trello.com/c/mQe2o6FA",
+    "url": "https://trello.com/c/mQe2o6FA/570-oyecomova-tattoos"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

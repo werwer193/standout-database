@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 8897,
+      "date": "2026-12-26T18:17:00.243Z",
+      "id": "6b30049cecd32fab6d5ac295",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b300488fc5c35fa1b2957d7/attachments/6b30049cecd32fab6d5ac295/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-26T18:18:22.461Z",
+    "desc": "# Obtainable from: [https://trello.com/c/0bt8QFbe/501-outfitter](https://trello.com/c/0bt8QFbe/501-outfitter \"smartCard-inline\")\n\n---\n\n### When worn:\n\n### +5 Ability\n\n### +3 Health\n\n### +10% Targeting range\n\n### +10% Projectile range",
+    "id": "6b300488fc5c35fa1b2957d7",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "L.A. Boom Boom Goggles",
+    "pos": 140737490649088,
+    "shortLink": "JSEHqMet",
+    "shortUrl": "https://trello.com/c/JSEHqMet",
+    "url": "https://trello.com/c/JSEHqMet/543-la-boom-boom-goggles"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

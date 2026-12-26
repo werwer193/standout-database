@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 8852,
+      "date": "2026-12-26T19:07:20.211Z",
+      "id": "6b301068a0bf2df6117b7ee2",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b301063a36da93ddcb271a6/attachments/6b301068a0bf2df6117b7ee2/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-26T19:08:01.101Z",
+    "desc": "# Craftable from: [https://trello.com/c/Lju286uP/520-tent](https://trello.com/c/Lju286uP/520-tent \"smartCard-inline\")\n\n---\n\n### When worn:\n\n### +5 Health\n\n### +30% Faster mount stamina recovery",
+    "id": "6b301063a36da93ddcb271a6",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "Round Jockey",
+    "pos": 140737491222528,
+    "shortLink": "vhNrmSGB",
+    "shortUrl": "https://trello.com/c/vhNrmSGB",
+    "url": "https://trello.com/c/vhNrmSGB/579-round-jockey"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

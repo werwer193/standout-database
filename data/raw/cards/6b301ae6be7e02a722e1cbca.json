@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 13760,
+      "date": "2026-12-26T19:55:07.781Z",
+      "id": "6b301b9bfd0ee3914390b116",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b301ae6be7e02a722e1cbca/attachments/6b301b9bfd0ee3914390b116/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-26T20:22:29.074Z",
+    "desc": "# Obtainable from: [https://trello.com/c/PLsLWfVG/580-lucy-steel](https://trello.com/c/PLsLWfVG/580-lucy-steel \"smartCard-inline\")\n\n### Can also be obtained by winning [https://trello.com/c/TUlNSyZg/345-steel-block-run](https://trello.com/c/TUlNSyZg/345-steel-block-run \"smartCard-inline\") at a low chance\n\n---\n\n### When worn (in main-game):\n\n### +Don’t Look Back: Dash 30% farther to reach an enemy in sight of 60 studs whose back is turned to you\n\n---\n\n### When merged (in SBR):\n\n### +Breakaway: Pass a rival for three seconds of free sprint",
+    "id": "6b301ae6be7e02a722e1cbca",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "Saint's Right Leg",
+    "pos": 140737491353600,
+    "shortLink": "7zSRU6Pu",
+    "shortUrl": "https://trello.com/c/7zSRU6Pu",
+    "url": "https://trello.com/c/7zSRU6Pu/594-saints-right-leg"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

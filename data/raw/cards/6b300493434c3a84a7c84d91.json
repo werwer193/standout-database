@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 7850,
+      "date": "2026-12-26T18:17:28.814Z",
+      "id": "6b3004b8063a84de98043796",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b300493434c3a84a7c84d91/attachments/6b3004b8063a84de98043796/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-26T18:19:51.121Z",
+    "desc": "# Obtainable from: [https://trello.com/c/0bt8QFbe/501-outfitter](https://trello.com/c/0bt8QFbe/501-outfitter \"smartCard-inline\")\n\n---\n\n### When worn:\n\n### +6 Ability\n\n### +4 Health\n\n### +20% Bleed duration\n\n### _Full L.A. Boom Boom Set (Jacket + Pants):_\n\n### +2% La Blood",
+    "id": "6b300493434c3a84a7c84d91",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "L.A. Boom Boom Pants",
+    "pos": 140737490681856,
+    "shortLink": "8N8P91HE",
+    "shortUrl": "https://trello.com/c/8N8P91HE",
+    "url": "https://trello.com/c/8N8P91HE/545-la-boom-boom-pants"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

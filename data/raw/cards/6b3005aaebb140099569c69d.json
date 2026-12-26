@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 9885,
+      "date": "2026-12-26T18:22:34.643Z",
+      "id": "6b3005ea9f791a2b134fa98d",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b3005aaebb140099569c69d/attachments/6b3005ea9f791a2b134fa98d/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-26T18:26:32.688Z",
+    "desc": "# Obtainable from: [https://trello.com/c/0bt8QFbe/501-outfitter](https://trello.com/c/0bt8QFbe/501-outfitter \"smartCard-inline\")\n\n---\n\n### When worn:\n\n### _Full Lucy Steel Set (Jacket + Pants):_\n\n### +12 Ability\n\n### -5 Strength\n\n### +8 Health\n\n### +5% Health regeneration",
+    "id": "6b3005aaebb140099569c69d",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "Lucy Steel Jacket",
+    "pos": 140737490731008,
+    "shortLink": "Q4wU0tzF",
+    "shortUrl": "https://trello.com/c/Q4wU0tzF",
+    "url": "https://trello.com/c/Q4wU0tzF/548-lucy-steel-jacket"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

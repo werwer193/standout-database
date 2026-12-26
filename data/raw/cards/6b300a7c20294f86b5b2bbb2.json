@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 6247,
+      "date": "2026-12-26T18:42:43.535Z",
+      "id": "6b300aa33d118a062c662d0a",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b300a7c20294f86b5b2bbb2/attachments/6b300aa33d118a062c662d0a/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-26T18:46:31.485Z",
+    "desc": "# Obtainable from: [https://trello.com/c/0bt8QFbe/501-outfitter](https://trello.com/c/0bt8QFbe/501-outfitter \"smartCard-inline\")\n\n---\n\n### When worn:\n\n### +2 Ability\n\n### +2 Strength\n\n### +2 Health\n\n### +10% Field of view: See a wider view while walking/sprinting\n\n### +20% Blindness resistance: Recover sooner from blindness",
+    "id": "6b300a7c20294f86b5b2bbb2",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "Mrs Robinson Eye Earrings",
+    "pos": 140737490927616,
+    "shortLink": "BaMqWRDg",
+    "shortUrl": "https://trello.com/c/BaMqWRDg",
+    "url": "https://trello.com/c/BaMqWRDg/561-mrs-robinson-eye-earrings"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

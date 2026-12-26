@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 8369,
+      "date": "2026-12-26T19:06:47.468Z",
+      "id": "6b3010477d9c94475ac3d7e5",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b30103e127b3b7a537b678a/attachments/6b3010477d9c94475ac3d7e5/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-26T19:10:31.934Z",
+    "desc": "# Obtainable from: [https://trello.com/c/0bt8QFbe/501-outfitter](https://trello.com/c/0bt8QFbe/501-outfitter \"smartCard-inline\")\n\n---\n\n### When worn:\n\n### +6 Ability\n\n### +13 Strength\n\n### +7 Health\n\n### _Full Ringo Roadagain Set (Jacket + Pants):_\n\n### +7 Strength\n\n### +7% Rewind cooldown reduction\n\n### +10% Bullet damage\n\n### -1 Mandom EX cost (1 bar)",
+    "id": "6b30103e127b3b7a537b678a",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "Ringo Roadagain Jacket",
+    "pos": 140737491189760,
+    "shortLink": "2YiHJPxa",
+    "shortUrl": "https://trello.com/c/2YiHJPxa",
+    "url": "https://trello.com/c/2YiHJPxa/577-ringo-roadagain-jacket"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

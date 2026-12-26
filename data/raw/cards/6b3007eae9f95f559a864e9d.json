@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 11848,
+      "date": "2026-12-26T18:33:39.693Z",
+      "id": "6b30088365d86da77f44c8a3",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b3007eae9f95f559a864e9d/attachments/6b30088365d86da77f44c8a3/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-26T18:40:30.890Z",
+    "desc": "# Obtainable from: [https://trello.com/c/0bt8QFbe/501-outfitter](https://trello.com/c/0bt8QFbe/501-outfitter \"smartCard-inline\")\n\n---\n\n### When worn:\n\n### +7 Ability\n\n### +5 Strength\n\n### +7 Health\n\n### +4 Bullet Weld Belt: Four extra pellets on supported gunshots with one shared impact\n\n### +10% Throw windup speed: Wind up throwable objects faster",
+    "id": "6b3007eae9f95f559a864e9d",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "Mountain Tim Jacket",
+    "pos": 140737490862080,
+    "shortLink": "2h5V3QRO",
+    "shortUrl": "https://trello.com/c/2h5V3QRO",
+    "url": "https://trello.com/c/2h5V3QRO/556-mountain-tim-jacket"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

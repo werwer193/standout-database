@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 8875,
+      "date": "2026-12-26T18:33:52.714Z",
+      "id": "6b300890f29869ec1fad4ab0",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b3007f14821801208757673/attachments/6b300890f29869ec1fad4ab0/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-26T18:40:21.771Z",
+    "desc": "# Obtainable from: [https://trello.com/c/0bt8QFbe/501-outfitter](https://trello.com/c/0bt8QFbe/501-outfitter \"smartCard-inline\")\n\n---\n\n### When worn:\n\n### +3 Strength\n\n### +5 Health\n\n### +10% Cold resistance",
+    "id": "6b3007f14821801208757673",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "Mountain Tim Neckwarmer",
+    "pos": 140737490878464,
+    "shortLink": "Mi7jyHKV",
+    "shortUrl": "https://trello.com/c/Mi7jyHKV",
+    "url": "https://trello.com/c/Mi7jyHKV/557-mountain-tim-neckwarmer"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

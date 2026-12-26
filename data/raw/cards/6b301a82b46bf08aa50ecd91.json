@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 8728,
+      "date": "2026-12-26T19:53:20.049Z",
+      "id": "6b301b301437d198558932b5",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b301a82b46bf08aa50ecd91/attachments/6b301b301437d198558932b5/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-26T20:17:58.061Z",
+    "desc": "# Obtainable from: [https://trello.com/c/PLsLWfVG/580-lucy-steel](https://trello.com/c/PLsLWfVG/580-lucy-steel \"smartCard-inline\")\n\n### Can also be obtained by winning [https://trello.com/c/TUlNSyZg/345-steel-block-run](https://trello.com/c/TUlNSyZg/345-steel-block-run \"smartCard-inline\") at a low chance\n\n---\n\n### When worn (in main-game):\n\n### +Read the Rival: See the guard meters above the two nearest, visible enemies within 80 studs\n\n---\n\n### When merged (in SBR):\n\n### +Read the Rival: Read the stamina of the two closest, visible rivals within 120 studs",
+    "id": "6b301a82b46bf08aa50ecd91",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "Saint's Left Eye",
+    "pos": 140737491247104,
+    "shortLink": "33Ct8S09",
+    "shortUrl": "https://trello.com/c/33Ct8S09",
+    "url": "https://trello.com/c/33Ct8S09/586-saints-left-eye"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

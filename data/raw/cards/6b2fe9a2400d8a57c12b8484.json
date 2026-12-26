@@ -1,0 +1,97 @@
+{
+  "attachments": [
+    {
+      "bytes": 385938,
+      "date": "2026-12-26T16:21:56.941Z",
+      "id": "6b2fe9a4899c70e3f4ae8949",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b2fe9a2400d8a57c12b8484/attachments/6b2fe9a4899c70e3f4ae8949/download/image.png"
+    },
+    {
+      "bytes": 789766,
+      "date": "2026-12-26T16:22:44.092Z",
+      "id": "6b2fe9d4ba5f931c0258e1f6",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488371712,
+      "url": "https://trello.com/1/cards/6b2fe9a2400d8a57c12b8484/attachments/6b2fe9d4ba5f931c0258e1f6/download/image.png"
+    },
+    {
+      "bytes": 70788,
+      "date": "2026-12-26T16:26:35.546Z",
+      "id": "6b2feabb4cd260832e1cf116",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488388096,
+      "url": "https://trello.com/1/cards/6b2fe9a2400d8a57c12b8484/attachments/6b2feabb4cd260832e1cf116/download/image.png"
+    },
+    {
+      "bytes": 74031,
+      "date": "2026-12-26T16:26:56.953Z",
+      "id": "6b2fead00c1e43fbec4ed270",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488404480,
+      "url": "https://trello.com/1/cards/6b2fe9a2400d8a57c12b8484/attachments/6b2fead00c1e43fbec4ed270/download/image.png"
+    },
+    {
+      "bytes": 83141,
+      "date": "2026-12-26T16:27:27.417Z",
+      "id": "6b2feaef5845a109e57074da",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488420864,
+      "url": "https://trello.com/1/cards/6b2fe9a2400d8a57c12b8484/attachments/6b2feaef5845a109e57074da/download/image.png"
+    },
+    {
+      "bytes": 82805,
+      "date": "2026-12-26T16:31:44.548Z",
+      "id": "6b2febf0413432aceecb83e8",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488437248,
+      "url": "https://trello.com/1/cards/6b2fe9a2400d8a57c12b8484/attachments/6b2febf0413432aceecb83e8/download/image.png"
+    },
+    {
+      "bytes": 89800,
+      "date": "2026-12-26T16:32:00.779Z",
+      "id": "6b2fec007104c802ecf0a36d",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488453632,
+      "url": "https://trello.com/1/cards/6b2fe9a2400d8a57c12b8484/attachments/6b2fec007104c802ecf0a36d/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-26T16:38:27.012Z",
+    "desc": "# Found in this building in San Diego\n\n![image.webp](https://trello.com/1/cards/6b2fe9a2400d8a57c12b8484/attachments/6b2fe9d4ba5f931c0258e1f6/previews/6b2fe9d4ba5f931c0258e20b/download/image.webp)\n\n---\n\n# Allows players to buy SBR-related sets, including:\n\n![image.webp](https://trello.com/1/cards/6b2fe9a2400d8a57c12b8484/attachments/6b2feabb4cd260832e1cf116/previews/6b2feabb4cd260832e1cf138/download/image.webp)\n\n![image.webp](https://trello.com/1/cards/6b2fe9a2400d8a57c12b8484/attachments/6b2fead00c1e43fbec4ed270/previews/6b2fead10c1e43fbec4ed372/download/image.webp)\n\n![image.webp](https://trello.com/1/cards/6b2fe9a2400d8a57c12b8484/attachments/6b2feaef5845a109e57074da/previews/6b2feaf05845a109e5707526/download/image.webp)\n\n![image.webp](https://trello.com/1/cards/6b2fe9a2400d8a57c12b8484/attachments/6b2febf0413432aceecb83e8/previews/6b2febf1413432aceecb842e/download/image.webp)\n\n![image.webp](https://trello.com/1/cards/6b2fe9a2400d8a57c12b8484/attachments/6b2fec007104c802ecf0a36d/previews/6b2fec017104c802ecf0a421/download/image.webp)\n\n###### Ringo Roadagain’s set costs $1,000\n\n---\n\n## Accessories in detail:",
+    "id": "6b2fe9a2400d8a57c12b8484",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd4a",
+    "labels": [],
+    "name": "OUTFITTER",
+    "pos": 140737488781312,
+    "shortLink": "0bt8QFbe",
+    "shortUrl": "https://trello.com/c/0bt8QFbe",
+    "url": "https://trello.com/c/0bt8QFbe/501-outfitter"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd4a",
+    "name": "NPCs",
+    "pos": 98304
+  }
+}

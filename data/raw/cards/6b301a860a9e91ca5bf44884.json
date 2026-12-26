@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 8037,
+      "date": "2026-12-26T19:54:52.336Z",
+      "id": "6b301b8c90bbff7f49616ab7",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b301a860a9e91ca5bf44884/attachments/6b301b8c90bbff7f49616ab7/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-26T20:21:12.504Z",
+    "desc": "# Obtainable from: [https://trello.com/c/PLsLWfVG/580-lucy-steel](https://trello.com/c/PLsLWfVG/580-lucy-steel \"smartCard-inline\")\n\n### Can also be obtained by winning [https://trello.com/c/TUlNSyZg/345-steel-block-run](https://trello.com/c/TUlNSyZg/345-steel-block-run \"smartCard-inline\") at a low chance\n\n---\n\n### When worn (in main-game):\n\n### +Nowhere to Hide: See the nearest three rivals within 150 studs glow through walls\n\n---\n\n### When merged (in SBR):\n\n### +Nowhere to Hide: See the nearest three rivals within 600 studs glow through walls",
+    "id": "6b301a860a9e91ca5bf44884",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "Saint's Right Eye",
+    "pos": 140737491251200,
+    "shortLink": "WK5Drfqg",
+    "shortUrl": "https://trello.com/c/WK5Drfqg",
+    "url": "https://trello.com/c/WK5Drfqg/587-saints-right-eye"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

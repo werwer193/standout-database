@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 7268,
+      "date": "2026-12-26T18:52:59.261Z",
+      "id": "6b300d0bd14cabe0d43eba79",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b300d087b6df3194eea5655/attachments/6b300d0bd14cabe0d43eba79/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-26T18:53:41.200Z",
+    "desc": "# Craftable from: [https://trello.com/c/Lju286uP/520-tent](https://trello.com/c/Lju286uP/520-tent \"smartCard-inline\")\n\n---\n\n### When worn:\n\n### +6 Strength\n\n### +10% Bullet damage",
+    "id": "6b300d087b6df3194eea5655",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "Musketeer Hat",
+    "pos": 140737490993152,
+    "shortLink": "eW0rSxGp",
+    "shortUrl": "https://trello.com/c/eW0rSxGp",
+    "url": "https://trello.com/c/eW0rSxGp/565-musketeer-hat"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

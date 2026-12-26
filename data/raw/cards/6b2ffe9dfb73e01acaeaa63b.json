@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 4866,
+      "date": "2026-12-26T17:52:05.575Z",
+      "id": "6b2ffec5857d11203ed138a8",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b2ffe9dfb73e01acaeaa63b/attachments/6b2ffec5857d11203ed138a8/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-26T17:59:55.398Z",
+    "desc": "# Obtainable from: [https://trello.com/c/0bt8QFbe/501-outfitter](https://trello.com/c/0bt8QFbe/501-outfitter \"smartCard-inline\")\n\n---\n\n### When worn:\n\n### +4 Ability\n\n### +4 Strength\n\n### +10% Spin charge speed",
+    "id": "6b2ffe9dfb73e01acaeaa63b",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "Gyro Zeppeli Steel Blocks",
+    "pos": 140737490501632,
+    "shortLink": "KIWYcTIy",
+    "shortUrl": "https://trello.com/c/KIWYcTIy",
+    "url": "https://trello.com/c/KIWYcTIy/534-gyro-zeppeli-steel-blocks"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

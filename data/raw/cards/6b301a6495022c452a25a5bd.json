@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 36817,
+      "date": "2026-12-26T19:52:22.986Z",
+      "id": "6b301af6ecf9f30b656ddc7b",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b301a6495022c452a25a5bd/attachments/6b301af6ecf9f30b656ddc7b/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-26T19:59:45.580Z",
+    "desc": "# Obtainable from: [https://trello.com/c/PLsLWfVG/580-lucy-steel](https://trello.com/c/PLsLWfVG/580-lucy-steel \"smartCard-inline\")\n\n### Can also be obtained by winning [https://trello.com/c/TUlNSyZg/345-steel-block-run](https://trello.com/c/TUlNSyZg/345-steel-block-run \"smartCard-inline\") at a low chance\n\n---\n\n### When worn (in main-game):\n\n### +Ticket to Ride: Prevent the extra impact of a wall splat once every 60 seconds\n\n---\n\n### When merged (in SBR):\n\n### +Ticket to Ride: Glance off a tree/rock without falling",
+    "id": "6b301a6495022c452a25a5bd",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "Saint's Head",
+    "pos": 140737491238912,
+    "shortLink": "k4pnK3UB",
+    "shortUrl": "https://trello.com/c/k4pnK3UB",
+    "url": "https://trello.com/c/k4pnK3UB/582-saints-head"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 9971,
+      "date": "2026-12-26T17:36:18.435Z",
+      "id": "6b2ffb1203776d207ae7e74a",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b2ffb1203776d207ae7e621/attachments/6b2ffb1203776d207ae7e74a/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-26T17:41:26.260Z",
+    "desc": "# Obtainable from: [https://trello.com/c/0bt8QFbe/501-outfitter](https://trello.com/c/0bt8QFbe/501-outfitter \"smartCard-inline\")\n\n---\n\n### When worn:\n\n### _Full Fat Valentine Set (Fat Valentine Jacket + Valentine Pants):_\n\n### +15 Ability\n\n### -10 Strength\n\n### -5 Health\n\n### +5% Gun damage\n\n### +10% Attack damage\n\n### +5% M1 slowdown\n\n### +5% Money earned",
+    "id": "6b2ffb1203776d207ae7e621",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "Fat Valentine Jacket",
+    "pos": 140737490354176,
+    "shortLink": "CdNFf5h6",
+    "shortUrl": "https://trello.com/c/CdNFf5h6",
+    "url": "https://trello.com/c/CdNFf5h6/525-fat-valentine-jacket"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 35751,
+      "date": "2026-12-26T17:11:59.390Z",
+      "id": "6b2ff55fc40ade6d6b8a50f3",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b2ff540cf0d67bf39aef82f/attachments/6b2ff55fc40ade6d6b8a50f3/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-26T17:13:56.232Z",
+    "desc": "# Obtainable from: [https://trello.com/c/0bt8QFbe/501-outfitter](https://trello.com/c/0bt8QFbe/501-outfitter \"smartCard-inline\")\n\n---\n\n### When worn:\n\n### +8 Health\n\n### _Full Dr. Ferdinand Set (Jacket + Pants + Dr. Ferdinand Headpiece):_\n\n### +10% Cold resistance",
+    "id": "6b2ff540cf0d67bf39aef82f",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "Dr. Ferdinand Headpiece",
+    "pos": 140737490272256,
+    "shortLink": "KgvdVw3J",
+    "shortUrl": "https://trello.com/c/KgvdVw3J",
+    "url": "https://trello.com/c/KgvdVw3J/517-dr-ferdinand-headpiece"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

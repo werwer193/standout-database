@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 15962,
+      "date": "2026-12-26T17:51:35.468Z",
+      "id": "6b2ffea7675a0ed3f2465699",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b2ffe94863b8dcd7a855230/attachments/6b2ffea7675a0ed3f2465699/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-26T17:55:03.475Z",
+    "desc": "# Obtainable from: [https://trello.com/c/0bt8QFbe/501-outfitter](https://trello.com/c/0bt8QFbe/501-outfitter \"smartCard-inline\")\n\n---\n\n### When worn:\n\n### +15 Ability\n\n### +5 Strength\n\n### +7 Health\n\n### _Full Gyro Zeppeli Set (Jacket + Pants):_\n\n### +7 Ability\n\n### +8% Projectile damage\n\n### +10% Spin damage",
+    "id": "6b2ffe94863b8dcd7a855230",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "Gyro Zeppeli Jacket",
+    "pos": 140737490468864,
+    "shortLink": "7cjhmfGF",
+    "shortUrl": "https://trello.com/c/7cjhmfGF",
+    "url": "https://trello.com/c/7cjhmfGF/532-gyro-zeppeli-jacket"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

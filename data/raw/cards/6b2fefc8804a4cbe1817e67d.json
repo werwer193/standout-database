@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 12040,
+      "date": "2026-12-26T16:48:31.806Z",
+      "id": "6b2fefdff571eb0088769905",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b2fefc8804a4cbe1817e67d/attachments/6b2fefdff571eb0088769905/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-26T16:51:17.136Z",
+    "desc": "# Obtainable from: [https://trello.com/c/0bt8QFbe/501-outfitter](https://trello.com/c/0bt8QFbe/501-outfitter \"smartCard-inline\")\n\n---\n\n### When worn:\n\n### +5 Ability\n\n### +3 Health\n\n### _Targeting range +5%_",
+    "id": "6b2fefc8804a4cbe1817e67d",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "Axl RO Hat",
+    "pos": 140737490075648,
+    "shortLink": "mu3siyVv",
+    "shortUrl": "https://trello.com/c/mu3siyVv",
+    "url": "https://trello.com/c/mu3siyVv/505-axl-ro-hat"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

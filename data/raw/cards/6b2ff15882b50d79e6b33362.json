@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 8853,
+      "date": "2026-12-26T16:55:45.331Z",
+      "id": "6b2ff191492833b806c2b665",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b2ff15882b50d79e6b33362/attachments/6b2ff191492833b806c2b665/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-26T16:59:27.800Z",
+    "desc": "# Obtainable from: [https://trello.com/c/0bt8QFbe/501-outfitter](https://trello.com/c/0bt8QFbe/501-outfitter \"smartCard-inline\")\n\n---\n\n### When worn:\n\n### +3 Strength\n\n### +6 Health\n\n### _+10% Headshot resistance_",
+    "id": "6b2ff15882b50d79e6b33362",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "Benjamin Boom Boom Metal Jaw",
+    "pos": 140737490173952,
+    "shortLink": "kpfLM1GX",
+    "shortUrl": "https://trello.com/c/kpfLM1GX",
+    "url": "https://trello.com/c/kpfLM1GX/511-benjamin-boom-boom-metal-jaw"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

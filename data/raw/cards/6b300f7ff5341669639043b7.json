@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 12948,
+      "date": "2026-12-26T19:03:51.200Z",
+      "id": "6b300f9764a626048ba6fa41",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b300f7ff5341669639043b7/attachments/6b300f9764a626048ba6fa41/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-26T19:05:43.534Z",
+    "desc": "# Obtainable from: [https://trello.com/c/0bt8QFbe/501-outfitter](https://trello.com/c/0bt8QFbe/501-outfitter \"smartCard-inline\")\n\n---\n\n### When worn:\n\n### +3 Ability\n\n### +4 Health\n\n### +3% Status effect duration",
+    "id": "6b300f7ff5341669639043b7",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "Pork Pie Hat Kid Pants",
+    "pos": 140737491156992,
+    "shortLink": "cEDPprhq",
+    "shortUrl": "https://trello.com/c/cEDPprhq",
+    "url": "https://trello.com/c/cEDPprhq/575-pork-pie-hat-kid-pants"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

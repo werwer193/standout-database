@@ -1,0 +1,47 @@
+{
+  "attachments": [
+    {
+      "bytes": 5805,
+      "date": "2026-12-26T17:31:23.159Z",
+      "id": "6b2ff9eba9cf3fb3eebf37ab",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488371712,
+      "url": "https://trello.com/1/cards/6b2ff9d26c3c7a1ac790937d/attachments/6b2ff9eba9cf3fb3eebf37ab/download/image.png"
+    },
+    {
+      "bytes": null,
+      "date": "2026-12-26T17:34:14.606Z",
+      "id": "6b2ffa96e4315561f8c4eac2",
+      "isUpload": false,
+      "mimeType": "",
+      "name": "https://trello.com/c/Lju286uP/520-tent",
+      "pos": 140737488388096,
+      "url": "https://trello.com/c/Lju286uP/520-tent"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-26T17:34:18.985Z",
+    "desc": "# Craftable from: [https://trello.com/c/Lju286uP/520-tent](https://trello.com/c/Lju286uP/520-tent \"smartCard-inline\")\n\n---\n\n### When worn:\n\n### +6 Ability\n\n### +60% less storm dust\n\n### +20% less thirst",
+    "id": "6b2ff9d26c3c7a1ac790937d",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "Dust Goggles",
+    "pos": 140737490321408,
+    "shortLink": "eIeZ3V4N",
+    "shortUrl": "https://trello.com/c/eIeZ3V4N",
+    "url": "https://trello.com/c/eIeZ3V4N/523-dust-goggles"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 13934,
+      "date": "2026-12-26T19:55:22.289Z",
+      "id": "6b301baae9541276f1e9c77a",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b301ac6f8cff15f1313058c/attachments/6b301baae9541276f1e9c77a/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-26T20:16:56.969Z",
+    "desc": "# Obtainable from: [https://trello.com/c/PLsLWfVG/580-lucy-steel](https://trello.com/c/PLsLWfVG/580-lucy-steel \"smartCard-inline\")\n\n### Can also be obtained by winning [https://trello.com/c/TUlNSyZg/345-steel-block-run](https://trello.com/c/TUlNSyZg/345-steel-block-run \"smartCard-inline\") at a low chance\n\n---\n\n### When worn (in main-game):\n\n### +Stand Tall: Get back on your feet the momenta knockdown drops you, once every 30 seconds\n\n---\n\n### When merged (in SBR):\n\n### +Iron Seat: Stay in the saddle when a shot, bite, or a cactus would throw you off",
+    "id": "6b301ac6f8cff15f1313058c",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "Saint's Spine",
+    "pos": 140737491304448,
+    "shortLink": "BtZcR1oG",
+    "shortUrl": "https://trello.com/c/BtZcR1oG",
+    "url": "https://trello.com/c/BtZcR1oG/592-saints-spine"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

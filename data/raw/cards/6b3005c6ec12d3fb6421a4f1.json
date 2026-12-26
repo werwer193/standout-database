@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 8028,
+      "date": "2026-12-26T18:23:29.850Z",
+      "id": "6b30062151d654615d94059d",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b3005c6ec12d3fb6421a4f1/attachments/6b30062151d654615d94059d/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-26T18:30:07.095Z",
+    "desc": "# Obtainable from: [https://trello.com/c/0bt8QFbe/501-outfitter](https://trello.com/c/0bt8QFbe/501-outfitter \"smartCard-inline\")\n\n---\n\n### When worn:\n\n### +8 Ability\n\n### +2 Strength\n\n### +10 Health\n\n### _Full Magent Magent Set (Jacket + Pants):_\n\n### -5% Walkspeed\n\n### +5% Damage resistance\n\n### +15% EX gain",
+    "id": "6b3005c6ec12d3fb6421a4f1",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "Magent Magent Pants",
+    "pos": 140737490796544,
+    "shortLink": "a3WICOf0",
+    "shortUrl": "https://trello.com/c/a3WICOf0",
+    "url": "https://trello.com/c/a3WICOf0/552-magent-magent-pants"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 7234,
+      "date": "2026-12-26T18:00:42.923Z",
+      "id": "6b3000ca7858d1f0369b9a85",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b3000b6ec87222debaeb98b/attachments/6b3000ca7858d1f0369b9a85/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-26T18:02:12.740Z",
+    "desc": "# Craftable from: [https://trello.com/c/Lju286uP/520-tent](https://trello.com/c/Lju286uP/520-tent \"smartCard-inline\")\n\n---\n\n### When worn:\n\n### +12 Health\n\n### +75% less chill\n\n### +25% less sun heat",
+    "id": "6b3000b6ec87222debaeb98b",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "Heavy Coat",
+    "pos": 140737490518016,
+    "shortLink": "NUmsa73D",
+    "shortUrl": "https://trello.com/c/NUmsa73D",
+    "url": "https://trello.com/c/NUmsa73D/535-heavy-coat"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

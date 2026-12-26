@@ -753,6 +753,10 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - Pluck Handle | data/cards/6afdfac4036578fb00dfd57e.md | https://trello.com/c/oGoPWoAy
 - Ihe (archived) | data/cards/6b129714b48fff422dd13c81.md | https://trello.com/c/Hcpu1uVY
 - Ihe (archived) | data/cards/6b14aa8c309f27852fd9fc38.md | https://trello.com/c/lkl1TFSe
+- Tent | data/cards/6b2ff7ec3136051187598c30.md | https://trello.com/c/Lju286uP
+- Cooking Kit | data/cards/6b2ff9446ff764dbdf2e62fb.md | https://trello.com/c/VS56ksOx
+- Course Map | data/cards/6b2ff94717b1690681ca0bea.md | https://trello.com/c/oWXaDKrE
+- Corpse Part | data/cards/6b3018d58081ffb204077cd5.md | https://trello.com/c/Rx74PVXs
 
 ## Accessories
 
@@ -861,6 +865,94 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - Ungalo Pants | data/cards/6b1579b2428320673837b476.md | https://trello.com/c/X5hG62YF
 - Weather Report's Jacket | data/cards/6b157a608e148b79ab925ac2.md | https://trello.com/c/TROeIXta
 - Weather Report's Pants | data/cards/6b157a63c180dc708a3fc450.md | https://trello.com/c/QxyFzRjU
+- Andre Boom Boom Hat | data/cards/6b2fedfad133f876b8e84461.md | https://trello.com/c/DTGxTcDp
+- Andre Boom Boom Jacket | data/cards/6b2fedff8ea649c147dc198d.md | https://trello.com/c/Ie7df7gZ
+- Andre Boom Boom Pants | data/cards/6b2fee038f26db916bf7260a.md | https://trello.com/c/K6bxME5d
+- Axl RO Hat | data/cards/6b2fefc8804a4cbe1817e67d.md | https://trello.com/c/mu3siyVv
+- Axl RO Jacket | data/cards/6b2fefd2c5c9337d43a6668e.md | https://trello.com/c/TEEA0jCV
+- Axl RO Pants | data/cards/6b2fefd6607b303697556224.md | https://trello.com/c/bIYQq4Y9
+- Benjamin Boom Boom Hood | data/cards/6b2ff140ae542372cbf56cc4.md | https://trello.com/c/tFhC8Ser
+- Benjamin Boom Boom Jacket | data/cards/6b2ff14d48322873ae736987.md | https://trello.com/c/mdLOPHYK
+- Benjamin Boom Boom Pants | data/cards/6b2ff153523a76b60166668d.md | https://trello.com/c/pW0SoFPU
+- Benjamin Boom Boom Metal Jaw | data/cards/6b2ff15882b50d79e6b33362.md | https://trello.com/c/kpfLM1GX
+- D-I-S-C-O Hair Clip | data/cards/6b2ff2e4e762da8a66444cc1.md | https://trello.com/c/WmnMRlpy
+- D-I-S-C-O Jacket | data/cards/6b2ff2ea2ad0ba6d74dc5404.md | https://trello.com/c/smCBWDHt
+- D-I-S-C-O Pants | data/cards/6b2ff2efd9a400df83961df0.md | https://trello.com/c/2Osh0W2c
+- Diego Brando Jacket | data/cards/6b2ff4122b67f4fe5fa28a1d.md | https://trello.com/c/s3HCbbdb
+- Diego Brando Pants | data/cards/6b2ff416b743f01fa32ebb6a.md | https://trello.com/c/iWX8J6rI
+- Dr. Ferdinand Headpiece | data/cards/6b2ff540cf0d67bf39aef82f.md | https://trello.com/c/KgvdVw3J
+- Dr. Ferdinand Jacket | data/cards/6b2ff546bb8752b8a6819f5d.md | https://trello.com/c/c2ZgB69Y
+- Dr. Ferdinand Pants | data/cards/6b2ff54e3264c2247bdc5e99.md | https://trello.com/c/fMmotmGa
+- Dust Goggles | data/cards/6b2ff9d26c3c7a1ac790937d.md | https://trello.com/c/eIeZ3V4N
+- Fat Valentine Hair | data/cards/6b2ffb008943a1ee743e0d65.md | https://trello.com/c/jcmt5ULB
+- Fat Valentine Jacket | data/cards/6b2ffb1203776d207ae7e621.md | https://trello.com/c/CdNFf5h6
+- Fur Hat | data/cards/6b2ffc5a9f215bbf4d01f839.md | https://trello.com/c/lAEGkwu5
+- Furred Hat | data/cards/6b2ffc5c1a59fe03d9fe408c.md | https://trello.com/c/utBhvYjp
+- Gyro Zeppeli Alternate Jacket | data/cards/6b2ffe3cdbeef91799ad2a46.md | https://trello.com/c/Iwwu9Jxp
+- Gyro Zeppeli Alternate Pants | data/cards/6b2ffe42a7039eee3ecc28a3.md | https://trello.com/c/BueSiuLY
+- Gyro Zeppeli Cape | data/cards/6b2ffe480b90741b1736e517.md | https://trello.com/c/LmmpAR61
+- Gyro Zeppeli Hat | data/cards/6b2ffe4bdf2aa810998689ab.md | https://trello.com/c/r9cPEYJh
+- Gyro Zeppeli Jacket | data/cards/6b2ffe94863b8dcd7a855230.md | https://trello.com/c/7cjhmfGF
+- Gyro Zeppeli Pants | data/cards/6b2ffe9818dd19a9bbf8c977.md | https://trello.com/c/wLwLVUDq
+- Gyro Zeppeli Steel Blocks | data/cards/6b2ffe9dfb73e01acaeaa63b.md | https://trello.com/c/KIWYcTIy
+- Heavy Coat | data/cards/6b3000b6ec87222debaeb98b.md | https://trello.com/c/NUmsa73D
+- Hide Hat | data/cards/6b3000b8e3d173cbe3ddb0be.md | https://trello.com/c/giloPvTj
+- Hide Vest | data/cards/6b3000bad2caad9ace21346f.md | https://trello.com/c/pZ6ucE6K
+- Hot Pants Hat | data/cards/6b3001b7c1fbe86af0d3f792.md | https://trello.com/c/AZ4JCUzZ
+- Hot Pants Jacket | data/cards/6b3001bbfbf75b1f82876b37.md | https://trello.com/c/zcEycbNR
+- Hot Pants Pants | data/cards/6b3001bf6cfad7ae93e65e74.md | https://trello.com/c/rXlNo3ru
+- Johnny Joestar Jacket | data/cards/6b3003b46a9e8949ee683b0d.md | https://trello.com/c/4eO6Iv6J
+- Johnny Joestar Pants | data/cards/6b3003bb01699ed4903c1b72.md | https://trello.com/c/Dpgv7Qwq
+- L.A. Boom Boom Goggles | data/cards/6b300488fc5c35fa1b2957d7.md | https://trello.com/c/JSEHqMet
+- L.A. Boom Boom Jacket | data/cards/6b30048e8d039ebeb05dbdb8.md | https://trello.com/c/mwHCibuw
+- L.A. Boom Boom Pants | data/cards/6b300493434c3a84a7c84d91.md | https://trello.com/c/8N8P91HE
+- Lantern | data/cards/6b30058b71994b41cd8c7b40.md | https://trello.com/c/46c9eF6X
+- Lucy Steel Hair | data/cards/6b3005a54168123545b8c246.md | https://trello.com/c/WT5bgE4J
+- Lucy Steel Jacket | data/cards/6b3005aaebb140099569c69d.md | https://trello.com/c/Q4wU0tzF
+- Lucy Steel Pants | data/cards/6b3005afb22a4b73dc57150d.md | https://trello.com/c/Gi8LEVqQ
+- Magent Magent Hat | data/cards/6b3005bcf53458e9afc675d2.md | https://trello.com/c/hbYZQY46
+- Magent Magent Jacket | data/cards/6b3005c13fc01ae0e73155b9.md | https://trello.com/c/MdkFaLgN
+- Magent Magent Pants | data/cards/6b3005c6ec12d3fb6421a4f1.md | https://trello.com/c/a3WICOf0
+- Mike-O Jacket | data/cards/6b3007c56eda97d87c5890ae.md | https://trello.com/c/YAlx7fhE
+- Mike-O Pants | data/cards/6b3007c89a9c1edf2cae1ff4.md | https://trello.com/c/QSKoaRAj
+- Mountain Tim Hair | data/cards/6b3007df2fe809f34a523caa.md | https://trello.com/c/JvA0vYpN
+- Mountain Tim Hat | data/cards/6b300806a7186591453511f1.md | https://trello.com/c/V8C7AkFx
+- Mountain Tim Jacket | data/cards/6b3007eae9f95f559a864e9d.md | https://trello.com/c/2h5V3QRO
+- Mountain Tim Neckwarmer | data/cards/6b3007f14821801208757673.md | https://trello.com/c/Mi7jyHKV
+- Mountain Tim Pants | data/cards/6b3007f87b52ef0eaa88d048.md | https://trello.com/c/ruNAmc1p
+- Mrs Robinson Crow Cloak | data/cards/6b300a72ac93691703f41dd7.md | https://trello.com/c/mfCUujee
+- Mrs Robinson Eye Earrings | data/cards/6b300a7c20294f86b5b2bbb2.md | https://trello.com/c/BaMqWRDg
+- Mrs Robinson Headwrap | data/cards/6b300a832287dd47ca2242b2.md | https://trello.com/c/Om1tENq1
+- Mrs Robinson Pants | data/cards/6b300a87705a78979fe6cad9.md | https://trello.com/c/l2zvAR4Q
+- Mrs Robinson Vest | data/cards/6b300a8b00a8a673ceec0d74.md | https://trello.com/c/VxSqQz43
+- Musketeer Hat | data/cards/6b300d087b6df3194eea5655.md | https://trello.com/c/eW0rSxGp
+- Newsboy Cap | data/cards/6b300d42a6bea2e0a0d41311.md | https://trello.com/c/Ygdpm0bE
+- Oyecomova Cap | data/cards/6b300d807622a0e42843c365.md | https://trello.com/c/CBAzvZgH
+- Oyecomova Jacket | data/cards/6b300d86b91d0c031a0e4179.md | https://trello.com/c/lm9qb2yg
+- Oyecomova Pants | data/cards/6b300d8afac457f8200338a2.md | https://trello.com/c/hlFqJVPf
+- Oyecomova Tattoos | data/cards/6b300d9093bf32e6bd6e31e9.md | https://trello.com/c/mQe2o6FA
+- Pocoloco Hat | data/cards/6b300e9a62bc0307a1a5ec03.md | https://trello.com/c/Qj1u4hY7
+- Pocoloco Jacket | data/cards/6b300e9fc58b9bebb724e7b2.md | https://trello.com/c/WrhV88OK
+- Pocoloco Pants | data/cards/6b300ea33952b5f70ec5fb75.md | https://trello.com/c/7S364Kls
+- Pork Pie Hat Kid Hat | data/cards/6b300f7a0904d2c34eea2fba.md | https://trello.com/c/ttQRJQET
+- Pork Pie Hat Kid Pants | data/cards/6b300f7ff5341669639043b7.md | https://trello.com/c/cEDPprhq
+- Pork Pie Hat Kid Shirt | data/cards/6b300f837ec175349ce729a1.md | https://trello.com/c/nT4ZPuFo
+- Ringo Roadagain Jacket | data/cards/6b30103e127b3b7a537b678a.md | https://trello.com/c/2YiHJPxa
+- Ringo Roadagain Pants | data/cards/6b301043d4a54a4866e75a2b.md | https://trello.com/c/b1tDjqYa
+- Round Jockey | data/cards/6b301063a36da93ddcb271a6.md | https://trello.com/c/vhNrmSGB
+- Saint's Head | data/cards/6b301a6495022c452a25a5bd.md | https://trello.com/c/k4pnK3UB
+- Saint's Left Eye | data/cards/6b301a82b46bf08aa50ecd91.md | https://trello.com/c/33Ct8S09
+- Saint's Right Eye | data/cards/6b301a860a9e91ca5bf44884.md | https://trello.com/c/WK5Drfqg
+- Saint's Left Ear | data/cards/6b301a8acdef1e4abdd65a1b.md | https://trello.com/c/RuZYt22y
+- Saint's Right Ear | data/cards/6b301a8e2a24de0753116b23.md | https://trello.com/c/uJ8VdTaP
+- Saint's Left Arm | data/cards/6b301a74c2914215da29444f.md | https://trello.com/c/ZkHRPh17
+- Saint's Right Arm | data/cards/6b301a7ae1d7fece41230415.md | https://trello.com/c/AtWgNDrY
+- Saint's Heart | data/cards/6b301a672f89bb0be9f67bd0.md | https://trello.com/c/uBCtn1Yz
+- Saint's Ribcage | data/cards/6b301ab06160541ccbfe497f.md | https://trello.com/c/IVuXGPQf
+- Saint's Spine | data/cards/6b301ac6f8cff15f1313058c.md | https://trello.com/c/BtZcR1oG
+- Saint's Pelvis | data/cards/6b301ac2dd6f4ffc77ff241b.md | https://trello.com/c/DjdCkokd
+- Saint's Left Leg | data/cards/6b301add64a626048bb707bd.md | https://trello.com/c/ayMhKgwr
+- Saint's Right Leg | data/cards/6b301ae6be7e02a722e1cbca.md | https://trello.com/c/7zSRU6Pu
 
 ## Gardening / Gardening Items
 
@@ -1140,6 +1232,8 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - Crazy Theorist | data/cards/6b1182d012e6235cb427bfad.md | https://trello.com/c/rdbIMcoF
 - Valentine | data/cards/6b14a91d4999c1629bdacc56.md | https://trello.com/c/1L3yLdh6
 - Gyro Zeppeli | data/cards/6b2eb4ce772104bbc38b4a15.md | https://trello.com/c/qWAkMJg7
+- Lucy Steel | data/cards/6b30188be56eb5322778ec82.md | https://trello.com/c/PLsLWfVG
+- OUTFITTER | data/cards/6b2fe9a2400d8a57c12b8484.md | https://trello.com/c/0bt8QFbe
 
 ## Enemies/Bosses
 

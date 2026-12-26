@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 11611,
+      "date": "2026-12-26T17:06:50.456Z",
+      "id": "6b2ff42a8d180de2e8eb987f",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b2ff416b743f01fa32ebb6a/attachments/6b2ff42a8d180de2e8eb987f/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-26T17:09:50.382Z",
+    "desc": "# Obtainable from: [https://trello.com/c/0bt8QFbe/501-outfitter](https://trello.com/c/0bt8QFbe/501-outfitter \"smartCard-inline\")\n\n---\n\n### When worn:\n\n### +5 Ability\n\n### +7 Strength\n\n### +4 Health\n\n### _+5% Vehicle speed_\n\n### _Full Diego Brando Set (Jacket + Pants):_\n\n### +5 Strength\n\n### +1 second Timestop duration",
+    "id": "6b2ff416b743f01fa32ebb6a",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "Diego Brando Pants",
+    "pos": 140737490255872,
+    "shortLink": "iWX8J6rI",
+    "shortUrl": "https://trello.com/c/iWX8J6rI",
+    "url": "https://trello.com/c/iWX8J6rI/516-diego-brando-pants"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

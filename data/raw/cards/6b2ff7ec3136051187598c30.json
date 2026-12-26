@@ -1,0 +1,97 @@
+{
+  "attachments": [
+    {
+      "bytes": 27917,
+      "date": "2026-12-26T17:22:55.662Z",
+      "id": "6b2ff7ef8b7f4758014b7793",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b2ff7ec3136051187598c30/attachments/6b2ff7ef8b7f4758014b7793/download/image.png"
+    },
+    {
+      "bytes": 2507802,
+      "date": "2026-12-26T17:25:30.352Z",
+      "id": "6b2ff88a2b2a807a294f22d7",
+      "isUpload": true,
+      "mimeType": "image/gif",
+      "name": "142a4feb-983c-4660-b897-076ba29c57bc.gif",
+      "pos": 140737488371712,
+      "url": "https://trello.com/1/cards/6b2ff7ec3136051187598c30/attachments/6b2ff88a2b2a807a294f22d7/download/142a4feb-983c-4660-b897-076ba29c57bc.gif"
+    },
+    {
+      "bytes": 117581,
+      "date": "2026-12-26T17:26:38.011Z",
+      "id": "6b2ff8ce5845a109e585ab14",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488388096,
+      "url": "https://trello.com/1/cards/6b2ff7ec3136051187598c30/attachments/6b2ff8ce5845a109e585ab14/download/image.png"
+    },
+    {
+      "bytes": 117326,
+      "date": "2026-12-26T17:26:49.666Z",
+      "id": "6b2ff8d9158441689b766b2c",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488404480,
+      "url": "https://trello.com/1/cards/6b2ff7ec3136051187598c30/attachments/6b2ff8d9158441689b766b2c/download/image.png"
+    },
+    {
+      "bytes": 114536,
+      "date": "2026-12-26T17:27:15.856Z",
+      "id": "6b2ff8f36d8b1a51b727baff",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488420864,
+      "url": "https://trello.com/1/cards/6b2ff7ec3136051187598c30/attachments/6b2ff8f36d8b1a51b727baff/download/image.png"
+    },
+    {
+      "bytes": 110900,
+      "date": "2026-12-26T17:27:37.117Z",
+      "id": "6b2ff90946d4e1ae6038d06a",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488437248,
+      "url": "https://trello.com/1/cards/6b2ff7ec3136051187598c30/attachments/6b2ff90946d4e1ae6038d06a/download/image.png"
+    },
+    {
+      "bytes": 67076,
+      "date": "2026-12-26T17:27:48.169Z",
+      "id": "6b2ff914c146761e23e1d5e4",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488453632,
+      "url": "https://trello.com/1/cards/6b2ff7ec3136051187598c30/attachments/6b2ff914c146761e23e1d5e4/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-26T17:27:57.152Z",
+    "desc": "# Given to you at the start of the Steel Block Run race\n\n---\n\n## Pitch it on flat, dry ground to cook, craft, heal faster, and hold your temperature; then use it again nearby to pack up\n\n![142a4feb-983c-4660-b897-076ba29c57bc.gif](https://trello.com/1/cards/6b2ff7ec3136051187598c30/attachments/6b2ff88a2b2a807a294f22d7/previews/6b2ff89b2b2a807a294f3ce0/download/142a4feb-983c-4660-b897-076ba29c57bc.gif)\n\n---\n\n## Allows cooking of these items:\n\n![image.webp](https://trello.com/1/cards/6b2ff7ec3136051187598c30/attachments/6b2ff8ce5845a109e585ab14/previews/6b2ff8ce5845a109e585ab32/download/image.webp)\n\n![image.webp](https://trello.com/1/cards/6b2ff7ec3136051187598c30/attachments/6b2ff8d9158441689b766b2c/previews/6b2ff8da158441689b766c02/download/image.webp)\n\n---\n\n## Allows crafting of these items:\n\n![image.webp](https://trello.com/1/cards/6b2ff7ec3136051187598c30/attachments/6b2ff8f36d8b1a51b727baff/previews/6b2ff8f46d8b1a51b727bbc8/download/image.webp)\n\n![image.webp](https://trello.com/1/cards/6b2ff7ec3136051187598c30/attachments/6b2ff90946d4e1ae6038d06a/previews/6b2ff90946d4e1ae6038d10e/download/image.webp)\n\n![image.webp](https://trello.com/1/cards/6b2ff7ec3136051187598c30/attachments/6b2ff914c146761e23e1d5e4/previews/6b2ff914c146761e23e1d645/download/image.webp)",
+    "id": "6b2ff7ec3136051187598c30",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd47",
+    "labels": [],
+    "name": "Tent",
+    "pos": 140737488748544,
+    "shortLink": "Lju286uP",
+    "shortUrl": "https://trello.com/c/Lju286uP",
+    "url": "https://trello.com/c/Lju286uP/520-tent"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd47",
+    "name": "Items",
+    "pos": 40960
+  }
+}

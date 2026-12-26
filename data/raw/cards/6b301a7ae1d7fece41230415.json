@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 14624,
+      "date": "2026-12-26T19:54:25.157Z",
+      "id": "6b301b7106cfb47398c204da",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b301a7ae1d7fece41230415/attachments/6b301b7106cfb47398c204da/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-26T20:26:41.958Z",
+    "desc": "# Obtainable from: [https://trello.com/c/PLsLWfVG/580-lucy-steel](https://trello.com/c/PLsLWfVG/580-lucy-steel \"smartCard-inline\")\n\n### Can also be obtained by winning [https://trello.com/c/TUlNSyZg/345-steel-block-run](https://trello.com/c/TUlNSyZg/345-steel-block-run \"smartCard-inline\") at a low chance\n\n---\n\n### When worn (in main-game):\n\n### +Haymaker: Your M2 sends people flying 50% further\n\n---\n\n### When merged (in SBR):\n\n### +Echo: Sprint to repeat a rival’s orange or purple boost",
+    "id": "6b301a7ae1d7fece41230415",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "Saint's Right Arm",
+    "pos": 140737491255040,
+    "shortLink": "AtWgNDrY",
+    "shortUrl": "https://trello.com/c/AtWgNDrY",
+    "url": "https://trello.com/c/AtWgNDrY/585-saints-right-arm"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

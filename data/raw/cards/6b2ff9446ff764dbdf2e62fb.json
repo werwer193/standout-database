@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 28101,
+      "date": "2026-12-26T17:28:52.879Z",
+      "id": "6b2ff9542f14bb6e58d4c1e5",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b2ff9446ff764dbdf2e62fb/attachments/6b2ff9542f14bb6e58d4c1e5/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-26T17:29:39.380Z",
+    "desc": "# Given to you at the start of the Steel Block Run race\n\n---\n\n## You need it to cook meals at your tent, but not to craft gear",
+    "id": "6b2ff9446ff764dbdf2e62fb",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd47",
+    "labels": [],
+    "name": "Cooking Kit",
+    "pos": 140737488764928,
+    "shortLink": "VS56ksOx",
+    "shortUrl": "https://trello.com/c/VS56ksOx",
+    "url": "https://trello.com/c/VS56ksOx/521-cooking-kit"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd47",
+    "name": "Items",
+    "pos": 40960
+  }
+}

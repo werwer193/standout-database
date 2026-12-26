@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 8785,
+      "date": "2026-12-26T16:49:59.801Z",
+      "id": "6b2ff037e1000fb09a45b024",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b2fefd6607b303697556224/attachments/6b2ff037e1000fb09a45b024/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-26T16:53:33.645Z",
+    "desc": "# Obtainable from: [https://trello.com/c/0bt8QFbe/501-outfitter](https://trello.com/c/0bt8QFbe/501-outfitter \"smartCard-inline\")\n\n---\n\n### When worn:\n\n### +7 Ability\n\n### +3 Strength\n\n### +5 Health\n\n### _+5% Guardbreak recovery_\n\n### _Full Axl RO Set (Jacket + Pants)_:\n\n### +5 Ability, debuff duration +5%",
+    "id": "6b2fefd6607b303697556224",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "Axl RO Pants",
+    "pos": 140737490108416,
+    "shortLink": "bIYQq4Y9",
+    "shortUrl": "https://trello.com/c/bIYQq4Y9",
+    "url": "https://trello.com/c/bIYQq4Y9/507-axl-ro-pants"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

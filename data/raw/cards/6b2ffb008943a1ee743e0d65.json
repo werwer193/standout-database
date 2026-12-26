@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 11637,
+      "date": "2026-12-26T17:36:04.754Z",
+      "id": "6b2ffb04ccd1cd036a58dcc0",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b2ffb008943a1ee743e0d65/attachments/6b2ffb04ccd1cd036a58dcc0/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-26T17:38:40.999Z",
+    "desc": "# Obtainable from: [https://trello.com/c/0bt8QFbe/501-outfitter](https://trello.com/c/0bt8QFbe/501-outfitter \"smartCard-inline\")\n\n---\n\n### When worn:\n\n### +3 Ability\n\n### +8% Dimension travel speed: Your moves into other dimensions/rooms take less time",
+    "id": "6b2ffb008943a1ee743e0d65",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "Fat Valentine Hair",
+    "pos": 140737490337792,
+    "shortLink": "jcmt5ULB",
+    "shortUrl": "https://trello.com/c/jcmt5ULB",
+    "url": "https://trello.com/c/jcmt5ULB/524-fat-valentine-hair"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

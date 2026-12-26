@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 8646,
+      "date": "2026-12-26T18:22:11.500Z",
+      "id": "6b3005d308377ab1e4a1cc0d",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b3005a54168123545b8c246/attachments/6b3005d308377ab1e4a1cc0d/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-26T18:25:22.029Z",
+    "desc": "# Obtainable from: [https://trello.com/c/0bt8QFbe/501-outfitter](https://trello.com/c/0bt8QFbe/501-outfitter \"smartCard-inline\")\n\n---\n\n### When worn:\n\n### +2 Ability\n\n### +3 Health\n\n### +25% The Chosen: A thrown object has a chance to pass by you without hurting you, once every 35 seconds",
+    "id": "6b3005a54168123545b8c246",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "Lucy Steel Hair",
+    "pos": 140737490714624,
+    "shortLink": "WT5bgE4J",
+    "shortUrl": "https://trello.com/c/WT5bgE4J",
+    "url": "https://trello.com/c/WT5bgE4J/547-lucy-steel-hair"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

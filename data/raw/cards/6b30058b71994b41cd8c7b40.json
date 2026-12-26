@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 10292,
+      "date": "2026-12-26T18:21:09.291Z",
+      "id": "6b30059527da8900f6b04445",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b30058b71994b41cd8c7b40/attachments/6b30059527da8900f6b04445/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-26T18:24:43.139Z",
+    "desc": "# Obtainable from: [https://trello.com/c/0bt8QFbe/501-outfitter](https://trello.com/c/0bt8QFbe/501-outfitter \"smartCard-inline\")\n\n---\n\n### When worn:\n\n### +7 Ability\n\n### +100 studs of Lantern light: Light the area around you while the equipped lantern is visible",
+    "id": "6b30058b71994b41cd8c7b40",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "Lantern",
+    "pos": 140737490698240,
+    "shortLink": "46c9eF6X",
+    "shortUrl": "https://trello.com/c/46c9eF6X",
+    "url": "https://trello.com/c/46c9eF6X/546-lantern"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

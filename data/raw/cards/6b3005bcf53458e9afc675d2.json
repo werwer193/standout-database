@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 10408,
+      "date": "2026-12-26T18:23:02.101Z",
+      "id": "6b300606ae12a5d9737d3c58",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b3005bcf53458e9afc675d2/attachments/6b300606ae12a5d9737d3c58/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-26T18:28:32.238Z",
+    "desc": "# Obtainable from: [https://trello.com/c/0bt8QFbe/501-outfitter](https://trello.com/c/0bt8QFbe/501-outfitter \"smartCard-inline\")\n\n---\n\n### When worn:\n\n### +5 Ability\n\n### +8 Health\n\n### +5% EX damage: Deal more damage with EX skills\n\n### +8% Headshot resistance",
+    "id": "6b3005bcf53458e9afc675d2",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "Magent Magent Hat",
+    "pos": 140737490763776,
+    "shortLink": "hbYZQY46",
+    "shortUrl": "https://trello.com/c/hbYZQY46",
+    "url": "https://trello.com/c/hbYZQY46/550-magent-magent-hat"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

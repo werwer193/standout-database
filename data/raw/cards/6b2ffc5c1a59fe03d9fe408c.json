@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 7325,
+      "date": "2026-12-26T17:42:08.203Z",
+      "id": "6b2ffc70a7186591452402f6",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b2ffc5c1a59fe03d9fe408c/attachments/6b2ffc70a7186591452402f6/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-26T17:44:18.229Z",
+    "desc": "# Craftable from: [https://trello.com/c/Lju286uP/520-tent](https://trello.com/c/Lju286uP/520-tent \"smartCard-inline\")\n\n---\n\n### When worn:\n\n### +6 Health\n\n### +60% less night chill",
+    "id": "6b2ffc5c1a59fe03d9fe408c",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "Furred Hat",
+    "pos": 140737490386944,
+    "shortLink": "utBhvYjp",
+    "shortUrl": "https://trello.com/c/utBhvYjp",
+    "url": "https://trello.com/c/utBhvYjp/527-furred-hat"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

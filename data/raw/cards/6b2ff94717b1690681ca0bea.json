@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 38303,
+      "date": "2026-12-26T17:29:08.164Z",
+      "id": "6b2ff964d07b6bcd5af8a335",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b2ff94717b1690681ca0bea/attachments/6b2ff964d07b6bcd5af8a335/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-26T17:30:04.403Z",
+    "desc": "# Given to you at the start of the Steel Block Run race\n\n---\n\n## Unfold the map to find the start, finish, your tent, loose Corpse Parts, and any dynamite somebody has found",
+    "id": "6b2ff94717b1690681ca0bea",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd47",
+    "labels": [],
+    "name": "Course Map",
+    "pos": 140737488781312,
+    "shortLink": "oWXaDKrE",
+    "shortUrl": "https://trello.com/c/oWXaDKrE",
+    "url": "https://trello.com/c/oWXaDKrE/522-course-map"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd47",
+    "name": "Items",
+    "pos": 40960
+  }
+}

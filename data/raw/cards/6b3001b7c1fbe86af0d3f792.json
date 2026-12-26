@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 9838,
+      "date": "2026-12-26T18:04:58.243Z",
+      "id": "6b3001ca637aca91caa42727",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b3001b7c1fbe86af0d3f792/attachments/6b3001ca637aca91caa42727/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-26T18:06:30.019Z",
+    "desc": "# Obtainable from: [https://trello.com/c/0bt8QFbe/501-outfitter](https://trello.com/c/0bt8QFbe/501-outfitter \"smartCard-inline\")\n\n---\n\n### When worn:\n\n### +7 Ability\n\n### +3 Health\n\n### +3% Gauge capacity: Increases the capacity of supported ability gauges",
+    "id": "6b3001b7c1fbe86af0d3f792",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "Hot Pants Hat",
+    "pos": 140737490567168,
+    "shortLink": "AZ4JCUzZ",
+    "shortUrl": "https://trello.com/c/AZ4JCUzZ",
+    "url": "https://trello.com/c/AZ4JCUzZ/538-hot-pants-hat"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

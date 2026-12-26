@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 15268,
+      "date": "2026-12-26T19:54:09.249Z",
+      "id": "6b301b614aaa60919e42dce8",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b301ab06160541ccbfe497f/attachments/6b301b614aaa60919e42dce8/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-26T20:35:27.950Z",
+    "desc": "# Obtainable from: [https://trello.com/c/PLsLWfVG/580-lucy-steel](https://trello.com/c/PLsLWfVG/580-lucy-steel \"smartCard-inline\")\n\n### Can also be obtained by winning [https://trello.com/c/TUlNSyZg/345-steel-block-run](https://trello.com/c/TUlNSyZg/345-steel-block-run \"smartCard-inline\") at a low chance\n\n---\n\n### When worn (in main-game):\n\n### +Sacred Guard: Stop three shots to your back per life, spending one charge per volley of torso hits\n\n---\n\n### When merged (in SBR):\n\n### +Sacred Guard: Stop three body shots from behind per stage",
+    "id": "6b301ab06160541ccbfe497f",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "Saint's Ribcage",
+    "pos": 140737491271680,
+    "shortLink": "IVuXGPQf",
+    "shortUrl": "https://trello.com/c/IVuXGPQf",
+    "url": "https://trello.com/c/IVuXGPQf/590-saints-ribcage"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

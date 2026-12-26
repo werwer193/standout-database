@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 6556,
+      "date": "2026-12-26T18:01:13.327Z",
+      "id": "6b3000e9b0320304ffe758ae",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b3000bad2caad9ace21346f/attachments/6b3000e9b0320304ffe758ae/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-26T18:03:04.873Z",
+    "desc": "# Craftable from: [https://trello.com/c/Lju286uP/520-tent](https://trello.com/c/Lju286uP/520-tent \"smartCard-inline\")\n\n---\n\n### When worn:\n\n### +8 Health\n\n### +45% less thirst\n\n### +45% less night chill",
+    "id": "6b3000bad2caad9ace21346f",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "Hide Vest",
+    "pos": 140737490550784,
+    "shortLink": "pZ6ucE6K",
+    "shortUrl": "https://trello.com/c/pZ6ucE6K",
+    "url": "https://trello.com/c/pZ6ucE6K/537-hide-vest"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

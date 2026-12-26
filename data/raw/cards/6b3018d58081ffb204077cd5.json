@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 25162,
+      "date": "2026-12-26T19:43:20.510Z",
+      "id": "6b3018d8cbc6c6ba5c136fb2",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b3018d58081ffb204077cd5/attachments/6b3018d8cbc6c6ba5c136fb2/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-26T19:47:06.487Z",
+    "desc": "# Use in main-game to awaken a Part 7 Stand, with a 10% chance of obtaining the _Pinnacles_ Tusk or D4C\n\n---\n\n## You can obtain them by:\n\n## Winning [https://trello.com/c/TUlNSyZg/345-steel-block-run](https://trello.com/c/TUlNSyZg/345-steel-block-run \"smartCard-inline\")\n\n## Finding one in Santa Hubert’s presents\n\n## Buy them from Christmas/SBR packs\n\n## Buy one from [https://trello.com/c/PLsLWfVG/580-lucy-steel](https://trello.com/c/PLsLWfVG/580-lucy-steel \"smartCard-inline\") for 3,500 Bucks",
+    "id": "6b3018d58081ffb204077cd5",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd47",
+    "labels": [],
+    "name": "Corpse Part",
+    "pos": 140737488797696,
+    "shortLink": "Rx74PVXs",
+    "shortUrl": "https://trello.com/c/Rx74PVXs",
+    "url": "https://trello.com/c/Rx74PVXs/581-corpse-part"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd47",
+    "name": "Items",
+    "pos": 40960
+  }
+}

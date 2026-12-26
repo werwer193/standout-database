@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 14270,
+      "date": "2026-12-26T18:05:10.476Z",
+      "id": "6b3001d654b6d5ad69a210ab",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b3001bbfbf75b1f82876b37/attachments/6b3001d654b6d5ad69a210ab/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-26T18:12:05.644Z",
+    "desc": "# Obtainable from: [https://trello.com/c/0bt8QFbe/501-outfitter](https://trello.com/c/0bt8QFbe/501-outfitter \"smartCard-inline\")\n\n---\n\n### When worn:\n\n### +7 Ability\n\n### +4 Strength\n\n### +8% Camera steering: Improve camera steering on Tornado Overdrive, Sendo Wave Kick, Blind Shots, Guided Bullet, and Body Projectile\n\n### _Full Hot Pants Set (Jacket + Pants):_\n\n### +20% Disguise duration\n\n### +7% Disguised defense\n\n### +7% Disguised damage\n\n### +Whipped Cream",
+    "id": "6b3001bbfbf75b1f82876b37",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "Hot Pants Jacket",
+    "pos": 140737490583552,
+    "shortLink": "zcEycbNR",
+    "shortUrl": "https://trello.com/c/zcEycbNR",
+    "url": "https://trello.com/c/zcEycbNR/539-hot-pants-jacket"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 11365,
+      "date": "2026-12-26T17:50:50.711Z",
+      "id": "6b2ffe7aeacdb09024fdf1ed",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b2ffe480b90741b1736e517/attachments/6b2ffe7aeacdb09024fdf1ed/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-26T17:56:49.700Z",
+    "desc": "# Obtainable from: [https://trello.com/c/0bt8QFbe/501-outfitter](https://trello.com/c/0bt8QFbe/501-outfitter \"smartCard-inline\")\n\n---\n\n### When worn:\n\n### +4 Ability\n\n### +10% Spin status duration: status effects from your Spin moves last longer, including _Infinite Spin_",
+    "id": "6b2ffe480b90741b1736e517",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "Gyro Zeppeli Cape",
+    "pos": 140737490436096,
+    "shortLink": "LmmpAR61",
+    "shortUrl": "https://trello.com/c/LmmpAR61",
+    "url": "https://trello.com/c/LmmpAR61/530-gyro-zeppeli-cape"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

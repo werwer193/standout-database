@@ -1,0 +1,57 @@
+{
+  "attachments": [
+    {
+      "bytes": 251656,
+      "date": "2026-12-26T19:42:06.806Z",
+      "id": "6b30188e2b65eabde092f436",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b30188be56eb5322778ec82/attachments/6b30188e2b65eabde092f436/download/image.png"
+    },
+    {
+      "bytes": 19717,
+      "date": "2026-12-26T19:48:38.999Z",
+      "id": "6b301a16a9c5d2a0f05a3382",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488371712,
+      "url": "https://trello.com/1/cards/6b30188be56eb5322778ec82/attachments/6b301a16a9c5d2a0f05a3382/download/image.png"
+    },
+    {
+      "bytes": 19070,
+      "date": "2026-12-26T19:49:00.740Z",
+      "id": "6b301a2c7a414214b865fae1",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488388096,
+      "url": "https://trello.com/1/cards/6b30188be56eb5322778ec82/attachments/6b301a2c7a414214b865fae1/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-26T19:49:15.311Z",
+    "desc": "# Pay 3,500 Bucks to get a [https://trello.com/c/Rx74PVXs/581-corpse-part](https://trello.com/c/Rx74PVXs/581-corpse-part \"smartCard-inline\")\n\n![image.webp](https://trello.com/1/cards/6b30188be56eb5322778ec82/attachments/6b301a16a9c5d2a0f05a3382/previews/6b301a17a9c5d2a0f05a3396/download/image.webp)\n\n---\n\n# You can spend 2 Corpse Parts to buy any of the Saint Corpse accessories, and having all 13 allows you to unlock D4C’s hidden _Love Train_ ability.\n\n![image.webp](https://trello.com/1/cards/6b30188be56eb5322778ec82/attachments/6b301a2c7a414214b865fae1/previews/6b301a2d7a414214b865fb01/download/image.webp)",
+    "id": "6b30188be56eb5322778ec82",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd4a",
+    "labels": [],
+    "name": "Lucy Steel",
+    "pos": 140737488773120,
+    "shortLink": "PLsLWfVG",
+    "shortUrl": "https://trello.com/c/PLsLWfVG",
+    "url": "https://trello.com/c/PLsLWfVG/580-lucy-steel"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd4a",
+    "name": "NPCs",
+    "pos": 98304
+  }
+}

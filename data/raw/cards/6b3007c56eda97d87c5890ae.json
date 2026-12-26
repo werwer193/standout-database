@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 13595,
+      "date": "2026-12-26T18:31:52.988Z",
+      "id": "6b300818f12f15339f62d2c5",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b3007c56eda97d87c5890ae/attachments/6b300818f12f15339f62d2c5/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-26T18:35:57.018Z",
+    "desc": "# Obtainable from: [https://trello.com/c/0bt8QFbe/501-outfitter](https://trello.com/c/0bt8QFbe/501-outfitter \"smartCard-inline\")\n\n---\n\n### When worn:\n\n### +14 Ability\n\n### +3 Health\n\n### _Full Mike-O Set (Jacket + Pants):_\n\n### +10 Ability\n\n### +10% Balloon damage",
+    "id": "6b3007c56eda97d87c5890ae",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "Mike-O Jacket",
+    "pos": 140737490812928,
+    "shortLink": "YAlx7fhE",
+    "shortUrl": "https://trello.com/c/YAlx7fhE",
+    "url": "https://trello.com/c/YAlx7fhE/553-mike-o-jacket"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

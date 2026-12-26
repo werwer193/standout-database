@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 13279,
+      "date": "2026-12-26T17:41:53.153Z",
+      "id": "6b2ffc612912f2fb93684184",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b2ffc5a9f215bbf4d01f839/attachments/6b2ffc612912f2fb93684184/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-26T17:43:23.327Z",
+    "desc": "# Craftable from: [https://trello.com/c/Lju286uP/520-tent](https://trello.com/c/Lju286uP/520-tent \"smartCard-inline\")\n\n---\n\n### When worn:\n\n### +5 Ability\n\n### +40% less chill\n\n### +15% less hunger",
+    "id": "6b2ffc5a9f215bbf4d01f839",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "Fur Hat",
+    "pos": 140737490370560,
+    "shortLink": "lAEGkwu5",
+    "shortUrl": "https://trello.com/c/lAEGkwu5",
+    "url": "https://trello.com/c/lAEGkwu5/526-fur-hat"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

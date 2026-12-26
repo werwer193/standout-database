@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 9187,
+      "date": "2026-12-26T16:41:24.575Z",
+      "id": "6b2fee34694591fabcc5a12c",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b2fee038f26db916bf7260a/attachments/6b2fee34694591fabcc5a12c/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-26T16:46:20.210Z",
+    "desc": "# Obtainable from: [https://trello.com/c/0bt8QFbe/501-outfitter](https://trello.com/c/0bt8QFbe/501-outfitter \"smartCard-inline\")\n\n---\n\n### When worn:\n\n### +6 Ability\n\n### +3 Strength\n\n### +3 Health\n\n### _Shot Sprint_: After a bullet hits, sprint speed changes from +10% to -5% over four seconds",
+    "id": "6b2fee038f26db916bf7260a",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "Andre Boom Boom Pants",
+    "pos": 140737490059264,
+    "shortLink": "K6bxME5d",
+    "shortUrl": "https://trello.com/c/K6bxME5d",
+    "url": "https://trello.com/c/K6bxME5d/504-andre-boom-boom-pants"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

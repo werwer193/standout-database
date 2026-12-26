@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 8076,
+      "date": "2026-12-26T17:01:47.772Z",
+      "id": "6b2ff2fbb70e30c4d0f85654",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b2ff2e4e762da8a66444cc1/attachments/6b2ff2fbb70e30c4d0f85654/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-26T17:05:44.905Z",
+    "desc": "# Obtainable from: [https://trello.com/c/0bt8QFbe/501-outfitter](https://trello.com/c/0bt8QFbe/501-outfitter \"smartCard-inline\")\n\n---\n\n### When worn:\n\n### +6 Ability\n\n### +8% Debuff duration",
+    "id": "6b2ff2e4e762da8a66444cc1",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "D-I-S-C-O Hair Clip",
+    "pos": 140737490190336,
+    "shortLink": "WmnMRlpy",
+    "shortUrl": "https://trello.com/c/WmnMRlpy",
+    "url": "https://trello.com/c/WmnMRlpy/512-d-i-s-c-o-hair-clip"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

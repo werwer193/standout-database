@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 8449,
+      "date": "2026-12-26T18:54:02.157Z",
+      "id": "6b300d4a8c18590b61ee6cba",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b300d42a6bea2e0a0d41311/attachments/6b300d4a8c18590b61ee6cba/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-26T18:54:39.656Z",
+    "desc": "# Craftable from: [https://trello.com/c/Lju286uP/520-tent](https://trello.com/c/Lju286uP/520-tent \"smartCard-inline\")\n\n---\n\n### When worn:\n\n### +5 Strength\n\n### +35% Slower hunger drain",
+    "id": "6b300d42a6bea2e0a0d41311",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "Newsboy Cap",
+    "pos": 140737491009536,
+    "shortLink": "Ygdpm0bE",
+    "shortUrl": "https://trello.com/c/Ygdpm0bE",
+    "url": "https://trello.com/c/Ygdpm0bE/566-newsboy-cap"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

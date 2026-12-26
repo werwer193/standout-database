@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 7613,
+      "date": "2026-12-26T17:02:21.785Z",
+      "id": "6b2ff31d7ab010c8e0f49b5b",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b2ff2efd9a400df83961df0/attachments/6b2ff31d7ab010c8e0f49b5b/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-26T17:05:08.756Z",
+    "desc": "# Obtainable from: [https://trello.com/c/0bt8QFbe/501-outfitter](https://trello.com/c/0bt8QFbe/501-outfitter \"smartCard-inline\")\n\n---\n\n### When worn:\n\n### +8 Ability\n\n### +4 Strength\n\n### +4 Health\n\n### _Full D-I-S-C-O Set (Jacket + Pants):_\n\n### +5 Ability\n\n### +10% Hazard damage\n\n### +5% Projectile resistance\n\n### +5% Counter damage",
+    "id": "6b2ff2efd9a400df83961df0",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "D-I-S-C-O Pants",
+    "pos": 140737490223104,
+    "shortLink": "2Osh0W2c",
+    "shortUrl": "https://trello.com/c/2Osh0W2c",
+    "url": "https://trello.com/c/2Osh0W2c/514-d-i-s-c-o-pants"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

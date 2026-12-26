@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 14520,
+      "date": "2026-12-26T19:53:33.262Z",
+      "id": "6b301b3dbf3b7e5647c5fa65",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b301add64a626048bb707bd/attachments/6b301b3dbf3b7e5647c5fa65/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-26T20:14:08.625Z",
+    "desc": "# Obtainable from: [https://trello.com/c/PLsLWfVG/580-lucy-steel](https://trello.com/c/PLsLWfVG/580-lucy-steel \"smartCard-inline\")\n\n### Can also be obtained by winning [https://trello.com/c/TUlNSyZg/345-steel-block-run](https://trello.com/c/TUlNSyZg/345-steel-block-run \"smartCard-inline\") at a low chance\n\n---\n\n### When worn (in main-game):\n\n### +Approaching You: Sprint 15% faster towards an enemy in sight within 60 studs whose back is turned to you\n\n---\n\n### When merged (in SBR):\n\n### +Walk on Water: Sprint onto water and walk on it for 12 seconds",
+    "id": "6b301add64a626048bb707bd",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "Saint's Left Leg",
+    "pos": 140737491337216,
+    "shortLink": "ayMhKgwr",
+    "shortUrl": "https://trello.com/c/ayMhKgwr",
+    "url": "https://trello.com/c/ayMhKgwr/593-saints-left-leg"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

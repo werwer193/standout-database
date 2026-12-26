@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 11615,
+      "date": "2026-12-26T19:00:11.604Z",
+      "id": "6b300ebb7858d1f036b09eda",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b300e9fc58b9bebb724e7b2/attachments/6b300ebb7858d1f036b09eda/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-26T19:02:14.719Z",
+    "desc": "# Obtainable from: [https://trello.com/c/0bt8QFbe/501-outfitter](https://trello.com/c/0bt8QFbe/501-outfitter \"smartCard-inline\")\n\n---\n\n### When worn:\n\n### +7 Ability\n\n### +7 Strength\n\n### +7 Health\n\n### _Full Pocoloco Set (Jacket + Pants):_\n\n### +Whispers From Hey Ya!",
+    "id": "6b300e9fc58b9bebb724e7b2",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "Pocoloco Jacket",
+    "pos": 140737491107840,
+    "shortLink": "WrhV88OK",
+    "shortUrl": "https://trello.com/c/WrhV88OK",
+    "url": "https://trello.com/c/WrhV88OK/572-pocoloco-jacket"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

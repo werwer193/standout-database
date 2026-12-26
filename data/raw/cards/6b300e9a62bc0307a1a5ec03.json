@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 13753,
+      "date": "2026-12-26T18:59:59.142Z",
+      "id": "6b300eaf949f4cbedf3b0351",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b300e9a62bc0307a1a5ec03/attachments/6b300eaf949f4cbedf3b0351/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-26T19:01:30.218Z",
+    "desc": "# Obtainable from: [https://trello.com/c/0bt8QFbe/501-outfitter](https://trello.com/c/0bt8QFbe/501-outfitter \"smartCard-inline\")\n\n---\n\n### When worn:\n\n### +7 Health\n\n### +3% Money earned",
+    "id": "6b300e9a62bc0307a1a5ec03",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "Pocoloco Hat",
+    "pos": 140737491091456,
+    "shortLink": "Qj1u4hY7",
+    "shortUrl": "https://trello.com/c/Qj1u4hY7",
+    "url": "https://trello.com/c/Qj1u4hY7/571-pocoloco-hat"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 14146,
+      "date": "2026-12-26T19:52:54.779Z",
+      "id": "6b301b1630cdc761733d05e3",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b301a74c2914215da29444f/attachments/6b301b1630cdc761733d05e3/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-26T20:12:51.814Z",
+    "desc": "# Obtainable from: [https://trello.com/c/PLsLWfVG/580-lucy-steel](https://trello.com/c/PLsLWfVG/580-lucy-steel \"smartCard-inline\")\n\n### Can also be obtained by winning [https://trello.com/c/TUlNSyZg/345-steel-block-run](https://trello.com/c/TUlNSyZg/345-steel-block-run \"smartCard-inline\") at a low chance\n\n---\n\n### When worn (in main-game):\n\n### +Hold Fast: Your M1s to someone’s back slows them by 25% for 2 seconds, so they can’t run from you\n\n---\n\n### When merged (in SBR):\n\n### +Golden Rotation: Reverse a drift once without losing charge",
+    "id": "6b301a74c2914215da29444f",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "Saint's Left Arm",
+    "pos": 140737491254784,
+    "shortLink": "ZkHRPh17",
+    "shortUrl": "https://trello.com/c/ZkHRPh17",
+    "url": "https://trello.com/c/ZkHRPh17/584-saints-left-arm"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

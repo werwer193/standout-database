@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 19520,
+      "date": "2026-12-26T17:50:35.088Z",
+      "id": "6b2ffe6bd316e323c10731a7",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b2ffe42a7039eee3ecc28a3/attachments/6b2ffe6bd316e323c10731a7/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-26T17:54:05.450Z",
+    "desc": "# Obtainable from: [https://trello.com/c/0bt8QFbe/501-outfitter](https://trello.com/c/0bt8QFbe/501-outfitter \"smartCard-inline\")\n\n---\n\n### When worn:\n\n### +13 Ability\n\n### +6 Strength\n\n### +5 Health\n\n### _Full Gyro Zeppeli Alternate Set (Jacket + Pants):_\n\n### +8% Spin damage\n\n### +10% Spin charge speed",
+    "id": "6b2ffe42a7039eee3ecc28a3",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "Gyro Zeppeli Alternate Pants",
+    "pos": 140737490419712,
+    "shortLink": "BueSiuLY",
+    "shortUrl": "https://trello.com/c/BueSiuLY",
+    "url": "https://trello.com/c/BueSiuLY/529-gyro-zeppeli-alternate-pants"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}
