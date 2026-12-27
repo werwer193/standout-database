@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 11800,
+      "date": "2026-12-27T02:58:23.312Z",
+      "id": "6b307ecf4978fc1141bdaa88",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b307ec77241d76ff7bbdb78/attachments/6b307ecf4978fc1141bdaa88/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-27T03:02:30.271Z",
+    "desc": "# Craftable from: [https://trello.com/c/Lju286uP/520-tent](https://trello.com/c/Lju286uP/520-tent \"smartCard-inline\")\n\n---\n\n### Holds 3 drinks that restore 35 thirst and cool you, and you can restore them with cactus on foot. A river/lake refills all.\n\n---\n\n### Not to be confused with: [https://trello.com/c/LJ29If8h/608-canteen](https://trello.com/c/LJ29If8h/608-canteen \"smartCard-inline\")",
+    "id": "6b307ec77241d76ff7bbdb78",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd47",
+    "labels": [],
+    "name": "Canteen",
+    "pos": 140737488814080,
+    "shortLink": "R5z96FLb",
+    "shortUrl": "https://trello.com/c/R5z96FLb",
+    "url": "https://trello.com/c/R5z96FLb/609-canteen"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd47",
+    "name": "Items",
+    "pos": 40960
+  }
+}

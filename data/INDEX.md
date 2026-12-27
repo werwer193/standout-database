@@ -338,6 +338,7 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - Star Platinum | data/cards/6af25325efcf475a0337cd93.md | https://trello.com/c/MMUX7vzF
 - Weather Report | data/cards/6b0df7ac94b3a8e59a401510.md | https://trello.com/c/or7on8Hf
 - Tusk | data/cards/6b2013936492a4dcfd7a5d10.md | https://trello.com/c/QMTi2YGG
+- D4C | data/cards/6b20139492928127aa5a93f1.md | https://trello.com/c/FKBqTJV6
 
 ## placeholder
 
@@ -630,7 +631,6 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - Yellow Temperance Revamp | data/cards/6b28310d664717d7e24bc8e9.md | https://trello.com/c/wMUCXd3t
 - Metallica | data/cards/6af77ccbba0f54b61330555c.md | https://trello.com/c/116ZRId8
 - Wrecking Ball | data/cards/6b20139a66053a2d0599f030.md | https://trello.com/c/SJ5lzBBc
-- D4C | data/cards/6b20139492928127aa5a93f1.md | https://trello.com/c/FKBqTJV6
 - Hierophant Green | data/cards/6b12ee5ac416a089fde29874.md | https://trello.com/c/jhqMntvU
 - Stand Homes (archived) | data/cards/6b1296eddbb6ee7edf8129b0.md | https://trello.com/c/37CrIECL
 - Hierophant Green (archived) | data/cards/6b0f23e76b8ec96db7116a70.md | https://trello.com/c/b2BUtJSE
@@ -757,6 +757,7 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - Cooking Kit | data/cards/6b2ff9446ff764dbdf2e62fb.md | https://trello.com/c/VS56ksOx
 - Course Map | data/cards/6b2ff94717b1690681ca0bea.md | https://trello.com/c/oWXaDKrE
 - Corpse Part | data/cards/6b3018d58081ffb204077cd5.md | https://trello.com/c/Rx74PVXs
+- Canteen | data/cards/6b307ec77241d76ff7bbdb78.md | https://trello.com/c/R5z96FLb
 
 ## Accessories
 
@@ -875,6 +876,7 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - Benjamin Boom Boom Jacket | data/cards/6b2ff14d48322873ae736987.md | https://trello.com/c/mdLOPHYK
 - Benjamin Boom Boom Pants | data/cards/6b2ff153523a76b60166668d.md | https://trello.com/c/pW0SoFPU
 - Benjamin Boom Boom Metal Jaw | data/cards/6b2ff15882b50d79e6b33362.md | https://trello.com/c/kpfLM1GX
+- Canteen | data/cards/6b307dfe3745fdc3ac222278.md | https://trello.com/c/LJ29If8h
 - D-I-S-C-O Hair Clip | data/cards/6b2ff2e4e762da8a66444cc1.md | https://trello.com/c/WmnMRlpy
 - D-I-S-C-O Jacket | data/cards/6b2ff2ea2ad0ba6d74dc5404.md | https://trello.com/c/smCBWDHt
 - D-I-S-C-O Pants | data/cards/6b2ff2efd9a400df83961df0.md | https://trello.com/c/2Osh0W2c
@@ -953,6 +955,21 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - Saint's Pelvis | data/cards/6b301ac2dd6f4ffc77ff241b.md | https://trello.com/c/DjdCkokd
 - Saint's Left Leg | data/cards/6b301add64a626048bb707bd.md | https://trello.com/c/ayMhKgwr
 - Saint's Right Leg | data/cards/6b301ae6be7e02a722e1cbca.md | https://trello.com/c/7zSRU6Pu
+- Sandman Jacket | data/cards/6b307b559be9f8de0b0982ee.md | https://trello.com/c/XbN4nONG
+- Sandman Pants | data/cards/6b307b57fd0ee391430a853d.md | https://trello.com/c/DRqQCUNj
+- Skinny Valentine Jacket | data/cards/6b307be7a30a29958bc53c08.md | https://trello.com/c/QnbuVlzp
+- Steven Steel Alternate Jacket | data/cards/6b307c582cbee877e806a45e.md | https://trello.com/c/oJZ1ap7j
+- Steven Steel Alternate Pants | data/cards/6b307c5d5cd5190908b0ed91.md | https://trello.com/c/s1FHAFxD
+- Steven Steel Glasses | data/cards/6b307c62d5be97375adccef0.md | https://trello.com/c/ekGDnjEd
+- Steven Steel Jacket | data/cards/6b307c6a0a4ae0f141cc5fac.md | https://trello.com/c/sb44hKW7
+- Steven Steel Pants | data/cards/6b307c6ed798bd7ef9d43649.md | https://trello.com/c/9HsOIijl
+- Stroheim Eyepiece | data/cards/6b307d561af23c7106e4977b.md | https://trello.com/c/c7fdZIT9
+- Stroheim Jacket | data/cards/6b307d594f8cc9d842165228.md | https://trello.com/c/yqDOCwM5
+- Stroheim Pants | data/cards/6b307d5de7d446468263dd9a.md | https://trello.com/c/N6LJPC9E
+- Valentine Pants | data/cards/6b307d680af83502ccb228ff.md | https://trello.com/c/er6UFN5V
+- Waterskin | data/cards/6b307d72bef676eb9256e8cb.md | https://trello.com/c/I4zGkHOO
+- Wekapipo Jacket | data/cards/6b3080df1fb28c027fcf0660.md | https://trello.com/c/U539GXOu
+- Wekapipo Pants | data/cards/6b3080e4d57819314a190d72.md | https://trello.com/c/0ODd4tSV
 
 ## Gardening / Gardening Items
 

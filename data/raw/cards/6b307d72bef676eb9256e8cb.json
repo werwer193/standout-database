@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 5491,
+      "date": "2026-12-27T02:56:02.943Z",
+      "id": "6b307e429f791a2b13ec237b",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b307d72bef676eb9256e8cb/attachments/6b307e429f791a2b13ec237b/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-27T02:56:49.686Z",
+    "desc": "# Obtainable from: [https://trello.com/c/0bt8QFbe/501-outfitter](https://trello.com/c/0bt8QFbe/501-outfitter \"smartCard-inline\")\n\n---\n\n### When worn:\n\n### +5 Ability\n\n### +5 Health\n\n### +3% Recovery: Increase skill and consumable healing without affecting passive regen, restoration, or Rokaka exchanges",
+    "id": "6b307d72bef676eb9256e8cb",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "Waterskin",
+    "pos": 140737491566592,
+    "shortLink": "I4zGkHOO",
+    "shortUrl": "https://trello.com/c/I4zGkHOO",
+    "url": "https://trello.com/c/I4zGkHOO/607-waterskin"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

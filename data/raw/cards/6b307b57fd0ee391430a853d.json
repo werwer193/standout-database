@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 6303,
+      "date": "2026-12-27T02:43:56.169Z",
+      "id": "6b307b6c8f8849932e8c8550",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b307b57fd0ee391430a853d/attachments/6b307b6c8f8849932e8c8550/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-27T02:44:54.849Z",
+    "desc": "# Obtainable from: [https://trello.com/c/0bt8QFbe/501-outfitter](https://trello.com/c/0bt8QFbe/501-outfitter \"smartCard-inline\")\n\n---\n\n### When worn:\n\n### +9 Ability\n\n### +2 Strength\n\n### +3 Health\n\n### _Full Sandman Jacket Set (Jacket + Pants):_\n\n### +5 Ability\n\n### +10% Walkspeed",
+    "id": "6b307b57fd0ee391430a853d",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "Sandman Pants",
+    "pos": 140737491386368,
+    "shortLink": "DRqQCUNj",
+    "shortUrl": "https://trello.com/c/DRqQCUNj",
+    "url": "https://trello.com/c/DRqQCUNj/596-sandman-pants"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

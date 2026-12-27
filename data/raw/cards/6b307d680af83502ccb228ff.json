@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 12061,
+      "date": "2026-12-27T03:06:47.878Z",
+      "id": "6b3080c7f654f0ff4f71664a",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b307d680af83502ccb228ff/attachments/6b3080c7f654f0ff4f71664a/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-27T03:08:50.345Z",
+    "desc": "# Obtainable from: [https://trello.com/c/0bt8QFbe/501-outfitter](https://trello.com/c/0bt8QFbe/501-outfitter \"smartCard-inline\")\n\n---\n\n### When worn:\n\n### _Full Skinny Valentine Set (Skinny Valentine Jacket + Valentine Pants):_\n\n### +10 Ability\n\n### +5 Strength\n\n### +8 Health\n\n### +5 seconds Love Train duration\n\n### +5% Clone damage\n\n### +3 seconds Clone duration\n\n### _Full Fat Valentine Set (Fat Valentine Jacket + Valentine Pants):_\n\n### +15 Ability\n\n### -10 Strength\n\n### -5 Health\n\n### +5% Gun damage\n\n### +10% Attack damage\n\n### +5% M1 slowdown\n\n### +5% Money earned",
+    "id": "6b307d680af83502ccb228ff",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "Valentine Pants",
+    "pos": 140737491550208,
+    "shortLink": "er6UFN5V",
+    "shortUrl": "https://trello.com/c/er6UFN5V",
+    "url": "https://trello.com/c/er6UFN5V/606-valentine-pants"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

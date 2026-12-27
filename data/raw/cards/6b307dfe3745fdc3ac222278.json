@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 5209,
+      "date": "2026-12-27T02:55:02.725Z",
+      "id": "6b307e06c2914215daa7f3e0",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b307dfe3745fdc3ac222278/attachments/6b307e06c2914215daa7f3e0/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-27T03:00:50.531Z",
+    "desc": "# Obtainable from: [https://trello.com/c/0bt8QFbe/501-outfitter](https://trello.com/c/0bt8QFbe/501-outfitter \"smartCard-inline\")\n\n---\n\n### When worn:\n\n### +3 Ability\n\n### +7 Health\n\n### +5% Heat resistance\n\n---\n\n### Not to be confused with: [https://trello.com/c/R5z96FLb/609-canteen](https://trello.com/c/R5z96FLb/609-canteen \"smartCard-inline\")",
+    "id": "6b307dfe3745fdc3ac222278",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "Canteen",
+    "pos": 140737490182144,
+    "shortLink": "LJ29If8h",
+    "shortUrl": "https://trello.com/c/LJ29If8h",
+    "url": "https://trello.com/c/LJ29If8h/608-canteen"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

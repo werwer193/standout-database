@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 18172,
+      "date": "2026-12-27T03:07:32.403Z",
+      "id": "6b3080f496681967a214b9e7",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b3080e4d57819314a190d72/attachments/6b3080f496681967a214b9e7/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-27T03:10:04.519Z",
+    "desc": "# Obtainable from: [https://trello.com/c/0bt8QFbe/501-outfitter](https://trello.com/c/0bt8QFbe/501-outfitter \"smartCard-inline\")\n\n---\n\n### When worn:\n\n### +10 Ability\n\n### +8 Strength\n\n### +2 Health\n\n### _Full Wekapipo Set (Jacket + Pants):_\n\n### +5 Ability\n\n### +7% Specialty damage\n\n### +15% EX gain",
+    "id": "6b3080e4d57819314a190d72",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "Wekapipo Pants",
+    "pos": 140737491599360,
+    "shortLink": "0ODd4tSV",
+    "shortUrl": "https://trello.com/c/0ODd4tSV",
+    "url": "https://trello.com/c/0ODd4tSV/611-wekapipo-pants"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

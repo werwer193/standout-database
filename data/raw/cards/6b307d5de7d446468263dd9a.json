@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 18273,
+      "date": "2026-12-27T03:05:38.771Z",
+      "id": "6b3080829ec5c45e69d7864a",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b307d5de7d446468263dd9a/attachments/6b3080829ec5c45e69d7864a/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-27T03:06:32.683Z",
+    "desc": "# Obtainable from: [https://trello.com/c/0bt8QFbe/501-outfitter](https://trello.com/c/0bt8QFbe/501-outfitter \"smartCard-inline\")\n\n---\n\n### When worn:\n\n### +5 Ability\n\n### +7 Health\n\n### _Full Stroheim Set (Jacket + Pants + Stroheim Eyepiece):_\n\n### +17% Damage resistance",
+    "id": "6b307d5de7d446468263dd9a",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "Stroheim Pants",
+    "pos": 140737491533824,
+    "shortLink": "N6LJPC9E",
+    "shortUrl": "https://trello.com/c/N6LJPC9E",
+    "url": "https://trello.com/c/N6LJPC9E/605-stroheim-pants"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

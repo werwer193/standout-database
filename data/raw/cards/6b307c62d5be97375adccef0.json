@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 4286,
+      "date": "2026-12-27T02:48:42.425Z",
+      "id": "6b307c8acbc6c6ba5ca011cc",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b307c62d5be97375adccef0/attachments/6b307c8acbc6c6ba5ca011cc/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-27T02:51:08.673Z",
+    "desc": "# Obtainable from: [https://trello.com/c/0bt8QFbe/501-outfitter](https://trello.com/c/0bt8QFbe/501-outfitter \"smartCard-inline\")\n\n---\n\n### When worn:\n\n### +3 Ability\n\n### +10% Crowd Pleaser: You and your party deal more damage to NPCs, and wearing it more than once in a party adds nothing\n\n### +5% Money earned",
+    "id": "6b307c62d5be97375adccef0",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "Steven Steel Glasses",
+    "pos": 140737491451904,
+    "shortLink": "ekGDnjEd",
+    "shortUrl": "https://trello.com/c/ekGDnjEd",
+    "url": "https://trello.com/c/ekGDnjEd/600-steven-steel-glasses"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

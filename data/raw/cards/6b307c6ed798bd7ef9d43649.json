@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 6313,
+      "date": "2026-12-27T02:49:05.157Z",
+      "id": "6b307ca1dbdf6aa260915bf6",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b307c6ed798bd7ef9d43649/attachments/6b307ca1dbdf6aa260915bf6/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-27T02:51:45.337Z",
+    "desc": "# Obtainable from: [https://trello.com/c/0bt8QFbe/501-outfitter](https://trello.com/c/0bt8QFbe/501-outfitter \"smartCard-inline\")\n\n---\n\n### When worn:\n\n### +4 Ability\n\n### +4 Strength\n\n### +7 Health\n\n### _Full Steven Steel Set (Jacket + Pants):_\n\n### _+5 Health_\n\n### _+5% Money earned_",
+    "id": "6b307c6ed798bd7ef9d43649",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "Steven Steel Pants",
+    "pos": 140737491484672,
+    "shortLink": "9HsOIijl",
+    "shortUrl": "https://trello.com/c/9HsOIijl",
+    "url": "https://trello.com/c/9HsOIijl/602-steven-steel-pants"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

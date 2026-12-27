@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 12648,
+      "date": "2026-12-27T03:05:13.306Z",
+      "id": "6b308069b8ddd4a39056019c",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b307d561af23c7106e4977b/attachments/6b308069b8ddd4a39056019c/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-27T03:05:16.442Z",
+    "desc": "# Obtainable from: [https://trello.com/c/0bt8QFbe/501-outfitter](https://trello.com/c/0bt8QFbe/501-outfitter \"smartCard-inline\")\n\n---\n\n### When worn:\n\n### +15% Gun accuracy\n\n### _Full Stroheim Set (Jacket + Pants + Stroheim Eyepiece):_\n\n### +17% Damage resistance",
+    "id": "6b307d561af23c7106e4977b",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "Stroheim Eyepiece",
+    "pos": 140737491501056,
+    "shortLink": "c7fdZIT9",
+    "shortUrl": "https://trello.com/c/c7fdZIT9",
+    "url": "https://trello.com/c/c7fdZIT9/603-stroheim-eyepiece"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

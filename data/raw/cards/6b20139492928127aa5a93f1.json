@@ -1,13 +1,44 @@
 {
-  "attachments": [],
+  "attachments": [
+    {
+      "bytes": 414498,
+      "date": "2026-12-27T03:13:17.908Z",
+      "id": "6b30824df15a785977d788ad",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b20139492928127aa5a93f1/attachments/6b30824df15a785977d788ad/download/image.png"
+    },
+    {
+      "bytes": 74979,
+      "date": "2026-12-27T03:16:05.156Z",
+      "id": "6b3082f57154f2fb1d1c0194",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488371712,
+      "url": "https://trello.com/1/cards/6b20139492928127aa5a93f1/attachments/6b3082f57154f2fb1d1c0194/download/image.png"
+    },
+    {
+      "bytes": 489779,
+      "date": "2026-12-27T03:16:46.261Z",
+      "id": "6b30831e1db3b0400c317f90",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488388096,
+      "url": "https://trello.com/1/cards/6b20139492928127aa5a93f1/attachments/6b30831e1db3b0400c317f90/download/image.png"
+    }
+  ],
   "card": {
     "closed": false,
-    "dateLastActivity": "2026-12-14T16:06:34.752Z",
-    "desc": "",
+    "dateLastActivity": "2026-12-27T05:11:49.920Z",
+    "desc": "## Lore:\n\n**The Stand of Funny Valentine. Caught between his flag and the ground, Valentine can slip into a parallel world and bring people or objects back with him. There are countless Valentines, but only one Dirty Deeds Done Dirt Cheap. When one Valentine is morally wounded, he can pass the Stand and his memories to another.**\n\n### **To unlock the 3rd EX skill, LOVE TRAIN:** [https://trello.com/c/PLsLWfVG/580-lucy-steel](https://trello.com/c/PLsLWfVG/580-lucy-steel \"smartCard-inline\")\n\n---\n\n![image.webp](https://trello.com/1/cards/6b20139492928127aa5a93f1/attachments/6b3082f57154f2fb1d1c0194/previews/6b3082f57154f2fb1d1c01ab/download/image.webp)\n\n### **Pose:**\n\n![image.webp](https://trello.com/1/cards/6b20139492928127aa5a93f1/attachments/6b30831e1db3b0400c317f90/previews/6b30831e1db3b0400c317fb4/download/image.webp)\n\n---\n\n### **Parallel Worlds**\n\nDimension Dive and Flag Grab both dropy ou into an empty copy of the street; only the people who came with you can touch you there. You deal 10% more damage, take 10% less, and earn 20% EX faster. Posing gives no EX.\n\nEveryone comes back to the spot they’re standing on when the trip ends. The trip also ends if somebody dies or gets more than 360 studs from where you went.\n\nYour clones come with you, both ways. If someone else’s flag takes you, they stay behind and disappear. Love Train ends when you cross over. If Tusk Act 4 goes after you before it vanishes, they can pull you out of a dive.\n\n### **Self Clones**\n\nYour own clone summoned via the [3] skill, and goes after whoever hits you; or if you’re aiming at somebody when the skill is used. It carries your revolver and performs Quick Draw, about half of them hitting the head and the rest the body.\n\nDuring your combo, it holds back its last punch and won’t start an M2. If it’s already swinging one, it follows through. It has 25 HP and lasts 40 seconds, but at 266 Ability it’s 35 HP and 80 seconds respectively.\n\nEvery one comes out slightly differently, and the name overhead says which. When nobody’s fighting, it emotes along with you.\n\n### **Enemy Clones**\n\nA clone of an aimed over enemy via the [3] skill within 80 studs. The double follows you until the person it copied comes within 24 studs, before lunging at them and exploding; they ignore everyone else.\n\nWhile you’re attacking, it circles in wait. Knock them away and it lunges right after; it’ll also wait if a _Self Clone_ is punching them. Sometimes it’ll go early, then your _Self Clone_ will shoot at the grounded enemy.\n\nThe explosion can still be perfect blocked, and will leave after 40-80s (depending on Ability) if it never finds an opening. It deals 12 base damage and scales with Strength.\n\n### **Clone Mode**\n\nSwitch between copying yourself, or copying an enemy. The button shows which is on, and you start on ‘Self’ with every life.\n\n## **Moveset:**\n\n### **Barrage**\n\nD4C throws 44 punches in just under 3 seconds, with the last one going through guard and only a perfect block stopping it. It hits just as hard as Star Platinum’s regular barrage, and is the only move that can be used while piloting D4C.\n\nScales 80% Strength and 20% Ability\n\n### **Quick Draw**\n\nDraw your revolver and fire one shot, up to 120 studs. Tap to shoot as soon as your gun is out, otherwise hold to take your time for up to 4 seconds. You walk at half speed and can’t jump while aiming.\n\nAn unblocked shot stuns for 0.85 seconds and pushes them back a step.\n\nThe shot deals 8 base damage, or 12 on a headshot. Scales 80% Strength and 20% Ability.\n\n### **Clone Summon**\n\nPull out another you, or a copy of an enemy, from a parallel world. Clone Mode decides which one, and aim at an enemy within 80 studs to copy them on ‘Enemy’.\n\nYou can have two clones out at once, of any mix. They need about 2.5 seconds before they start moving. They come with you when you use Dimension Dive or Flag Grab, and stay out when you put D4C away.\n\nBy holding this skill over another clone, while having an EX bar and less than 50% HP, you can _clone swap_; swaps positions and gives the new you D4C as well. Your heal scales with the clone’s max HP, and when a clone is at max HP, you will heal to half your max HP no questions asked. If a self clone is out while you die, you will _automatically_ swap to the healthiest clone available assuming you have 3 bars of EX.\n\n### **Dimension Dive**\n\nWrap yourself in the flag and slip into a parallel world for 10 seconds. Anyone touching you comes along. Crossing over takes 0.75 seconds, and a hit before that stops it. If you tap while in the alternate dimension, you can come back early.\n\nBy holding, you can instead peek into the normal world. It places a flag that your head comes up through. Hits on your head deal _triple damage_, so come back before someone reaches you.\n\n---\n\n## **EX Moves**\n\n### **Parallel Assault [2 EX]**\n\nA counter that, if struck within 18 studs in the next 0.6 seconds, catch an enemy as they’re dragged to the ground. By entering another dimension, you bring out two doubles to beat them before D4C launches them into the air. You’re invincible while attacking and you step out from one of the three spots randomly.\n\nIt catches piloted Stands too, while shots from farther away still hit you. It has 0.35 seconds of endlag.\n\nThe full counter deals 28 base damage and scales 80% Strength/20% Ability.\n\n### **Flag Grab [2 EX]**\n\nThrow the flag over an enemy up to 13 studs, dragging them into a parallel world with you. You can keep turning until the flag leaves your hand, and it goes through guard, requiring a perfect block or dodge.\n\nYou arrive up to 30 studs apart, and nobody outside can interfere for 10 seconds. Tap again to leave early, or hold to peek. Your clones follow you in. It deals 5 base damage and scales 80% Strength/20% Ability.\n\n### **LOVE TRAIN! [5 EX]**\n\nSurround yourself with light for 30 seconds, and takes 1.2 seconds to go up—getting hit stops it. While it’s up, attacks that reach your body land on someone else; knockback, statuses, and stun included. D4C has to step out of the light to attack, in which you’re vulnerable. Putting away D4C also cancels the light.\n\nHalf the time, the attacks land on the attacker, otherwise it picks a random player or NPC within 100 studs of you. Your party/clones are never picked. The _Golden Spin_ goes straight through, including Tusk Act 4.\n\nRecast the light to expend it into a 172.8 stud-long sheet that runs straight ahead, through cover, and stays for 30 seconds. A direct cut deals 20 damage, and enemies who touch it bounce off for 6 damage, at most every 0.8 seconds. Attacks that hit the sheet bounce off two, projectiles cannot pass it, and a perfect block stops the sheet. Party members/clones/Tusk Act 4 can shoot through the sheet, too.\n\nYou can bend the sheet while it stands. The sheet re-forms with a corner there, and it can stretch to 1.4 times its length at most. Bending it is free, but you can only do it once per sheet. Walk/jump into your sheet to ride it, but Tusk Act 4 can touch you in there. Forward/back steer, while holding both stops you. Pressing space releases you, and holding left/right picks the side.",
     "id": "6b20139492928127aa5a93f1",
     "idBoard": "6af25325efcf475a0337cd60",
     "idChecklists": [],
-    "idList": "6af25325efcf475a0337cd46",
+    "idList": "6af25325efcf475a0337cd3f",
     "labels": [
       {
         "color": "black_dark",
@@ -26,10 +57,28 @@
         "name": "Part 7",
         "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d80f",
         "uses": 14
+      },
+      {
+        "color": "red",
+        "id": "6af25326efcf475a0337d7fc",
+        "idBoard": "6af25325efcf475a0337cd60",
+        "idOrganization": "6af251bf1cc1611c25bfbeb4",
+        "name": "PHYSICAL",
+        "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d7fc",
+        "uses": 46
+      },
+      {
+        "color": "pink_dark",
+        "id": "6af25326efcf475a0337d813",
+        "idBoard": "6af25325efcf475a0337cd60",
+        "idOrganization": "6af251bf1cc1611c25bfbeb4",
+        "name": "SPACE",
+        "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d813",
+        "uses": 4
       }
     ],
     "name": "D4C",
-    "pos": 140737488199872,
+    "pos": 140737488404480,
     "shortLink": "FKBqTJV6",
     "shortUrl": "https://trello.com/c/FKBqTJV6",
     "url": "https://trello.com/c/FKBqTJV6/481-d4c"
@@ -38,8 +87,8 @@
   "comments": [],
   "list": {
     "closed": false,
-    "id": "6af25325efcf475a0337cd46",
-    "name": "Unfinished / In Testing / Reworking",
-    "pos": 29696
+    "id": "6af25325efcf475a0337cd3f",
+    "name": "Stands (Arrow)",
+    "pos": 16384
   }
 }

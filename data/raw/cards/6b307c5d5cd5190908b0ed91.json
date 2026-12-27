@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 19031,
+      "date": "2026-12-27T02:48:32.474Z",
+      "id": "6b307c80ec280c5bee16bd4a",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b307c5d5cd5190908b0ed91/attachments/6b307c80ec280c5bee16bd4a/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-27T02:50:27.446Z",
+    "desc": "# Obtainable from: [https://trello.com/c/0bt8QFbe/501-outfitter](https://trello.com/c/0bt8QFbe/501-outfitter \"smartCard-inline\")\n\n---\n\n### When worn:\n\n### +4 Ability\n\n### +4 Strength\n\n### +7 Health\n\n### _Full Steven Steel Alternate Set (Jacket + Pants):_\n\n### +5 Health\n\n### +3% Drop luck",
+    "id": "6b307c5d5cd5190908b0ed91",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "Steven Steel Alternate Pants",
+    "pos": 140737491435520,
+    "shortLink": "s1FHAFxD",
+    "shortUrl": "https://trello.com/c/s1FHAFxD",
+    "url": "https://trello.com/c/s1FHAFxD/599-steven-steel-alternate-pants"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

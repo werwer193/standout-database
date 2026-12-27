@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 7045,
+      "date": "2026-12-27T02:47:20.546Z",
+      "id": "6b307c387ec175349c76a756",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b307be7a30a29958bc53c08/attachments/6b307c387ec175349c76a756/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-27T02:47:25.010Z",
+    "desc": "# Obtainable from: [https://trello.com/c/0bt8QFbe/501-outfitter](https://trello.com/c/0bt8QFbe/501-outfitter \"smartCard-inline\")\n\n---\n\n### When worn:\n\n### _Full Skinny Valentine Set (Skinny Valentine Jacket + Valentine Pants):_\n\n### +10 Ability\n\n### +5 Strength\n\n### +8 Health\n\n### +5 seconds Love Train duration\n\n### +5% Clone damage\n\n### +3 seconds Clone duration",
+    "id": "6b307be7a30a29958bc53c08",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "Skinny Valentine Jacket",
+    "pos": 140737491402752,
+    "shortLink": "QnbuVlzp",
+    "shortUrl": "https://trello.com/c/QnbuVlzp",
+    "url": "https://trello.com/c/QnbuVlzp/597-skinny-valentine-jacket"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}
