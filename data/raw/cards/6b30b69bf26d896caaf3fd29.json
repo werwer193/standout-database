@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 570579,
+      "date": "2026-12-27T06:56:36.628Z",
+      "id": "6b30b6a4a72583f0f05cfd22",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b30b69bf26d896caaf3fd29/attachments/6b30b6a4a72583f0f05cfd22/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-27T07:15:18.115Z",
+    "desc": "## PRICE: $250\n\n## STATS\n\nSprint: +3%\nAccel: +0%\nStamina: -5%\nTurn: -3%\nJump: +0%\n\n### “Good all rounder”",
+    "id": "6b30b69bf26d896caaf3fd29",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6b30b6e206c3bc031473d5d3",
+    "labels": [],
+    "name": "Searse",
+    "pos": 140737488437248,
+    "shortLink": "c4ihOBi1",
+    "shortUrl": "https://trello.com/c/c4ihOBi1",
+    "url": "https://trello.com/c/c4ihOBi1/613-searse"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6b30b6e206c3bc031473d5d3",
+    "name": "Mounts",
+    "pos": 39936
+  }
+}

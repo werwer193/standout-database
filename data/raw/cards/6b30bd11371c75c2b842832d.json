@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 307396,
+      "date": "2026-12-27T07:25:40.089Z",
+      "id": "6b30bd7496041ff1eb7abea0",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b30bd11371c75c2b842832d/attachments/6b30bd7496041ff1eb7abea0/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-27T07:27:20.357Z",
+    "desc": "## Price: $350\n\n\n## STATS\nDamage: +250%\nRange: -79%\nRounds: -33%\nFire Rate: -74%\nReload: -15%\n\n### “Wide spread, 4 rounds, 165 studs”",
+    "id": "6b30bd11371c75c2b842832d",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6b30bb4e0958933477b8b835",
+    "labels": [],
+    "name": "1887 Sawed off",
+    "pos": 140737488388096,
+    "shortLink": "EuKgwpw0",
+    "shortUrl": "https://trello.com/c/EuKgwpw0",
+    "url": "https://trello.com/c/EuKgwpw0/628-1887-sawed-off"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6b30bb4e0958933477b8b835",
+    "name": "Guns",
+    "pos": 39424
+  }
+}

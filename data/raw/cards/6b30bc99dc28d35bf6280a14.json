@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 386897,
+      "date": "2026-12-27T07:22:13.008Z",
+      "id": "6b30bca56acd528a815c8e4f",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b30bc99dc28d35bf6280a14/attachments/6b30bca56acd528a815c8e4f/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-27T07:23:48.540Z",
+    "desc": "## Price: FREE\n\n## STATS\nDamage: +0%\nRange: +0%\nRounds: +0%\nFire Rate: +0%\nReload: +0%\n\n### “Single shot, 6 rounds, 800 studs”",
+    "id": "6b30bc99dc28d35bf6280a14",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6b30bb4e0958933477b8b835",
+    "labels": [],
+    "name": "Colt Single Action Army",
+    "pos": 140737488355328,
+    "shortLink": "sGxvmnd8",
+    "shortUrl": "https://trello.com/c/sGxvmnd8",
+    "url": "https://trello.com/c/sGxvmnd8/626-colt-single-action-army"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6b30bb4e0958933477b8b835",
+    "name": "Guns",
+    "pos": 39424
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 533850,
+      "date": "2026-12-27T10:16:07.712Z",
+      "id": "6b30e5679d9bdb3281a51a86",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b30e02afea649bc2047078e/attachments/6b30e5679d9bdb3281a51a86/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-27T10:16:10.662Z",
+    "desc": "# Cooked from: [https://trello.com/c/Lju286uP/520-tent](https://trello.com/c/Lju286uP/520-tent \"smartCard-inline\")\n\n## Costs 1 Tomato, 1 Sourdough, and 1 Cheese Wheel\n\n---\n\n### When consumed:\n\n### +30% max HP\n\n### +75% hunger\n\n### +Can’t lose hunger/thirst for the next 60s",
+    "id": "6b30e02afea649bc2047078e",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd47",
+    "labels": [],
+    "name": "Trail Pizza",
+    "pos": 140737489059840,
+    "shortLink": "r3RUpbOm",
+    "shortUrl": "https://trello.com/c/r3RUpbOm",
+    "url": "https://trello.com/c/r3RUpbOm/658-trail-pizza"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd47",
+    "name": "Items",
+    "pos": 40960
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "attachments": [
+    {
+      "bytes": 97844,
+      "date": "2026-12-27T08:59:15.337Z",
+      "id": "6b30d363c870211d32b39eb5",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b30d35c86595ec235ae5872/attachments/6b30d363c870211d32b39eb5/download/image.png"
+    },
+    {
+      "bytes": 38133,
+      "date": "2026-12-27T09:00:56.709Z",
+      "id": "6b30d3c8be928245e32de483",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488371712,
+      "url": "https://trello.com/1/cards/6b30d35c86595ec235ae5872/attachments/6b30d3c8be928245e32de483/download/image.png"
+    },
+    {
+      "bytes": 36399,
+      "date": "2026-12-27T09:01:06.960Z",
+      "id": "6b30d3d2557b61d4ec57fb04",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488388096,
+      "url": "https://trello.com/1/cards/6b30d35c86595ec235ae5872/attachments/6b30d3d2557b61d4ec57fb04/download/image.png"
+    },
+    {
+      "bytes": 35331,
+      "date": "2026-12-27T09:01:16.125Z",
+      "id": "6b30d3dc4ec2a2dfba5d7364",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488404480,
+      "url": "https://trello.com/1/cards/6b30d35c86595ec235ae5872/attachments/6b30d3dc4ec2a2dfba5d7364/download/image.png"
+    },
+    {
+      "bytes": 39757,
+      "date": "2026-12-27T09:01:26.448Z",
+      "id": "6b30d3e632c06269f542e30a",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488420864,
+      "url": "https://trello.com/1/cards/6b30d35c86595ec235ae5872/attachments/6b30d3e632c06269f542e30a/download/image.png"
+    },
+    {
+      "bytes": 43205,
+      "date": "2026-12-27T09:01:36.495Z",
+      "id": "6b30d3f0cd0140fa5190febf",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488437248,
+      "url": "https://trello.com/1/cards/6b30d35c86595ec235ae5872/attachments/6b30d3f0cd0140fa5190febf/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-27T09:02:59.210Z",
+    "desc": "## Reach certain milestones with your mount buddy and gain bonuses for doing so.\n\n### [https://trello.com/c/Mo5oYsgX/622-native-american](https://trello.com/c/Mo5oYsgX/622-native-american \"smartCard-inline\") do not gain bond buffs in any capacity.\n\n---\n\n![image.webp](https://trello.com/1/cards/6b30d35c86595ec235ae5872/attachments/6b30d3c8be928245e32de483/previews/6b30d3c9be928245e32de4d8/download/image.webp)\n\n![image.webp](https://trello.com/1/cards/6b30d35c86595ec235ae5872/attachments/6b30d3d2557b61d4ec57fb04/previews/6b30d3d3557b61d4ec57fe71/download/image.webp)\n\n![image.webp](https://trello.com/1/cards/6b30d35c86595ec235ae5872/attachments/6b30d3dc4ec2a2dfba5d7364/previews/6b30d3dc4ec2a2dfba5d7390/download/image.webp)\n\n![image.webp](https://trello.com/1/cards/6b30d35c86595ec235ae5872/attachments/6b30d3e632c06269f542e30a/previews/6b30d3e632c06269f542e3cb/download/image.webp)\n\n![image.webp](https://trello.com/1/cards/6b30d35c86595ec235ae5872/attachments/6b30d3f0cd0140fa5190febf/previews/6b30d3f0cd0140fa5190ff35/download/image.webp)",
+    "id": "6b30d35c86595ec235ae5872",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6b30b6e206c3bc031473d5d3",
+    "labels": [],
+    "name": "Bond",
+    "pos": 140737488338944,
+    "shortLink": "3Hjb88Uu",
+    "shortUrl": "https://trello.com/c/3Hjb88Uu",
+    "url": "https://trello.com/c/3Hjb88Uu/635-bond"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6b30b6e206c3bc031473d5d3",
+    "name": "Mounts",
+    "pos": 39936
+  }
+}

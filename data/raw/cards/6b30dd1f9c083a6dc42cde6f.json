@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 20149,
+      "date": "2026-12-27T09:41:03.042Z",
+      "id": "6b30dd2f8e4eb29e6c594fc0",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b30dd1f9c083a6dc42cde6f/attachments/6b30dd2f8e4eb29e6c594fc0/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-27T09:41:32.143Z",
+    "desc": "### “Craft gear or cook Bone Broth at your tent.”\n\n### Obtainable by Buying at the General Store or Killing an animal.",
+    "id": "6b30dd1f9c083a6dc42cde6f",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd47",
+    "labels": [],
+    "name": "Bones",
+    "pos": 140737488896000,
+    "shortLink": "cRYX9jXJ",
+    "shortUrl": "https://trello.com/c/cRYX9jXJ",
+    "url": "https://trello.com/c/cRYX9jXJ/648-bones"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd47",
+    "name": "Items",
+    "pos": 40960
+  }
+}

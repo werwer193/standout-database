@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 668301,
+      "date": "2026-12-27T07:01:19.031Z",
+      "id": "6b30b7bf51f569282092fd3c",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b30b74d9be9f8de0b533249/attachments/6b30b7bf51f569282092fd3c/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-27T07:14:50.789Z",
+    "desc": "## PRICE: $1,000\n\n## STATS\n\nSprint: -23%\nAccel: -10%\nStamina: +70%\nTurn: +28%\nJump: +0%\n\n### “Slowest, but sprints the longest”",
+    "id": "6b30b74d9be9f8de0b533249",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6b30b6e206c3bc031473d5d3",
+    "labels": [],
+    "name": "Carriage",
+    "pos": 140737488470016,
+    "shortLink": "X0VsY79M",
+    "shortUrl": "https://trello.com/c/X0VsY79M",
+    "url": "https://trello.com/c/X0VsY79M/615-carriage"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6b30b6e206c3bc031473d5d3",
+    "name": "Mounts",
+    "pos": 39936
+  }
+}

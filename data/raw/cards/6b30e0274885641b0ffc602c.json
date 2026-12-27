@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 196835,
+      "date": "2026-12-27T10:11:16.151Z",
+      "id": "6b30e444abb1f23066931211",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b30e0274885641b0ffc602c/attachments/6b30e444abb1f23066931211/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-27T10:11:19.199Z",
+    "desc": "# Cooked from: [https://trello.com/c/Lju286uP/520-tent](https://trello.com/c/Lju286uP/520-tent \"smartCard-inline\")\n\n## Costs 1 Dragon Fruit and 1 Pineapple\n\n---\n\n### When consumed:\n\n### +20% max HP\n\n### +45% hunger\n\n### +35% thirst\n\n### +Cools you\n\n### +Can’t lose hunger/thirst for the next 40s",
+    "id": "6b30e0274885641b0ffc602c",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd47",
+    "labels": [],
+    "name": "Tropical Bowl",
+    "pos": 140737489043456,
+    "shortLink": "8P8iZQh6",
+    "shortUrl": "https://trello.com/c/8P8iZQh6",
+    "url": "https://trello.com/c/8P8iZQh6/657-tropical-bowl"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd47",
+    "name": "Items",
+    "pos": 40960
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "attachments": [
+    {
+      "bytes": 122026,
+      "date": "2026-12-27T07:28:31.377Z",
+      "id": "6b30be1fb46bf08aa5e04356",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b30bd1d1712f97378549424/attachments/6b30be1fb46bf08aa5e04356/download/image.png"
+    },
+    {
+      "bytes": 183440,
+      "date": "2026-12-27T07:28:52.407Z",
+      "id": "6b30be344b77924b1b0f4874",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488371712,
+      "url": "https://trello.com/1/cards/6b30bd1d1712f97378549424/attachments/6b30be344b77924b1b0f4874/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-27T07:30:13.272Z",
+    "desc": "## Price: $1,250\n\n\n## STATS\nDamage: +650%\nRange: +300%\nRounds: -83%\nFire Rate: -76%\nReload: -56%\n\n\n### “Sniper, shoot it lying down, 1 round, 3,200 studs”",
+    "id": "6b30bd1d1712f97378549424",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6b30bb4e0958933477b8b835",
+    "labels": [],
+    "name": "PTRD-41",
+    "pos": 140737488420864,
+    "shortLink": "X4ydapPK",
+    "shortUrl": "https://trello.com/c/X4ydapPK",
+    "url": "https://trello.com/c/X4ydapPK/630-ptrd-41"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6b30bb4e0958933477b8b835",
+    "name": "Guns",
+    "pos": 39424
+  }
+}

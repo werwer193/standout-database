@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 455121,
+      "date": "2026-12-27T07:06:35.810Z",
+      "id": "6b30b8fb728afaba081acfe9",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b30b8ce3ec1dcb2b2819354/attachments/6b30b8fb728afaba081acfe9/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-27T07:13:34.313Z",
+    "desc": "## PRICE: $300\n\n## STATS\n\nSprint: -5%\nAccel: +40%\nStamina: -10%\nTurn: +156%\nJump: +0%\n\n### “Sharpest turns at a sprint”",
+    "id": "6b30b8ce3ec1dcb2b2819354",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6b30b6e206c3bc031473d5d3",
+    "labels": [],
+    "name": "Hog",
+    "pos": 140737488551936,
+    "shortLink": "duw1NVpT",
+    "shortUrl": "https://trello.com/c/duw1NVpT",
+    "url": "https://trello.com/c/duw1NVpT/620-hog"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6b30b6e206c3bc031473d5d3",
+    "name": "Mounts",
+    "pos": 39936
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 242263,
+      "date": "2026-12-27T10:08:08.245Z",
+      "id": "6b30e388da8a6fa83af5dfe4",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b30e003ca48bbdd93e5c1dc/attachments/6b30e388da8a6fa83af5dfe4/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-27T10:08:11.108Z",
+    "desc": "# Cooked from: [https://trello.com/c/Lju286uP/520-tent](https://trello.com/c/Lju286uP/520-tent \"smartCard-inline\")\n\n## Costs 1 Apple\n\n---\n\n### When consumed:\n\n### +10% max HP\n\n### +40% hunger\n\n### +10% thirst\n\n### +Can’t lose hunger/thirst for the next 20s",
+    "id": "6b30e003ca48bbdd93e5c1dc",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd47",
+    "labels": [],
+    "name": "Orchard Compote",
+    "pos": 140737488977920,
+    "shortLink": "tF9v000o",
+    "shortUrl": "https://trello.com/c/tF9v000o",
+    "url": "https://trello.com/c/tF9v000o/653-orchard-compote"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd47",
+    "name": "Items",
+    "pos": 40960
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 462002,
+      "date": "2026-12-27T07:07:27.950Z",
+      "id": "6b30b92ff7d8707814a043ca",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b30b90109cacb0f2ddb5f7e/attachments/6b30b92ff7d8707814a043ca/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-27T07:13:20.151Z",
+    "desc": "## PRICE: $600\n\n## STATS\n\nSprint: -10%\nAccel: +0%\nStamina: +60%\nTurn: +11%\nJump: -20%\n\n### “Good with hills and heavy bags”",
+    "id": "6b30b90109cacb0f2ddb5f7e",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6b30b6e206c3bc031473d5d3",
+    "labels": [],
+    "name": "Camel",
+    "pos": 140737488568320,
+    "shortLink": "w5SXQtzD",
+    "shortUrl": "https://trello.com/c/w5SXQtzD",
+    "url": "https://trello.com/c/w5SXQtzD/621-camel"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6b30b6e206c3bc031473d5d3",
+    "name": "Mounts",
+    "pos": 39936
+  }
+}

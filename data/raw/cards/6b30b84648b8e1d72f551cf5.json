@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 483678,
+      "date": "2026-12-27T07:04:37.819Z",
+      "id": "6b30b8853f3097b9fade8067",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b30b84648b8e1d72f551cf5/attachments/6b30b8853f3097b9fade8067/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-27T07:14:02.639Z",
+    "desc": "## PRICE: $2,250\n\n## STATS\n\nSprint: -10%\nAccel: +0%\nStamina: +50%\nTurn: +71%\nJump: +0%\n\n### “Rams rivals and runs through trees”",
+    "id": "6b30b84648b8e1d72f551cf5",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6b30b6e206c3bc031473d5d3",
+    "labels": [],
+    "name": "Mammoth",
+    "pos": 140737488519168,
+    "shortLink": "GoTiDASU",
+    "shortUrl": "https://trello.com/c/GoTiDASU",
+    "url": "https://trello.com/c/GoTiDASU/618-mammoth"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6b30b6e206c3bc031473d5d3",
+    "name": "Mounts",
+    "pos": 39936
+  }
+}

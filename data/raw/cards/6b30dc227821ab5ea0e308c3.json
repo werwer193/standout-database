@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 8654,
+      "date": "2026-12-27T09:37:01.987Z",
+      "id": "6b30dc3dd8d79f71925d3e6b",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b30dc227821ab5ea0e308c3/attachments/6b30dc3dd8d79f71925d3e6b/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-27T09:37:32.375Z",
+    "desc": "# Craftable from: [https://trello.com/c/Lju286uP/520-tent](https://trello.com/c/Lju286uP/520-tent \"smartCard-inline\")\n\n## Costs 2 Hide and 2 Bones\n\n---\n\n### When worn:\n\n### +8 Strength\n\n### +15% less sprint cost\n\n### +15% faster sprint regen",
+    "id": "6b30dc227821ab5ea0e308c3",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd58",
+    "labels": [],
+    "name": "Spurred Boots",
+    "pos": 140737491410944,
+    "shortLink": "RrkTyTOU",
+    "shortUrl": "https://trello.com/c/RrkTyTOU",
+    "url": "https://trello.com/c/RrkTyTOU/641-spurred-boots"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd58",
+    "name": "Accessories",
+    "pos": 41984
+  }
+}

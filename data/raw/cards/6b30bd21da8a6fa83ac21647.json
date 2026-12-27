@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 212412,
+      "date": "2026-12-27T07:30:21.562Z",
+      "id": "6b30be8d42600ec1c1cf900c",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b30bd21da8a6fa83ac21647/attachments/6b30be8d42600ec1c1cf900c/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-27T07:31:23.201Z",
+    "desc": "## Price: $1,750\n\n\n## STATS\nDamage: +317%\nRange: +13%\nRounds: -67%\nFire Rate: +10%\nReload: -15%\n\n\n### “Single slug, 2 rounds, 900 studs”",
+    "id": "6b30bd21da8a6fa83ac21647",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6b30bb4e0958933477b8b835",
+    "labels": [],
+    "name": "Long Double Barrel",
+    "pos": 140737488437248,
+    "shortLink": "9cdxVq1W",
+    "shortUrl": "https://trello.com/c/9cdxVq1W",
+    "url": "https://trello.com/c/9cdxVq1W/631-long-double-barrel"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6b30bb4e0958933477b8b835",
+    "name": "Guns",
+    "pos": 39424
+  }
+}

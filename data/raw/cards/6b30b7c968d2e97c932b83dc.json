@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 337917,
+      "date": "2026-12-27T07:02:25.610Z",
+      "id": "6b30b801e34a85e18bae573b",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b30b7c968d2e97c932b83dc/attachments/6b30b801e34a85e18bae573b/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-27T07:14:34.367Z",
+    "desc": "## PRICE: $1,100\n\n## STATS\n\nSprint: +8%\nAccel: +50%\nStamina: -40%\nTurn: -7%\nJump: +40%\n\n### ”Fastest sprint, least stamina”",
+    "id": "6b30b7c968d2e97c932b83dc",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6b30b6e206c3bc031473d5d3",
+    "labels": [],
+    "name": "Ostrich",
+    "pos": 140737488486400,
+    "shortLink": "0rZzqTJE",
+    "shortUrl": "https://trello.com/c/0rZzqTJE",
+    "url": "https://trello.com/c/0rZzqTJE/616-ostrich"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6b30b6e206c3bc031473d5d3",
+    "name": "Mounts",
+    "pos": 39936
+  }
+}

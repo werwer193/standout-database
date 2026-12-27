@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 196370,
+      "date": "2026-12-27T07:31:31.090Z",
+      "id": "6b30bed3b8d301f7af0c9e5b",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b30bd23087c05e33b789087/attachments/6b30bed3b8d301f7af0c9e5b/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-27T07:34:02.527Z",
+    "desc": "## Price: $2,250\n\n\n## STATS\nDamage: +70%\nRange: +200%\nRounds: +0%\nFire Rate: -12%\nReload: -30%\n\n\n### “Single shot, 6 rounds, 2,400 studs”",
+    "id": "6b30bd23087c05e33b789087",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6b30bb4e0958933477b8b835",
+    "labels": [],
+    "name": "Winchester",
+    "pos": 140737488453632,
+    "shortLink": "gdjMv6jB",
+    "shortUrl": "https://trello.com/c/gdjMv6jB",
+    "url": "https://trello.com/c/gdjMv6jB/632-winchester"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6b30bb4e0958933477b8b835",
+    "name": "Guns",
+    "pos": 39424
+  }
+}

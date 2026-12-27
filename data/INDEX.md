@@ -7,6 +7,7 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - What are Stands? | data/cards/6af25325efcf475a0337ce14.md | https://trello.com/c/zDbiLxMO
 - What is Hamon? | data/cards/6af25325efcf475a0337ce17.md | https://trello.com/c/PLPVNnUm
 - What is Vampirism? | data/cards/6af25325efcf475a0337ce1a.md | https://trello.com/c/baQN4Hk8
+- What is Spin? | data/cards/6b30e94ece25bb7bed54e7a8.md | https://trello.com/c/zf3P7oBh
 
 ## STAND OUT
 
@@ -38,6 +39,7 @@ Read original cards and later patch notes; archived cards may be obsolete.
 ## Codes
 
 - Active Codes | data/cards/6af25326efcf475a0337d6ae.md | https://trello.com/c/eAsaM8Jm
+- 300KLIKESWOWREALEU (2 Corpse Parts, must be LVL 25+) | data/cards/6b30ebaeb40eff78237f043c.md | https://trello.com/c/10lxre8d
 - ITSCHRISTMAS (5 Bizarre Arrows, 5000 Dalas) | data/cards/6b2e166c35f880ba26cb1c9d.md | https://trello.com/c/JXs5elVM
 - STEELBLOCKRUN (1 Corpse Part, 50 SBR Bucks) | data/cards/6b2e1698344699ec5c751e69.md | https://trello.com/c/GHKkdtJF
 - Expired Codes | data/cards/6af741a4f333c5f0035a3386.md | https://trello.com/c/vh0pUe3m
@@ -321,7 +323,6 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - Silver Chariot | data/cards/6af25325efcf475a0337cd99.md | https://trello.com/c/agJX3yGY
 - Strength | data/cards/6af25325efcf475a0337cdcc.md | https://trello.com/c/BU3CoI2S
 - Mythical | data/cards/6af25325efcf475a0337cded.md | https://trello.com/c/OPvp7tBE
-- Scary Monsters: Super Creeps | data/cards/6b2df943251918b8bf7e734a.md | https://trello.com/c/x3u2uTSg
 - White Album | data/cards/6b0ca12e22841e0e812a4e6f.md | https://trello.com/c/89pPIbQl
 - The Hand | data/cards/6af77ccc6ab12a7a58a10c9a.md | https://trello.com/c/tHowaNlV
 - Mandom | data/cards/6af25325efcf475a0337cdc9.md | https://trello.com/c/55WCbJyU
@@ -352,6 +353,7 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - The World: Alternative Universe | data/cards/6af25325efcf475a0337cdd8.md | https://trello.com/c/LbcMHw2V
 - Evolution | data/cards/6af25326efcf475a0337d2f4.md | https://trello.com/c/ATDxvSXk
 - Star Platinum: The World | data/cards/6af25326efcf475a0337d2f7.md | https://trello.com/c/5CyYWqzs
+- Scary Monsters: Super Creeps | data/cards/6b2df943251918b8bf7e734a.md | https://trello.com/c/x3u2uTSg
 
 ## Exclusive Stands
 
@@ -625,7 +627,7 @@ Read original cards and later patch notes; archived cards may be obsolete.
 ## Unfinished / In Testing / Reworking
 
 - Civil War | data/cards/6b2cf1b672f17a22fac33345.md | https://trello.com/c/tTMNSoNO
-- Scary Monsters | data/cards/6b2b8f6bd425273d77f060ad.md | https://trello.com/c/XSWDhBD8
+- Scary Monsters (archived) | data/cards/6b2b8f6bd425273d77f060ad.md | https://trello.com/c/XSWDhBD8
 - 200 Balloons Revamp (Maybe) | data/cards/6b28312f6f3aea0480d7f95f.md | https://trello.com/c/ZazuGEAL
 - Mr. President Bankey Moves (archived) | data/cards/6b1340c393b2fefcbb5ab368.md | https://trello.com/c/1oD3T3kf
 - Yellow Temperance Revamp | data/cards/6b28310d664717d7e24bc8e9.md | https://trello.com/c/wMUCXd3t
@@ -714,7 +716,38 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - Steel Block Run | data/cards/6b12f5167c2f1ce36b30922e.md | https://trello.com/c/TUlNSyZg
 - Stages | data/cards/6b2eb39d671a1878f804bf22.md | https://trello.com/c/SjxBNIZD
 - Shops (archived) | data/cards/6b2eb3a09c29b538758fba68.md | https://trello.com/c/QU3ds987
-- Mounts | data/cards/6b2eb3a3498bf140bf3fdd58.md | https://trello.com/c/GiaNvlm2
+- Mechanics | data/cards/6b30c02e4978fc11410f9233.md | https://trello.com/c/4mf7JyP2
+- Mounts (archived) | data/cards/6b2eb3a3498bf140bf3fdd58.md | https://trello.com/c/GiaNvlm2
+- Guide | data/cards/6b30c31e573bd01b115a6c57.md | https://trello.com/c/sAEZXscn
+- Cookables / Craftables | data/cards/6b30dd149dd06f3471ba48f5.md | https://trello.com/c/NIATqD9J
+
+## Guns
+
+- Colt Single Action Army | data/cards/6b30bc99dc28d35bf6280a14.md | https://trello.com/c/sGxvmnd8
+- Borchardt C93 | data/cards/6b30bd0bc3a34dedbe5d80e2.md | https://trello.com/c/RsHNiK0X
+- 1887 Sawed off | data/cards/6b30bd11371c75c2b842832d.md | https://trello.com/c/EuKgwpw0
+- Sawed-off Double Barrel | data/cards/6b30bd1a1bb64fd407366283.md | https://trello.com/c/qW6DYjVl
+- PTRD-41 | data/cards/6b30bd1d1712f97378549424.md | https://trello.com/c/X4ydapPK
+- Long Double Barrel | data/cards/6b30bd21da8a6fa83ac21647.md | https://trello.com/c/9cdxVq1W
+- Winchester | data/cards/6b30bd23087c05e33b789087.md | https://trello.com/c/gdjMv6jB
+
+## Mounts
+
+- Bond | data/cards/6b30d35c86595ec235ae5872.md | https://trello.com/c/3Hjb88Uu
+- Turkey | data/cards/6b30b60806d3034a5d4bd64b.md | https://trello.com/c/vqiAdOcJ
+- Searse | data/cards/6b30b69bf26d896caaf3fd29.md | https://trello.com/c/c4ihOBi1
+- Hippo | data/cards/6b30b70813af1c3d24cbd334.md | https://trello.com/c/AbPUgksJ
+- Carriage | data/cards/6b30b74d9be9f8de0b533249.md | https://trello.com/c/X0VsY79M
+- Ostrich | data/cards/6b30b7c968d2e97c932b83dc.md | https://trello.com/c/0rZzqTJE
+- Automobile | data/cards/6b30b80dbd27d0b40fc7cd4c.md | https://trello.com/c/PI8749io
+- Mammoth | data/cards/6b30b84648b8e1d72f551cf5.md | https://trello.com/c/GoTiDASU
+- Huborse | data/cards/6b30b88ef654f0ff4fc1602d.md | https://trello.com/c/In98yQUX
+- Hog | data/cards/6b30b8ce3ec1dcb2b2819354.md | https://trello.com/c/duw1NVpT
+- Camel | data/cards/6b30b90109cacb0f2ddb5f7e.md | https://trello.com/c/w5SXQtzD
+- Native American | data/cards/6b30b94bfd93ad19bf59051f.md | https://trello.com/c/Mo5oYsgX
+- Steam Wagon | data/cards/6b30b97b1948c66c0357cf6c.md | https://trello.com/c/2ctlPmg2
+- Bison | data/cards/6b30b9ba949f4cbedf1621d3.md | https://trello.com/c/mQvvx6Hv
+- Horse | data/cards/6b30b9ffee3dd73d1406bc08.md | https://trello.com/c/xrHsSywG
 
 ## Items
 
@@ -758,6 +791,26 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - Course Map | data/cards/6b2ff94717b1690681ca0bea.md | https://trello.com/c/oWXaDKrE
 - Corpse Part | data/cards/6b3018d58081ffb204077cd5.md | https://trello.com/c/Rx74PVXs
 - Canteen | data/cards/6b307ec77241d76ff7bbdb78.md | https://trello.com/c/R5z96FLb
+- Hide | data/cards/6b30db8e0c27f08085e1e202.md | https://trello.com/c/TEuEvFt0
+- Meat | data/cards/6b30dc710e67f3ccfbfcdc33.md | https://trello.com/c/jk4V5Ned
+- Tomato | data/cards/6b30dca92ad0a089bcc8ba45.md | https://trello.com/c/lZ5ZhsY6
+- Ice Water | data/cards/6b30dcd7f8f6bd6f5ae5655e.md | https://trello.com/c/NpdileqL
+- Bones | data/cards/6b30dd1f9c083a6dc42cde6f.md | https://trello.com/c/cRYX9jXJ
+- Cheese Wheel | data/cards/6b30de6a0cf54e8dcdb32707.md | https://trello.com/c/sIcuYuXL
+- Sourdough | data/cards/6b30de6e92f31cf79fbb8d25.md | https://trello.com/c/3sXtyMpr
+- Apple | data/cards/6b30de6fd8cf821c18815d00.md | https://trello.com/c/avE9Z6Ar
+- Tomato Soup | data/cards/6b30dff672a88434ccd3f66b.md | https://trello.com/c/kpV1ybJS
+- Orchard Compote | data/cards/6b30e003ca48bbdd93e5c1dc.md | https://trello.com/c/tF9v000o
+- Seared Steak | data/cards/6b30e1c29583c4a6a0e88be8.md | https://trello.com/c/S0aW0lPk
+- Cheese Toast | data/cards/6b30e01a2be885bc6047edb8.md | https://trello.com/c/4B7CaQ5v
+- Chilled Fruit | data/cards/6b30e01df7334baad889a2fa.md | https://trello.com/c/vxceQdvU
+- Pepper Stew | data/cards/6b30e020c34c56ce2ecb6dc3.md | https://trello.com/c/We1HwBFw
+- Tropical Bowl | data/cards/6b30e0274885641b0ffc602c.md | https://trello.com/c/8P8iZQh6
+- Trail Pizza | data/cards/6b30e02afea649bc2047078e.md | https://trello.com/c/r3RUpbOm
+- Camp Stew | data/cards/6b30e02cc870211d32c54253.md | https://trello.com/c/LMLZOxCY
+- Fruit Salad | data/cards/6b30e031319fea0b7b39364a.md | https://trello.com/c/Z2vph8VS
+- Cherry Tart | data/cards/6b30e034435117b60503fd54.md | https://trello.com/c/ImaJ0fnF
+- Bone Broth | data/cards/6b30e2570c1211fdf0d93281.md | https://trello.com/c/6H3H1cqs
 
 ## Accessories
 
@@ -958,11 +1011,14 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - Sandman Jacket | data/cards/6b307b559be9f8de0b0982ee.md | https://trello.com/c/XbN4nONG
 - Sandman Pants | data/cards/6b307b57fd0ee391430a853d.md | https://trello.com/c/DRqQCUNj
 - Skinny Valentine Jacket | data/cards/6b307be7a30a29958bc53c08.md | https://trello.com/c/QnbuVlzp
+- Spurred Boots | data/cards/6b30dc227821ab5ea0e308c3.md | https://trello.com/c/RrkTyTOU
+- Star Jockey | data/cards/6b30dc72e58561f4550f16b0.md | https://trello.com/c/hGSxAFFf
 - Steven Steel Alternate Jacket | data/cards/6b307c582cbee877e806a45e.md | https://trello.com/c/oJZ1ap7j
 - Steven Steel Alternate Pants | data/cards/6b307c5d5cd5190908b0ed91.md | https://trello.com/c/s1FHAFxD
 - Steven Steel Glasses | data/cards/6b307c62d5be97375adccef0.md | https://trello.com/c/ekGDnjEd
 - Steven Steel Jacket | data/cards/6b307c6a0a4ae0f141cc5fac.md | https://trello.com/c/sb44hKW7
 - Steven Steel Pants | data/cards/6b307c6ed798bd7ef9d43649.md | https://trello.com/c/9HsOIijl
+- Straw Flat Cap | data/cards/6b30dc7a506e7e0dc7f6af28.md | https://trello.com/c/wQvDA2RK
 - Stroheim Eyepiece | data/cards/6b307d561af23c7106e4977b.md | https://trello.com/c/c7fdZIT9
 - Stroheim Jacket | data/cards/6b307d594f8cc9d842165228.md | https://trello.com/c/yqDOCwM5
 - Stroheim Pants | data/cards/6b307d5de7d446468263dd9a.md | https://trello.com/c/N6LJPC9E
@@ -1251,6 +1307,10 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - Gyro Zeppeli | data/cards/6b2eb4ce772104bbc38b4a15.md | https://trello.com/c/qWAkMJg7
 - Lucy Steel | data/cards/6b30188be56eb5322778ec82.md | https://trello.com/c/PLsLWfVG
 - OUTFITTER | data/cards/6b2fe9a2400d8a57c12b8484.md | https://trello.com/c/0bt8QFbe
+- GUNSMITH | data/cards/6b30d506a4c506466a1dab82.md | https://trello.com/c/pUGJ0js1
+- GENERAL STORE | data/cards/6b30d5c7eacdb09024165c13.md | https://trello.com/c/DDCrrwdI
+- REGISTRATION | data/cards/6b30d7604ec2a2dfba6249bd.md | https://trello.com/c/ifXSePHc
+- Steven Steel | data/cards/6b30d66db11fb9343dda8352.md | https://trello.com/c/jt0TwhBi
 
 ## Enemies/Bosses
 

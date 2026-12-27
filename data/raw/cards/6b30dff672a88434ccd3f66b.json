@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 268690,
+      "date": "2026-12-27T10:08:25.701Z",
+      "id": "6b30e3991997279555192131",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b30dff672a88434ccd3f66b/attachments/6b30e3991997279555192131/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-27T10:08:38.181Z",
+    "desc": "# Cooked from: [https://trello.com/c/Lju286uP/520-tent](https://trello.com/c/Lju286uP/520-tent \"smartCard-inline\")\n\n## Costs 1 Tomato\n\n---\n\n### When consumed:\n\n### +10% max HP\n\n### +35% hunger\n\n### +40% thirst\n\n### +Warms you\n\n### +Can’t lose hunger/thirst for the next 20s",
+    "id": "6b30dff672a88434ccd3f66b",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd47",
+    "labels": [],
+    "name": "Tomato Soup",
+    "pos": 140737488961536,
+    "shortLink": "kpV1ybJS",
+    "shortUrl": "https://trello.com/c/kpV1ybJS",
+    "url": "https://trello.com/c/kpV1ybJS/652-tomato-soup"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd47",
+    "name": "Items",
+    "pos": 40960
+  }
+}

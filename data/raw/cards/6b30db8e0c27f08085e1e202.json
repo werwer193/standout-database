@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 25957,
+      "date": "2026-12-27T09:37:22.669Z",
+      "id": "6b30dc522e1359c8cb567345",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b30db8e0c27f08085e1e202/attachments/6b30dc522e1359c8cb567345/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-27T09:38:40.470Z",
+    "desc": "### “Craft clothing, boots and accessories at your tent.”\n\n## Obtainable by killing animals or Buying at the general store.",
+    "id": "6b30db8e0c27f08085e1e202",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd47",
+    "labels": [],
+    "name": "Hide",
+    "pos": 140737488830464,
+    "shortLink": "TEuEvFt0",
+    "shortUrl": "https://trello.com/c/TEuEvFt0",
+    "url": "https://trello.com/c/TEuEvFt0/640-hide"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd47",
+    "name": "Items",
+    "pos": 40960
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 375626,
+      "date": "2026-12-27T09:16:19.674Z",
+      "id": "6b30d763d6d963acd3ee06e1",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b30d7604ec2a2dfba6249bd/attachments/6b30d763d6d963acd3ee06e1/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-27T09:17:53.108Z",
+    "desc": "# Register for the [https://trello.com/c/TUlNSyZg/345-steel-block-run](https://trello.com/c/TUlNSyZg/345-steel-block-run \"smartCard-inline\")\n\n## You can also select your region of choice, and queue into either solos or party servers.\n\n## You will be put with either other solo members or other parties depending on your queue type",
+    "id": "6b30d7604ec2a2dfba6249bd",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd4a",
+    "labels": [],
+    "name": "REGISTRATION",
+    "pos": 140737488822272,
+    "shortLink": "ifXSePHc",
+    "shortUrl": "https://trello.com/c/ifXSePHc",
+    "url": "https://trello.com/c/ifXSePHc/639-registration"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd4a",
+    "name": "NPCs",
+    "pos": 98304
+  }
+}

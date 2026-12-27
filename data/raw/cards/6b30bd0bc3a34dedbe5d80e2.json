@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 381296,
+      "date": "2026-12-27T07:24:27.357Z",
+      "id": "6b30bd2bc7d2a327ca4e691d",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b30bd0bc3a34dedbe5d80e2/attachments/6b30bd2bc7d2a327ca4e691d/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-27T07:25:27.683Z",
+    "desc": "## Price: $250\n\n## STATS\nDamage: -17%\nRange: -19%\nRounds: +33%\nFire Rate: +37%\nReload: +2%\n\n### “Semi-auto, 8 rounds, 650 Studs”",
+    "id": "6b30bd0bc3a34dedbe5d80e2",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6b30bb4e0958933477b8b835",
+    "labels": [],
+    "name": "Borchardt C93",
+    "pos": 140737488371712,
+    "shortLink": "RsHNiK0X",
+    "shortUrl": "https://trello.com/c/RsHNiK0X",
+    "url": "https://trello.com/c/RsHNiK0X/627-borchardt-c93"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6b30bb4e0958933477b8b835",
+    "name": "Guns",
+    "pos": 39424
+  }
+}

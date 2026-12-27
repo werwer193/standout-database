@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 17592,
+      "date": "2026-12-27T09:39:44.326Z",
+      "id": "6b30dce06118546c83f13180",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b30dcd7f8f6bd6f5ae5655e/attachments/6b30dce06118546c83f13180/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-27T09:40:22.718Z",
+    "desc": "### “Restores 35% thirst, removes 15 Aging stacks and cools you for 6 seconds.”\n\n\n### Obtainable by Buying it from the general store or Finding it in chests.",
+    "id": "6b30dcd7f8f6bd6f5ae5655e",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd47",
+    "labels": [],
+    "name": "Ice Water",
+    "pos": 140737488879616,
+    "shortLink": "NpdileqL",
+    "shortUrl": "https://trello.com/c/NpdileqL",
+    "url": "https://trello.com/c/NpdileqL/646-ice-water"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd47",
+    "name": "Items",
+    "pos": 40960
+  }
+}

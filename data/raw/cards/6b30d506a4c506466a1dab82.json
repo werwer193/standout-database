@@ -1,0 +1,57 @@
+{
+  "attachments": [
+    {
+      "bytes": 449288,
+      "date": "2026-12-27T09:06:16.684Z",
+      "id": "6b30d508db18d395a39e5837",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b30d506a4c506466a1dab82/attachments/6b30d508db18d395a39e5837/download/image.png"
+    },
+    {
+      "bytes": 459162,
+      "date": "2026-12-27T09:06:52.187Z",
+      "id": "6b30d52ca3a655371c9b3f40",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488371712,
+      "url": "https://trello.com/1/cards/6b30d506a4c506466a1dab82/attachments/6b30d52ca3a655371c9b3f40/download/image.png"
+    },
+    {
+      "bytes": 69810,
+      "date": "2026-12-27T09:07:56.155Z",
+      "id": "6b30d56ceaa7b1ca68c7c011",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488388096,
+      "url": "https://trello.com/1/cards/6b30d506a4c506466a1dab82/attachments/6b30d56ceaa7b1ca68c7c011/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-27T09:08:56.448Z",
+    "desc": "# Found in this building in San Diego\n\n![image.webp](https://trello.com/1/cards/6b30d506a4c506466a1dab82/attachments/6b30d52ca3a655371c9b3f40/previews/6b30d52ca3a655371c9b3f55/download/image.webp)\n\n---\n\n## Allows players to buy PERMANENT guns for the SBR race\n\n![image.webp](https://trello.com/1/cards/6b30d506a4c506466a1dab82/attachments/6b30d56ceaa7b1ca68c7c011/previews/6b30d56ceaa7b1ca68c7c033/download/image.webp)\n\n[https://trello.com/c/sGxvmnd8/626-colt-single-action-army](https://trello.com/c/sGxvmnd8/626-colt-single-action-army \"smartCard-inline\")\n\n[https://trello.com/c/RsHNiK0X/627-borchardt-c93](https://trello.com/c/RsHNiK0X/627-borchardt-c93 \"smartCard-inline\")\n\n[https://trello.com/c/EuKgwpw0/628-1887-sawed-off](https://trello.com/c/EuKgwpw0/628-1887-sawed-off \"smartCard-inline\")\n\n[https://trello.com/c/qW6DYjVl/629-sawed-off-double-barrel](https://trello.com/c/qW6DYjVl/629-sawed-off-double-barrel \"smartCard-inline\")\n\n[https://trello.com/c/X4ydapPK/630-ptrd-41](https://trello.com/c/X4ydapPK/630-ptrd-41 \"smartCard-inline\")\n\n[https://trello.com/c/9cdxVq1W/631-long-double-barrel](https://trello.com/c/9cdxVq1W/631-long-double-barrel \"smartCard-inline\")\n\n[https://trello.com/c/gdjMv6jB/632-winchester](https://trello.com/c/gdjMv6jB/632-winchester \"smartCard-inline\")",
+    "id": "6b30d506a4c506466a1dab82",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd4a",
+    "labels": [],
+    "name": "GUNSMITH",
+    "pos": 140737488797696,
+    "shortLink": "pUGJ0js1",
+    "shortUrl": "https://trello.com/c/pUGJ0js1",
+    "url": "https://trello.com/c/pUGJ0js1/636-gunsmith"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd4a",
+    "name": "NPCs",
+    "pos": 98304
+  }
+}

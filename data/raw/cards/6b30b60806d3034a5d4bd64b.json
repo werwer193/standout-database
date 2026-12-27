@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 512206,
+      "date": "2026-12-27T06:54:15.764Z",
+      "id": "6b30b617c5c5da87e650908d",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b30b60806d3034a5d4bd64b/attachments/6b30b617c5c5da87e650908d/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-27T07:15:27.345Z",
+    "desc": "## PRICE: $100\n\n## STATS\n\nSprint: -6\nAccel: +0\nStamina: +40%\nTurn: +6%\nJump: +0%\n\n### “Glides and has a long sprint”",
+    "id": "6b30b60806d3034a5d4bd64b",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6b30b6e206c3bc031473d5d3",
+    "labels": [],
+    "name": "Turkey",
+    "pos": 140737488355328,
+    "shortLink": "vqiAdOcJ",
+    "shortUrl": "https://trello.com/c/vqiAdOcJ",
+    "url": "https://trello.com/c/vqiAdOcJ/612-turkey"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6b30b6e206c3bc031473d5d3",
+    "name": "Mounts",
+    "pos": 39936
+  }
+}

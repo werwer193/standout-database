@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 483567,
+      "date": "2026-12-27T07:08:56.751Z",
+      "id": "6b30b988ce22ed292c959f21",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b30b97b1948c66c0357cf6c/attachments/6b30b988ce22ed292c959f21/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-27T07:12:46.059Z",
+    "desc": "## PRICE: $1,250\n\n## STATS\n\nSprint: +0%\nAccel: +25%\nStamina: +60%\nTurn: +0%\nJump: +0%\n\n### “Fast, with a long sprint”",
+    "id": "6b30b97b1948c66c0357cf6c",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6b30b6e206c3bc031473d5d3",
+    "labels": [],
+    "name": "Steam Wagon",
+    "pos": 140737488601088,
+    "shortLink": "2ctlPmg2",
+    "shortUrl": "https://trello.com/c/2ctlPmg2",
+    "url": "https://trello.com/c/2ctlPmg2/623-steam-wagon"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6b30b6e206c3bc031473d5d3",
+    "name": "Mounts",
+    "pos": 39936
+  }
+}

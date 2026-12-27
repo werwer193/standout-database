@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 18478,
+      "date": "2026-12-27T09:46:32.772Z",
+      "id": "6b30de78bbc6c1f8f3dd0904",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b30de6a0cf54e8dcdb32707/attachments/6b30de78bbc6c1f8f3dd0904/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-27T09:49:32.561Z",
+    "desc": "### “Cook with it or eat it for 20% Hunger.”\n\n### Obtainable by buying it at the General Store or finding it in Chests.",
+    "id": "6b30de6a0cf54e8dcdb32707",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd47",
+    "labels": [],
+    "name": "Cheese Wheel",
+    "pos": 140737488912384,
+    "shortLink": "sIcuYuXL",
+    "shortUrl": "https://trello.com/c/sIcuYuXL",
+    "url": "https://trello.com/c/sIcuYuXL/649-cheese-wheel"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd47",
+    "name": "Items",
+    "pos": 40960
+  }
+}

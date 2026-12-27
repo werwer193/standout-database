@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 345195,
+      "date": "2026-12-27T07:07:59.086Z",
+      "id": "6b30b94fb0ca343b6dace5af",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b30b94bfd93ad19bf59051f/attachments/6b30b94fb0ca343b6dace5af/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-27T07:13:04.101Z",
+    "desc": "## PRICE: $1,000\n\n## STATS\n\nSprint: -10%\nAccel: +0%\nStamina: +5%\nTurn: +113%\nJump: +141%\n\n### “Runs on foot, jumps the farthest”",
+    "id": "6b30b94bfd93ad19bf59051f",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6b30b6e206c3bc031473d5d3",
+    "labels": [],
+    "name": "Native American",
+    "pos": 140737488584704,
+    "shortLink": "Mo5oYsgX",
+    "shortUrl": "https://trello.com/c/Mo5oYsgX",
+    "url": "https://trello.com/c/Mo5oYsgX/622-native-american"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6b30b6e206c3bc031473d5d3",
+    "name": "Mounts",
+    "pos": 39936
+  }
+}

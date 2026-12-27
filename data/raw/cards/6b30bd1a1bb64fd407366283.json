@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 279651,
+      "date": "2026-12-27T07:27:28.720Z",
+      "id": "6b30bde04dce46c9a839206a",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b30bd1a1bb64fd407366283/attachments/6b30bde04dce46c9a839206a/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-27T07:28:19.451Z",
+    "desc": "## Price: $900\n\n\n## STATS\nDamage: +800%\nRange: -95%\nRounds: -67%\nFire Rate: +10%\nReload: -15%\n\n### “Buckshot, 2 rounds, 40 studs”",
+    "id": "6b30bd1a1bb64fd407366283",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6b30bb4e0958933477b8b835",
+    "labels": [],
+    "name": "Sawed-off Double Barrel",
+    "pos": 140737488404480,
+    "shortLink": "qW6DYjVl",
+    "shortUrl": "https://trello.com/c/qW6DYjVl",
+    "url": "https://trello.com/c/qW6DYjVl/629-sawed-off-double-barrel"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6b30bb4e0958933477b8b835",
+    "name": "Guns",
+    "pos": 39424
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 291697,
+      "date": "2026-12-27T07:10:00.398Z",
+      "id": "6b30b9c87841a164e6b57493",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b30b9ba949f4cbedf1621d3/attachments/6b30b9c87841a164e6b57493/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-27T07:12:22.511Z",
+    "desc": "## PRICE: $2,250\n\n## STATS\n\nSprint: -5%\nAccel: +0%\nStamina: +20%\nTurn: +71%\nJump: +0%\n\n### “Charges into rivals”",
+    "id": "6b30b9ba949f4cbedf1621d3",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6b30b6e206c3bc031473d5d3",
+    "labels": [],
+    "name": "Bison",
+    "pos": 140737488617472,
+    "shortLink": "mQvvx6Hv",
+    "shortUrl": "https://trello.com/c/mQvvx6Hv",
+    "url": "https://trello.com/c/mQvvx6Hv/624-bison"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6b30b6e206c3bc031473d5d3",
+    "name": "Mounts",
+    "pos": 39936
+  }
+}

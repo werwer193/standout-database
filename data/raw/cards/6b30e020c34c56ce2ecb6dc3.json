@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 258166,
+      "date": "2026-12-27T10:12:31.669Z",
+      "id": "6b30e48f3d2b7733706e49b2",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b30e020c34c56ce2ecb6dc3/attachments/6b30e48f3d2b7733706e49b2/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-27T10:12:34.673Z",
+    "desc": "# Cooked from: [https://trello.com/c/Lju286uP/520-tent](https://trello.com/c/Lju286uP/520-tent \"smartCard-inline\")\n\n## Costs 1 Chili Pepper and 1 Tomato\n\n---\n\n### When consumed:\n\n### +15% max HP\n\n### +55% hunger\n\n### +25% thirst\n\n### +Warms you\n\n### +Can’t lose hunger/thirst for the next 40s",
+    "id": "6b30e020c34c56ce2ecb6dc3",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd47",
+    "labels": [],
+    "name": "Pepper Stew",
+    "pos": 140737489027072,
+    "shortLink": "We1HwBFw",
+    "shortUrl": "https://trello.com/c/We1HwBFw",
+    "url": "https://trello.com/c/We1HwBFw/656-pepper-stew"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd47",
+    "name": "Items",
+    "pos": 40960
+  }
+}

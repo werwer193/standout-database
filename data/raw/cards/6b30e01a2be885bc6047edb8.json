@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 441114,
+      "date": "2026-12-27T10:05:34.832Z",
+      "id": "6b30e2ee09b640b76dbfdaca",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b30e01a2be885bc6047edb8/attachments/6b30e2ee09b640b76dbfdaca/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-27T10:05:37.862Z",
+    "desc": "# Cooked from: [https://trello.com/c/Lju286uP/520-tent](https://trello.com/c/Lju286uP/520-tent \"smartCard-inline\")\n\n## Costs 1 Sourdough and 1 Cheese Wheel\n\n---\n\n### When consumed:\n\n### +20% max HP\n\n### +60% hunger\n\n### +Can’t lose hunger/thirst for the next 40s",
+    "id": "6b30e01a2be885bc6047edb8",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd47",
+    "labels": [],
+    "name": "Cheese Toast",
+    "pos": 140737488994304,
+    "shortLink": "4B7CaQ5v",
+    "shortUrl": "https://trello.com/c/4B7CaQ5v",
+    "url": "https://trello.com/c/4B7CaQ5v/654-cheese-toast"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd47",
+    "name": "Items",
+    "pos": 40960
+  }
+}

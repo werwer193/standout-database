@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 532783,
+      "date": "2026-12-27T07:03:24.681Z",
+      "id": "6b30b83cdc17b4f18ec5dedc",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b30b80dbd27d0b40fc7cd4c/attachments/6b30b83cdc17b4f18ec5dedc/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-27T07:14:14.000Z",
+    "desc": "## PRICE: $2,250\n\n## STATS\n\nSprint: +4%\nAccel: +35%\nStamina: +40%\nTurn: -4%\nJump: +0%\n\n### “Fastest without sprinting”",
+    "id": "6b30b80dbd27d0b40fc7cd4c",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6b30b6e206c3bc031473d5d3",
+    "labels": [],
+    "name": "Automobile",
+    "pos": 140737488502784,
+    "shortLink": "PI8749io",
+    "shortUrl": "https://trello.com/c/PI8749io",
+    "url": "https://trello.com/c/PI8749io/617-automobile"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6b30b6e206c3bc031473d5d3",
+    "name": "Mounts",
+    "pos": 39936
+  }
+}

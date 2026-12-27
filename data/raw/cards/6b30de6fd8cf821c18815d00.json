@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 18406,
+      "date": "2026-12-27T09:47:49.880Z",
+      "id": "6b30dec5862d5361628be8e9",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b30de6fd8cf821c18815d00/attachments/6b30dec5862d5361628be8e9/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-27T09:49:28.030Z",
+    "desc": "### “Cook with it or eat it raw for 15% hunger and 8% thirst.”\n\n### Obtainable by buying it at the General Store or finding it in chests.",
+    "id": "6b30de6fd8cf821c18815d00",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd47",
+    "labels": [],
+    "name": "Apple",
+    "pos": 140737488945152,
+    "shortLink": "avE9Z6Ar",
+    "shortUrl": "https://trello.com/c/avE9Z6Ar",
+    "url": "https://trello.com/c/avE9Z6Ar/651-apple"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd47",
+    "name": "Items",
+    "pos": 40960
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 333745,
+      "date": "2026-12-27T10:04:14.935Z",
+      "id": "6b30e29e0983902e8945730d",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b30e02cc870211d32c54253/attachments/6b30e29e0983902e8945730d/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-27T10:04:18.144Z",
+    "desc": "# Cooked from: [https://trello.com/c/Lju286uP/520-tent](https://trello.com/c/Lju286uP/520-tent \"smartCard-inline\")\n\n## Costs 1 Potato, 1 Onion, and 1 Carrot\n\n---\n\n### When consumed:\n\n### +25% max HP\n\n### +75% hunger\n\n### +25% thirst\n\n### +Warms you\n\n### +Can’t lose hunger/thirst for the next 60s",
+    "id": "6b30e02cc870211d32c54253",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd47",
+    "labels": [],
+    "name": "Camp Stew",
+    "pos": 140737489076224,
+    "shortLink": "LMLZOxCY",
+    "shortUrl": "https://trello.com/c/LMLZOxCY",
+    "url": "https://trello.com/c/LMLZOxCY/659-camp-stew"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd47",
+    "name": "Items",
+    "pos": 40960
+  }
+}

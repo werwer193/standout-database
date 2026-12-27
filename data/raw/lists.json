@@ -127,6 +127,18 @@
   },
   {
     "closed": false,
+    "id": "6b30bb4e0958933477b8b835",
+    "name": "Guns",
+    "pos": 39424
+  },
+  {
+    "closed": false,
+    "id": "6b30b6e206c3bc031473d5d3",
+    "name": "Mounts",
+    "pos": 39936
+  },
+  {
+    "closed": false,
     "id": "6af25325efcf475a0337cd47",
     "name": "Items",
     "pos": 40960

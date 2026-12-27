@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 375851,
+      "date": "2026-12-27T10:05:07.924Z",
+      "id": "6b30e2d328489e70b9d32508",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b30e031319fea0b7b39364a/attachments/6b30e2d328489e70b9d32508/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-27T10:05:11.794Z",
+    "desc": "# Cooked from: [https://trello.com/c/Lju286uP/520-tent](https://trello.com/c/Lju286uP/520-tent \"smartCard-inline\")\n\n## Costs 1 Peach, 1 Banana, and 1 Grapes\n\n---\n\n### When consumed:\n\n### +25% max HP\n\n### +50% hunger\n\n### +35% thirst\n\n### +Cools you\n\n### +Can’t lose hunger/thirst for the next 60s",
+    "id": "6b30e031319fea0b7b39364a",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd47",
+    "labels": [],
+    "name": "Fruit Salad",
+    "pos": 140737489092608,
+    "shortLink": "Z2vph8VS",
+    "shortUrl": "https://trello.com/c/Z2vph8VS",
+    "url": "https://trello.com/c/Z2vph8VS/660-fruit-salad"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd47",
+    "name": "Items",
+    "pos": 40960
+  }
+}
