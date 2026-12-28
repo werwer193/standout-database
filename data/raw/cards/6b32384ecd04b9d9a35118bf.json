@@ -1,0 +1,26 @@
+{
+  "attachments": [],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-28T10:22:09.104Z",
+    "desc": "",
+    "id": "6b32384ecd04b9d9a35118bf",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6b2eb119bfe57e61fd6f1a5c",
+    "labels": [],
+    "name": "New York",
+    "pos": 140737488379904,
+    "shortLink": "KAj3tGDq",
+    "shortUrl": "https://trello.com/c/KAj3tGDq",
+    "url": "https://trello.com/c/KAj3tGDq/670-new-york"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6b2eb119bfe57e61fd6f1a5c",
+    "name": "Steel Block Run",
+    "pos": 38912
+  }
+}

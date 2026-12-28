@@ -12,8 +12,8 @@
     }
   ],
   "card": {
-    "closed": false,
-    "dateLastActivity": "2026-12-24T10:19:59.168Z",
+    "closed": true,
+    "dateLastActivity": "2026-12-28T10:23:39.023Z",
     "desc": "",
     "id": "6b2cf1b672f17a22fac33345",
     "idBoard": "6af25325efcf475a0337cd60",
@@ -27,7 +27,7 @@
         "idOrganization": "6af251bf1cc1611c25bfbeb4",
         "name": "Part 7",
         "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d80f",
-        "uses": 15
+        "uses": 16
       }
     ],
     "name": "Civil War",

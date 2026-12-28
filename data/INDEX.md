@@ -627,13 +627,14 @@ Read original cards and later patch notes; archived cards may be obsolete.
 
 ## Unfinished / In Testing / Reworking
 
-- Civil War | data/cards/6b2cf1b672f17a22fac33345.md | https://trello.com/c/tTMNSoNO
+- Sugar Mountain? | data/cards/6b3237e579f095dca9e2602b.md | https://trello.com/c/NzFENdj4
+- Civil War (archived) | data/cards/6b2cf1b672f17a22fac33345.md | https://trello.com/c/tTMNSoNO
 - Scary Monsters (archived) | data/cards/6b2b8f6bd425273d77f060ad.md | https://trello.com/c/XSWDhBD8
+- Wrecking Ball | data/cards/6b20139a66053a2d0599f030.md | https://trello.com/c/SJ5lzBBc
 - 200 Balloons Revamp (Maybe) | data/cards/6b28312f6f3aea0480d7f95f.md | https://trello.com/c/ZazuGEAL
 - Mr. President Bankey Moves (archived) | data/cards/6b1340c393b2fefcbb5ab368.md | https://trello.com/c/1oD3T3kf
 - Yellow Temperance Revamp | data/cards/6b28310d664717d7e24bc8e9.md | https://trello.com/c/wMUCXd3t
 - Metallica | data/cards/6af77ccbba0f54b61330555c.md | https://trello.com/c/116ZRId8
-- Wrecking Ball | data/cards/6b20139a66053a2d0599f030.md | https://trello.com/c/SJ5lzBBc
 - Hierophant Green | data/cards/6b12ee5ac416a089fde29874.md | https://trello.com/c/jhqMntvU
 - Stand Homes (archived) | data/cards/6b1296eddbb6ee7edf8129b0.md | https://trello.com/c/37CrIECL
 - Hierophant Green (archived) | data/cards/6b0f23e76b8ec96db7116a70.md | https://trello.com/c/b2BUtJSE
@@ -716,6 +717,9 @@ Read original cards and later patch notes; archived cards may be obsolete.
 
 - Steel Block Run | data/cards/6b12f5167c2f1ce36b30922e.md | https://trello.com/c/TUlNSyZg
 - Stages | data/cards/6b2eb39d671a1878f804bf22.md | https://trello.com/c/SjxBNIZD
+- New York | data/cards/6b32384ecd04b9d9a35118bf.md | https://trello.com/c/KAj3tGDq
+- Rocky Mountains | data/cards/6b323841a6c66e0dbbacc224.md | https://trello.com/c/ko8ruH0H
+- San Diego | data/cards/6b32384d1e61caf53b4364c3.md | https://trello.com/c/R9XHt3PB
 - Shops (archived) | data/cards/6b2eb3a09c29b538758fba68.md | https://trello.com/c/QU3ds987
 - Mechanics | data/cards/6b30c02e4978fc11410f9233.md | https://trello.com/c/4mf7JyP2
 - Mounts (archived) | data/cards/6b2eb3a3498bf140bf3fdd58.md | https://trello.com/c/GiaNvlm2

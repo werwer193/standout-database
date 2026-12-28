@@ -1,0 +1,26 @@
+{
+  "attachments": [],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-28T10:22:12.928Z",
+    "desc": "",
+    "id": "6b32384d1e61caf53b4364c3",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6b2eb119bfe57e61fd6f1a5c",
+    "labels": [],
+    "name": "San Diego",
+    "pos": 140737488386048,
+    "shortLink": "R9XHt3PB",
+    "shortUrl": "https://trello.com/c/R9XHt3PB",
+    "url": "https://trello.com/c/R9XHt3PB/669-san-diego"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6b2eb119bfe57e61fd6f1a5c",
+    "name": "Steel Block Run",
+    "pos": 38912
+  }
+}
