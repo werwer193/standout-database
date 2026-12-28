@@ -18,7 +18,7 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - Trello Managers | data/cards/6af25325efcf475a0337cda5.md | https://trello.com/c/VI4QOTmm
 - local / #1 mr president main worldwide | data/cards/6af25325efcf475a0337cda8.md | https://trello.com/c/UwRRDCuH
 - mase/Masebound | data/cards/6af25325efcf475a0337d0ff.md | https://trello.com/c/tLtLLzca
-- Eviyre / Evilyre, #1 Lyin' Eyes Main | data/cards/6b16d07ab51f55b340dda374.md | https://trello.com/c/jxAuIijd
+- Eviyre / Evi | data/cards/6b16d07ab51f55b340dda374.md | https://trello.com/c/jxAuIijd
 - Sena the bum / Senaa_dw | data/cards/6af25326efcf475a0337d69c.md | https://trello.com/c/36gyuIkT
 - so va / sovastt | data/cards/6b16e6d08f484cfff93fbe82.md | https://trello.com/c/7n6ss2rf
 - Kairi / kairiblossom | data/cards/6b2ebe940ffa22a038ee3483.md | https://trello.com/c/EFh4EIfE
