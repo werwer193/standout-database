@@ -256,7 +256,7 @@
         "idOrganization": "6af251bf1cc1611c25bfbeb4",
         "name": "SOUL",
         "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d816",
-        "uses": 4
+        "uses": 5
       },
       {
         "color": "yellow_dark",
@@ -265,7 +265,7 @@
         "idOrganization": "6af251bf1cc1611c25bfbeb4",
         "name": "Legendary",
         "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d806",
-        "uses": 12
+        "uses": 13
       }
     ],
     "name": "Death 13",

@@ -277,7 +277,7 @@
         "idOrganization": "6af251bf1cc1611c25bfbeb4",
         "name": "Legendary",
         "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d806",
-        "uses": 12
+        "uses": 13
       },
       {
         "color": "orange_dark",
@@ -295,7 +295,7 @@
         "idOrganization": "6af251bf1cc1611c25bfbeb4",
         "name": "Part 7",
         "nodeId": "ari:cloud:trello::label/workspace/6af251bf1cc1611c25bfbeb4/6af25326efcf475a0337d80f",
-        "uses": 14
+        "uses": 15
       }
     ],
     "name": "Catch The Rainbow",

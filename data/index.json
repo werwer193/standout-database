@@ -3015,6 +3015,17 @@
   },
   {
     "archived": false,
+    "id": "6b31ed16bffb3f3bd61032bf",
+    "json": "data/raw/cards/6b31ed16bffb3f3bd61032bf.json",
+    "last_activity": "2026-12-28T05:03:04.747Z",
+    "list": "Stands (Arrow)",
+    "list_id": "6af25325efcf475a0337cd3f",
+    "markdown": "data/cards/6b31ed16bffb3f3bd61032bf.md",
+    "name": "Civil War",
+    "url": "https://trello.com/c/65XFfgyX"
+  },
+  {
+    "archived": false,
     "id": "6b109ae72a6fc3d2d9b75d42",
     "json": "data/raw/cards/6b109ae72a6fc3d2d9b75d42.json",
     "last_activity": "2026-12-06T00:03:36.898Z",

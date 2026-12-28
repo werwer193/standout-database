@@ -311,6 +311,7 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - Smoke On The Water | data/cards/6af25325efcf475a0337cf9a.md | https://trello.com/c/EnFTMQ9U
 - The Grateful Dead | data/cards/6af25325efcf475a0337cf67.md | https://trello.com/c/ZtgfdRmq
 - Legendary | data/cards/6af25325efcf475a0337cdea.md | https://trello.com/c/xLC7XNaw
+- Civil War | data/cards/6b31ed16bffb3f3bd61032bf.md | https://trello.com/c/65XFfgyX
 - Manhattan Transfer | data/cards/6b109ae72a6fc3d2d9b75d42.md | https://trello.com/c/t2xzNGEr
 - Emperor | data/cards/6af25325efcf475a0337cdae.md | https://trello.com/c/4NOIQXnr
 - Kiss (Kizz) | data/cards/6af25326efcf475a0337d58b.md | https://trello.com/c/2nAQHY0X
