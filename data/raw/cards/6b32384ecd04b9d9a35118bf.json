@@ -1,8 +1,19 @@
 {
-  "attachments": [],
+  "attachments": [
+    {
+      "bytes": 366637,
+      "date": "2026-12-29T04:02:03.922Z",
+      "id": "6b3330bbe65f3ed42028ddac",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b32384ecd04b9d9a35118bf/attachments/6b3330bbe65f3ed42028ddac/download/image.png"
+    }
+  ],
   "card": {
     "closed": false,
-    "dateLastActivity": "2026-12-28T10:22:09.104Z",
+    "dateLastActivity": "2026-12-29T04:02:08.087Z",
     "desc": "",
     "id": "6b32384ecd04b9d9a35118bf",
     "idBoard": "6af25325efcf475a0337cd60",

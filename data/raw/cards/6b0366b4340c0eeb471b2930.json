@@ -13,8 +13,8 @@
   ],
   "card": {
     "closed": false,
-    "dateLastActivity": "2026-11-22T22:04:56.463Z",
-    "desc": "# Universal Evasive (1 Bar)\n\n**Press your Evasive key (default X) to break out of hitstun or ragdoll and knock nearby enemies away. You can also use it while standing. The burst deals 10 damage.**\n\n **Base cooldown: 45s**",
+    "dateLastActivity": "2026-12-29T04:31:52.537Z",
+    "desc": "# Universal Evasive (1 Bar)\n\n**Press your Evasive key (default X) to break out of hitstun or ragdoll and knock nearby enemies away. You can also use it while standing.**\n\n**Base cooldown: 45s**\n\n**While in the ranked mode, evasive does not take EX but rather you need your ‘EXP’ bar to be full to use it; your EXP bar fills through dealing/receiving damage.**",
     "id": "6b0366b4340c0eeb471b2930",
     "idBoard": "6af25325efcf475a0337cd60",
     "idChecklists": [],

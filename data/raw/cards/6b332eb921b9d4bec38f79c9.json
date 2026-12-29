@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 369114,
+      "date": "2026-12-29T04:00:08.441Z",
+      "id": "6b333048c5b1fac60baf245f",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b332eb921b9d4bec38f79c9/attachments/6b333048c5b1fac60baf245f/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-29T04:00:12.367Z",
+    "desc": "",
+    "id": "6b332eb921b9d4bec38f79c9",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6b2eb119bfe57e61fd6f1a5c",
+    "labels": [],
+    "name": "Arizona Desert",
+    "pos": 140737488377856,
+    "shortLink": "zmpYc7wj",
+    "shortUrl": "https://trello.com/c/zmpYc7wj",
+    "url": "https://trello.com/c/zmpYc7wj/671-arizona-desert"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6b2eb119bfe57e61fd6f1a5c",
+    "name": "Steel Block Run",
+    "pos": 38912
+  }
+}

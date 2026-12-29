@@ -1,8 +1,19 @@
 {
-  "attachments": [],
+  "attachments": [
+    {
+      "bytes": 379569,
+      "date": "2026-12-29T03:58:58.782Z",
+      "id": "6b333002f4f93cf7266e8cb5",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b32384d1e61caf53b4364c3/attachments/6b333002f4f93cf7266e8cb5/download/image.png"
+    }
+  ],
   "card": {
     "closed": false,
-    "dateLastActivity": "2026-12-28T10:22:12.928Z",
+    "dateLastActivity": "2026-12-29T03:59:03.033Z",
     "desc": "",
     "id": "6b32384d1e61caf53b4364c3",
     "idBoard": "6af25325efcf475a0337cd60",
@@ -10,7 +21,7 @@
     "idList": "6b2eb119bfe57e61fd6f1a5c",
     "labels": [],
     "name": "San Diego",
-    "pos": 140737488386048,
+    "pos": 140737488375808,
     "shortLink": "R9XHt3PB",
     "shortUrl": "https://trello.com/c/R9XHt3PB",
     "url": "https://trello.com/c/R9XHt3PB/669-san-diego"

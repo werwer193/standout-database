@@ -716,15 +716,16 @@ Read original cards and later patch notes; archived cards may be obsolete.
 ## Steel Block Run
 
 - Steel Block Run | data/cards/6b12f5167c2f1ce36b30922e.md | https://trello.com/c/TUlNSyZg
-- Stages | data/cards/6b2eb39d671a1878f804bf22.md | https://trello.com/c/SjxBNIZD
-- New York | data/cards/6b32384ecd04b9d9a35118bf.md | https://trello.com/c/KAj3tGDq
-- Rocky Mountains | data/cards/6b323841a6c66e0dbbacc224.md | https://trello.com/c/ko8ruH0H
-- San Diego | data/cards/6b32384d1e61caf53b4364c3.md | https://trello.com/c/R9XHt3PB
-- Shops (archived) | data/cards/6b2eb3a09c29b538758fba68.md | https://trello.com/c/QU3ds987
 - Mechanics | data/cards/6b30c02e4978fc11410f9233.md | https://trello.com/c/4mf7JyP2
+- Stages | data/cards/6b2eb39d671a1878f804bf22.md | https://trello.com/c/SjxBNIZD
+- San Diego | data/cards/6b32384d1e61caf53b4364c3.md | https://trello.com/c/R9XHt3PB
+- Arizona Desert | data/cards/6b332eb921b9d4bec38f79c9.md | https://trello.com/c/zmpYc7wj
+- Rocky Mountains | data/cards/6b323841a6c66e0dbbacc224.md | https://trello.com/c/ko8ruH0H
+- New York | data/cards/6b32384ecd04b9d9a35118bf.md | https://trello.com/c/KAj3tGDq
+- Shops (archived) | data/cards/6b2eb3a09c29b538758fba68.md | https://trello.com/c/QU3ds987
+- Cookables / Craftables | data/cards/6b30dd149dd06f3471ba48f5.md | https://trello.com/c/NIATqD9J
 - Mounts (archived) | data/cards/6b2eb3a3498bf140bf3fdd58.md | https://trello.com/c/GiaNvlm2
 - Guide | data/cards/6b30c31e573bd01b115a6c57.md | https://trello.com/c/sAEZXscn
-- Cookables / Craftables | data/cards/6b30dd149dd06f3471ba48f5.md | https://trello.com/c/NIATqD9J
 
 ## Guns
 
