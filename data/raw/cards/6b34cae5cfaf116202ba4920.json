@@ -1,0 +1,57 @@
+{
+  "attachments": [
+    {
+      "bytes": 224768,
+      "date": "2026-12-30T09:12:09.310Z",
+      "id": "6b34cae997533795d8e86a60",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b34cae5cfaf116202ba4920/attachments/6b34cae997533795d8e86a60/download/image.png"
+    },
+    {
+      "bytes": 536457,
+      "date": "2026-12-30T09:14:18.980Z",
+      "id": "6b34cb6a7e7cb57107e889e7",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488371712,
+      "url": "https://trello.com/1/cards/6b34cae5cfaf116202ba4920/attachments/6b34cb6a7e7cb57107e889e7/download/image.png"
+    },
+    {
+      "bytes": 9577021,
+      "date": "2026-12-30T09:15:33.923Z",
+      "id": "6b34cbb529e56463f5eb3745",
+      "isUpload": true,
+      "mimeType": "image/gif",
+      "name": "9c1351e8-fa34-4027-ad38-d5172d7b5eec.gif",
+      "pos": 140737488388096,
+      "url": "https://trello.com/1/cards/6b34cae5cfaf116202ba4920/attachments/6b34cbb529e56463f5eb3745/download/9c1351e8-fa34-4027-ad38-d5172d7b5eec.gif"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-30T09:16:49.471Z",
+    "desc": "### Special Love Train VFX\n\n![9c1351e8-fa34-4027-ad38-d5172d7b5eec.gif](https://trello.com/1/cards/6b34cae5cfaf116202ba4920/attachments/6b34cbb529e56463f5eb3745/download/9c1351e8-fa34-4027-ad38-d5172d7b5eec.gif)\n\n![image.webp](https://trello.com/1/cards/6b34cae5cfaf116202ba4920/attachments/6b34cb6a7e7cb57107e889e7/previews/6b34cb6b7e7cb57107e88a69/download/image.webp)",
+    "id": "6b34cae5cfaf116202ba4920",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af4edd32c579bfa3e04bd9a",
+    "labels": [],
+    "name": "Alt 3",
+    "pos": 140737488343032,
+    "shortLink": "qBluYEO9",
+    "shortUrl": "https://trello.com/c/qBluYEO9",
+    "url": "https://trello.com/c/qBluYEO9/679-alt-3"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af4edd32c579bfa3e04bd9a",
+    "name": "Alternative Color Schemes",
+    "pos": 21504
+  }
+}

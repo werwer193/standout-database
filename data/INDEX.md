@@ -365,6 +365,14 @@ Read original cards and later patch notes; archived cards may be obsolete.
 
 - IF A ALT COLOR LOOKS OFF, IT IS POSSIBLE THAT IT IS A PLACEHOLDER. | data/cards/6af4f1fce0ee9777cc29ec38.md | https://trello.com/c/U5myhcgB
 - ---- | data/cards/6b16dc5efb61cd6d37d059a2.md | https://trello.com/c/hrtEv4Gh
+- Tusk | data/cards/6b34c916290b14d6ebbecee7.md | https://trello.com/c/RCzlXiZ9
+- Alt 1 | data/cards/6b34c9237f4273765bb587bf.md | https://trello.com/c/veQgZhcp
+- Alt 2 | data/cards/6b34c93a14944dcdfbb5fe33.md | https://trello.com/c/FU0aVOfc
+- Alt 3 | data/cards/6b34c94f616966d04891f586.md | https://trello.com/c/dfDZ5egk
+- D4C | data/cards/6b34caa65acf1d833a81f956.md | https://trello.com/c/LSQsgVwV
+- Alt 1 | data/cards/6b34cab0e1863b8bcbc81f8a.md | https://trello.com/c/SdPm0VpD
+- Alt 2 | data/cards/6b34cacea7cc390e7b112830.md | https://trello.com/c/Lg9Mg46t
+- Alt 3 | data/cards/6b34cae5cfaf116202ba4920.md | https://trello.com/c/qBluYEO9
 - Weather Report | data/cards/6b16dc0e1072d8a459ae7c35.md | https://trello.com/c/zLlBZQGA
 - Alt 1 | data/cards/6b16dc85303848c2e255e286.md | https://trello.com/c/sJdgs3U5
 - Alt 2 | data/cards/6b16dcc07ba29c0c0f38c14d.md | https://trello.com/c/gx7k553D
