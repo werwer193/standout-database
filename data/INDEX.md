@@ -369,10 +369,12 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - Alt 1 | data/cards/6b34c9237f4273765bb587bf.md | https://trello.com/c/veQgZhcp
 - Alt 2 | data/cards/6b34c93a14944dcdfbb5fe33.md | https://trello.com/c/FU0aVOfc
 - Alt 3 | data/cards/6b34c94f616966d04891f586.md | https://trello.com/c/dfDZ5egk
+- --- | data/cards/6b34d891e07be8ec45b3af3b.md | https://trello.com/c/2rHKyIkC
 - D4C | data/cards/6b34caa65acf1d833a81f956.md | https://trello.com/c/LSQsgVwV
 - Alt 1 | data/cards/6b34cab0e1863b8bcbc81f8a.md | https://trello.com/c/SdPm0VpD
 - Alt 2 | data/cards/6b34cacea7cc390e7b112830.md | https://trello.com/c/Lg9Mg46t
 - Alt 3 | data/cards/6b34cae5cfaf116202ba4920.md | https://trello.com/c/qBluYEO9
+- --- | data/cards/6b34d88b721ed3d24d1331f0.md | https://trello.com/c/jlYlmTvw
 - Weather Report | data/cards/6b16dc0e1072d8a459ae7c35.md | https://trello.com/c/zLlBZQGA
 - Alt 1 | data/cards/6b16dc85303848c2e255e286.md | https://trello.com/c/sJdgs3U5
 - Alt 2 | data/cards/6b16dcc07ba29c0c0f38c14d.md | https://trello.com/c/gx7k553D
@@ -398,11 +400,17 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - Alt 1 | data/cards/6b16dea921146c18be5d1f4d.md | https://trello.com/c/rwgPROFO
 - Alt 2 | data/cards/6b16def22e9c3591969f8b88.md | https://trello.com/c/qxvj556m
 - Alt 3 | data/cards/6b16df1df28945b72ed7a2c2.md | https://trello.com/c/XCNXlqMV
-- --- | data/cards/6b16dea0b6e318a3b87ee378.md | https://trello.com/c/P1fhvPMN
+- --- (archived) | data/cards/6b16dea0b6e318a3b87ee378.md | https://trello.com/c/P1fhvPMN
+- --- | data/cards/6b34d8e2660c9cce613e7b28.md | https://trello.com/c/DnvFEhim
 - Lyin' Eyes | data/cards/6b16e18bc949260b781f66a4.md | https://trello.com/c/0DAPf1g8
 - Alt 1 | data/cards/6b16e22b2d3a4d3e329ab4a9.md | https://trello.com/c/QdKGcbkD
 - Alt 2 | data/cards/6b16e24f8207e4410f92aac1.md | https://trello.com/c/EYEa5amk
 - Alt 3 | data/cards/6b16e27539a1532ce1d14bed.md | https://trello.com/c/N38rbwM7
+- --- | data/cards/6b34d8f9b8248be88f932624.md | https://trello.com/c/iQOT0C5Y
+- Scary Monsters: Super Creeps | data/cards/6b34d8d94836dfdcf25f2239.md | https://trello.com/c/u5YdnvIV
+- Alt 1 | data/cards/6b34d909acee9b586eed3c39.md | https://trello.com/c/fJzmpoKo
+- Alt 2 | data/cards/6b34d92ec46f231eb081508f.md | https://trello.com/c/9YWBXDFH
+- Alt 3 | data/cards/6b34d947b14dc7d63e7c38b9.md | https://trello.com/c/jgCrQetn
 - --- | data/cards/6b16e1ce119aab285d2b56df.md | https://trello.com/c/xDvBVakM
 - The Hand | data/cards/6b16dd894b5fdd5d3dec7fe4.md | https://trello.com/c/QxatdJr6
 - Alt 1 | data/cards/6b16ddbbefb9ef6a37e27f3c.md | https://trello.com/c/oReSPb7Q
@@ -445,7 +453,7 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - Alt 2 | data/cards/6af4f1588e3153133d1bc8bc.md | https://trello.com/c/Z7fSmjsQ
 - Alt 3 | data/cards/6af4f159fa22df1fc4f1e631.md | https://trello.com/c/iEJbII3V
 - --- | data/cards/6af4f1a6b9021fd14011189b.md | https://trello.com/c/0gzUYgyu
-- November rain | data/cards/6b16e7c89a9871c731e41b86.md | https://trello.com/c/WZV552W7
+- November Rain | data/cards/6b16e7c89a9871c731e41b86.md | https://trello.com/c/WZV552W7
 - Alt 1 | data/cards/6b16e7e72adf44f5a1a7d431.md | https://trello.com/c/NQ6SLA81
 - Alt 2 | data/cards/6b16e82847d09a24ab8b6eed.md | https://trello.com/c/I6t5m1WV
 - Alt 3 | data/cards/6b16e844b43722853eebc63b.md | https://trello.com/c/f99Y0jrm
@@ -614,6 +622,11 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - Alt 1 | data/cards/6b17769e2b65e333bd96c7f5.md | https://trello.com/c/yxd5Cc8q
 - Alt 2 | data/cards/6b1776c436196cad606af6bc.md | https://trello.com/c/xmBMy8iB
 - Alt 3 | data/cards/6b1776f97ba380e2d1657df6.md | https://trello.com/c/vCZxRQPG
+- --- | data/cards/6b34dca94dd594ffb74081ee.md | https://trello.com/c/VDp11tvt
+- Candy Cane Hammer | data/cards/6b34dcb96d1c0ba0565f1444.md | https://trello.com/c/jAduw8GS
+- Alt 1 | data/cards/6b34dce8c34f8bc51e9d2f9f.md | https://trello.com/c/CHK5yEML
+- Alt 2 | data/cards/6b34dd1250c903810c5b3119.md | https://trello.com/c/Ro9URgCu
+- Alt 3 | data/cards/6b34dd465d07f5f1f213f461.md | https://trello.com/c/6V1bbWGs
 
 ## Sub-Abilities
 

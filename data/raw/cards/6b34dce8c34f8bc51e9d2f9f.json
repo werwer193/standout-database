@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 216290,
+      "date": "2026-12-30T10:28:59.414Z",
+      "id": "6b34dceb9943b75252baebf8",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b34dce8c34f8bc51e9d2f9f/attachments/6b34dceb9943b75252baebf8/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2026-12-30T10:31:24.814Z",
+    "desc": "## “Deal 1,500 damage with the Candy Cane Hammer.”",
+    "id": "6b34dce8c34f8bc51e9d2f9f",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af4edd32c579bfa3e04bd9a",
+    "labels": [],
+    "name": "Alt 1",
+    "pos": 140737491283968,
+    "shortLink": "CHK5yEML",
+    "shortUrl": "https://trello.com/c/CHK5yEML",
+    "url": "https://trello.com/c/CHK5yEML/690-alt-1"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af4edd32c579bfa3e04bd9a",
+    "name": "Alternative Color Schemes",
+    "pos": 21504
+  }
+}
