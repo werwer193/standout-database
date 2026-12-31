@@ -648,7 +648,7 @@ Read original cards and later patch notes; archived cards may be obsolete.
 
 ## Unfinished / In Testing / Reworking
 
-- Sugar Mountain? | data/cards/6b3237e579f095dca9e2602b.md | https://trello.com/c/NzFENdj4
+- Sugar Mountain | data/cards/6b3237e579f095dca9e2602b.md | https://trello.com/c/NzFENdj4
 - Civil War (archived) | data/cards/6b2cf1b672f17a22fac33345.md | https://trello.com/c/tTMNSoNO
 - Scary Monsters (archived) | data/cards/6b2b8f6bd425273d77f060ad.md | https://trello.com/c/XSWDhBD8
 - Wrecking Ball | data/cards/6b20139a66053a2d0599f030.md | https://trello.com/c/SJ5lzBBc
