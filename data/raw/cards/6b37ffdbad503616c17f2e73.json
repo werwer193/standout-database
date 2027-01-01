@@ -1,0 +1,26 @@
+{
+  "attachments": [],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2027-01-01T19:34:58.888Z",
+    "desc": "",
+    "id": "6b37ffdbad503616c17f2e73",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd46",
+    "labels": [],
+    "name": "Strength Rework",
+    "pos": 140737488060608,
+    "shortLink": "X2ACwfmA",
+    "shortUrl": "https://trello.com/c/X2ACwfmA",
+    "url": "https://trello.com/c/X2ACwfmA/696-strength-rework"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd46",
+    "name": "Unfinished / In Testing / Reworking",
+    "pos": 29696
+  }
+}

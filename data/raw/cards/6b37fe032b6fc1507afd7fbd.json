@@ -1,0 +1,26 @@
+{
+  "attachments": [],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2027-01-01T19:27:06.676Z",
+    "desc": "",
+    "id": "6b37fe032b6fc1507afd7fbd",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6af25325efcf475a0337cd46",
+    "labels": [],
+    "name": "Six Pistols Rework",
+    "pos": 140737488064704,
+    "shortLink": "iy9PsCDG",
+    "shortUrl": "https://trello.com/c/iy9PsCDG",
+    "url": "https://trello.com/c/iy9PsCDG/695-six-pistols-rework"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6af25325efcf475a0337cd46",
+    "name": "Unfinished / In Testing / Reworking",
+    "pos": 29696
+  }
+}

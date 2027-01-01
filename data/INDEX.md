@@ -648,9 +648,14 @@ Read original cards and later patch notes; archived cards may be obsolete.
 
 ## Unfinished / In Testing / Reworking
 
+- TATOO YOU! | data/cards/6b37f93615c94307c156ce0f.md | https://trello.com/c/yc0pVLv8
+- Strength Rework | data/cards/6b37ffdbad503616c17f2e73.md | https://trello.com/c/X2ACwfmA
+- Dark Blue Moon | data/cards/6af25325efcf475a0337cdfc.md | https://trello.com/c/gkqducJQ
+- Six Pistols Rework | data/cards/6b37fe032b6fc1507afd7fbd.md | https://trello.com/c/iy9PsCDG
 - Sugar Mountain | data/cards/6b3237e579f095dca9e2602b.md | https://trello.com/c/NzFENdj4
 - Civil War (archived) | data/cards/6b2cf1b672f17a22fac33345.md | https://trello.com/c/tTMNSoNO
 - Scary Monsters (archived) | data/cards/6b2b8f6bd425273d77f060ad.md | https://trello.com/c/XSWDhBD8
+- Ball Breaker | data/cards/6b37fce6405332f9d48599aa.md | https://trello.com/c/tSYyxMji
 - Wrecking Ball | data/cards/6b20139a66053a2d0599f030.md | https://trello.com/c/SJ5lzBBc
 - 200 Balloons Revamp (Maybe) | data/cards/6b28312f6f3aea0480d7f95f.md | https://trello.com/c/ZazuGEAL
 - Mr. President Bankey Moves (archived) | data/cards/6b1340c393b2fefcbb5ab368.md | https://trello.com/c/1oD3T3kf
@@ -666,7 +671,6 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - Cat Size | data/cards/6af25325efcf475a0337cdb7.md | https://trello.com/c/mHJgTCme
 - West End Girl | data/cards/6af25325efcf475a0337d0fc.md | https://trello.com/c/XIOKXhMm
 - Pearl Jam | data/cards/6af25326efcf475a0337d1a4.md | https://trello.com/c/cr3fyjCg
-- Dark Blue Moon | data/cards/6af25325efcf475a0337cdfc.md | https://trello.com/c/gkqducJQ
 - John Rod | data/cards/6af25325efcf475a0337cdcf.md | https://trello.com/c/FLHDF2L7
 - Doggy Style | data/cards/6af25326efcf475a0337d531.md | https://trello.com/c/Vk5YYvPR
 - In a Silent Way | data/cards/6af25325efcf475a0337ce02.md | https://trello.com/c/fRNkK8lf
