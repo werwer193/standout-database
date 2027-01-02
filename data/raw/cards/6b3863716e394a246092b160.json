@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "bytes": 107815,
+      "date": "2027-01-02T02:39:46.131Z",
+      "id": "6b3863726e394a246092b1e0",
+      "isUpload": true,
+      "mimeType": "image/png",
+      "name": "image.png",
+      "pos": 140737488355328,
+      "url": "https://trello.com/1/cards/6b3863716e394a246092b160/attachments/6b3863726e394a246092b1e0/download/image.png"
+    }
+  ],
+  "card": {
+    "closed": true,
+    "dateLastActivity": "2027-01-02T02:39:53.996Z",
+    "desc": "",
+    "id": "6b3863716e394a246092b160",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6afb33aac1bbbc6f880d6cbd",
+    "labels": [],
+    "name": "image.png",
+    "pos": 140737488535552,
+    "shortLink": "eHgrW1fs",
+    "shortUrl": "https://trello.com/c/eHgrW1fs",
+    "url": "https://trello.com/c/eHgrW1fs/698-imagepng"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6afb33aac1bbbc6f880d6cbd",
+    "name": "Codes",
+    "pos": 8960
+  }
+}

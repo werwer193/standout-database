@@ -39,10 +39,13 @@ Read original cards and later patch notes; archived cards may be obsolete.
 ## Codes
 
 - Active Codes | data/cards/6af25326efcf475a0337d6ae.md | https://trello.com/c/eAsaM8Jm
+- 30KSUBS (5 Lucky Arrows, 30 Snowblocks) | data/cards/6b3863a93e3ab8a32a2aff5e.md | https://trello.com/c/DM3sjeBU
+- HAPPYNEWYEARS (1 Corpse Part, 1 Bizarre Arrow, 1 Opal Roka (C Rank) | data/cards/6b38636f5d990b7d025b2235.md | https://trello.com/c/iaDbO4P0
+- 2027 (27 Mysterious Arrow) | data/cards/6b386374e561a77d6e4267a6.md | https://trello.com/c/1GGdXjqp
+- Expired Codes | data/cards/6af741a4f333c5f0035a3386.md | https://trello.com/c/vh0pUe3m
 - 300KLIKESWOWREALEU (2 Corpse Parts, must be LVL 25+) | data/cards/6b30ebaeb40eff78237f043c.md | https://trello.com/c/10lxre8d
 - ITSCHRISTMAS (5 Bizarre Arrows, 5000 Dalas) | data/cards/6b2e166c35f880ba26cb1c9d.md | https://trello.com/c/JXs5elVM
 - STEELBLOCKRUN (1 Corpse Part, 50 SBR Bucks) | data/cards/6b2e1698344699ec5c751e69.md | https://trello.com/c/GHKkdtJF
-- Expired Codes | data/cards/6af741a4f333c5f0035a3386.md | https://trello.com/c/vh0pUe3m
 - WEATHERREPORT (2 Bizarre Arrows, 30 minutes of 2x EXP) | data/cards/6b149efc87b49a315cb9715b.md | https://trello.com/c/W0gLAzFs
 - 300KLIKESWOW (4 Lucky Arrows, 2500 Dalas, 30 Minutes of 2x Dalas) | data/cards/6b149f3089261ad8a8ecd628.md | https://trello.com/c/x97VnsIn
 - IMSORRYBANDITS (1 Bizarre Arrow) | data/cards/6b0cab5bea889bc8106f90f3.md | https://trello.com/c/ugZwmDTH
@@ -61,9 +64,11 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - THANKYOUHUGERELEASETHANKS (2 Mysterious Arrows, 1 Lucky Arrow) | data/cards/6af8d50556ca9b698e69f065.md | https://trello.com/c/pol6sxpv
 - RELEASE (3 Mysterious Arrows) | data/cards/6af7419ef362b648686a6614.md | https://trello.com/c/8m71vzMz
 - PLAYTEST (10 Mysterious Arrows) | data/cards/6af25326efcf475a0337d6b4.md | https://trello.com/c/Z8ly0Awx
+- image.png (archived) | data/cards/6b3863716e394a246092b160.md | https://trello.com/c/eHgrW1fs
 
 ## Seasonal Events
 
+- New Year, New Stand Out (New Years) | data/cards/6b38665c2ac4d31c2124ae23.md | https://trello.com/c/fzXEd7q0
 - Santa's Mayhem (Christmas Event) | data/cards/6b2e17516616fc4d25850d10.md | https://trello.com/c/0rSoIF6S
 - Turkey Tendency (Thanksgiving) | data/cards/6b089fe0f4661f5c0402af11.md | https://trello.com/c/fB0eYZK6
 - Turkey Overdrive (World Event) | data/cards/6b08a0420715d532e072477a.md | https://trello.com/c/VboT8MiH
