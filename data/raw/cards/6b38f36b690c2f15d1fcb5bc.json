@@ -1,0 +1,26 @@
+{
+  "attachments": [],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2027-01-02T12:54:06.178Z",
+    "desc": "",
+    "id": "6b38f36b690c2f15d1fcb5bc",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6b2eb119bfe57e61fd6f1a5c",
+    "labels": [],
+    "name": "Fields",
+    "pos": 140737488379136,
+    "shortLink": "j3LCNZvz",
+    "shortUrl": "https://trello.com/c/j3LCNZvz",
+    "url": "https://trello.com/c/j3LCNZvz/703-fields"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6b2eb119bfe57e61fd6f1a5c",
+    "name": "Steel Block Run",
+    "pos": 38912
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "attachments": [],
+  "card": {
+    "closed": false,
+    "dateLastActivity": "2027-01-02T12:54:00.043Z",
+    "desc": "",
+    "id": "6b38f3653b3b4b400964ec60",
+    "idBoard": "6af25325efcf475a0337cd60",
+    "idChecklists": [],
+    "idList": "6b2eb119bfe57e61fd6f1a5c",
+    "labels": [],
+    "name": "Tundra",
+    "pos": 140737488379392,
+    "shortLink": "JPLEjVad",
+    "shortUrl": "https://trello.com/c/JPLEjVad",
+    "url": "https://trello.com/c/JPLEjVad/702-tundra"
+  },
+  "checklists": [],
+  "comments": [],
+  "list": {
+    "closed": false,
+    "id": "6b2eb119bfe57e61fd6f1a5c",
+    "name": "Steel Block Run",
+    "pos": 38912
+  }
+}

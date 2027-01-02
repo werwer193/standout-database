@@ -751,6 +751,8 @@ Read original cards and later patch notes; archived cards may be obsolete.
 - San Diego | data/cards/6b32384d1e61caf53b4364c3.md | https://trello.com/c/R9XHt3PB
 - Arizona Desert | data/cards/6b332eb921b9d4bec38f79c9.md | https://trello.com/c/zmpYc7wj
 - Rocky Mountains | data/cards/6b323841a6c66e0dbbacc224.md | https://trello.com/c/ko8ruH0H
+- Fields | data/cards/6b38f36b690c2f15d1fcb5bc.md | https://trello.com/c/j3LCNZvz
+- Tundra | data/cards/6b38f3653b3b4b400964ec60.md | https://trello.com/c/JPLEjVad
 - New York | data/cards/6b32384ecd04b9d9a35118bf.md | https://trello.com/c/KAj3tGDq
 - Shops (archived) | data/cards/6b2eb3a09c29b538758fba68.md | https://trello.com/c/QU3ds987
 - Cookables / Craftables | data/cards/6b30dd149dd06f3471ba48f5.md | https://trello.com/c/NIATqD9J
